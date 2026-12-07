@@ -1,0 +1,623 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface-container": "#edecff",
+          "background": "#fbf8ff",
+          "inverse-on-surface": "#f1efff",
+          "tertiary-fixed": "#ffdeae",
+          "primary-fixed": "#ffdbcf",
+          "error": "#ba1a1a",
+          "inverse-surface": "#2d2f44",
+          "outline-variant": "#dec0b7",
+          "secondary-fixed-dim": "#ffb4a1",
+          "tertiary-container": "#9c6b00",
+          "inverse-primary": "#ffb59c",
+          "on-secondary-fixed": "#3c0800",
+          "secondary": "#9a442d",
+          "on-primary-container": "#fffbff",
+          "primary": "#9f3c16",
+          "surface-container-highest": "#e0e0fc",
+          "on-secondary-container": "#742814",
+          "surface": "#fbf8ff",
+          "on-primary": "#ffffff",
+          "surface-container-low": "#f4f2ff",
+          "error-container": "#ffdad6",
+          "secondary-fixed": "#ffdbd2",
+          "on-tertiary-container": "#fffbff",
+          "on-secondary-fixed-variant": "#7c2e19",
+          "on-tertiary": "#ffffff",
+          "on-tertiary-fixed-variant": "#604100",
+          "outline": "#8a726a",
+          "surface-container-lowest": "#ffffff",
+          "surface-variant": "#e0e0fc",
+          "on-error-container": "#93000a",
+          "on-background": "#181a2e",
+          "on-surface-variant": "#57423b",
+          "tertiary-fixed-dim": "#fdba45",
+          "primary-fixed-dim": "#ffb59c",
+          "surface-bright": "#fbf8ff",
+          "on-error": "#ffffff",
+          "surface-tint": "#a23e18",
+          "on-primary-fixed-variant": "#822801",
+          "on-surface": "#181a2e",
+          "surface-dim": "#d7d8f4",
+          "on-secondary": "#ffffff",
+          "tertiary": "#7c5400",
+          "surface-container-high": "#e6e6ff",
+          "secondary-container": "#fc9174",
+          "primary-container": "#bf542c",
+          "on-tertiary-fixed": "#281900",
+          "on-primary-fixed": "#390c00"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "gutter": "1rem",
+          "space-sm": "0.5rem",
+          "space-xs": "0.25rem",
+          "space-md": "0.75rem",
+          "gutter-compact": "0.5rem",
+          "margin": "1.5rem",
+          "margin-edge": "2rem",
+          "space-lg": "1rem",
+          "space-xl": "1.5rem"
+        },
+        "fontFamily": {
+          "display-lg": [
+            "Playfair Display"
+          ],
+          "label-md": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-xl": [
+            "Playfair Display"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg": [
+            "Playfair Display"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-md": [
+            "Plus Jakarta Sans"
+          ],
+          "label-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "data-mono": [
+            "Plus Jakarta Sans"
+          ],
+          "title-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "display-sm": [
+            "Playfair Display"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "display-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.03em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-xl": [
+            "26px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "22px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-md": [
+            "18px",
+            {
+              "lineHeight": "24px",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "600"
+            }
+          ],
+          "data-mono": [
+            "13px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "title-sm": [
+            "15px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "600"
+            }
+          ],
+          "display-sm": [
+            "32px",
+            {
+              "lineHeight": "38px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ]
+        }
+      },
+    },
+  };</script></head><body class="bg-background text-on-surface font-body-md text-body-md min-h-screen selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(43,45,66,0.05)]"><div class="h-16 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md min-w-[260px]"><div class="flex items-center gap-space-xs text-primary"><span class="material-symbols-outlined text-[26px]">restaurant</span><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-on-surface leading-none">Self_Restaurant</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5">Michelin Experience</span></div></div></div><div class="flex-1 max-w-xl mx-space-md hidden md:block"><div class="relative flex items-center w-full"><span class="material-symbols-outlined absolute left-3 text-[18px] text-on-surface-variant pointer-events-none">search</span><input class="w-full h-9 pl-9 pr-4 rounded bg-surface-container-lowest text-on-surface font-body-sm text-body-sm placeholder:text-on-surface-variant/60 shadow-[0_1px_3px_rgba(43,45,66,0.04)] focus:outline-none focus:ring-1 focus:ring-primary transition-all" placeholder="Tìm món ăn, bàn đặt, dịch vụ..." type="text"></div></div><div class="flex items-center gap-space-md justify-end"><button aria-label="Thông báo" class="relative w-9 h-9 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden 2xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight">Elena Rostova</span><span class="font-label-sm text-label-sm text-tertiary font-semibold tracking-wide">Hạng Đồng / VIP</span></div></div></div></div></header><main class="relative w-full pt-16 pb-28 min-h-screen bg-surface-bright bg-[radial-gradient(#dec0b7_1px,transparent_1px)] [background-size:24px_24px]"><div class="flex flex-col w-full">
+<div class="w-full px-margin md:px-margin-edge max-w-7xl mx-auto flex flex-col gap-10">
+<!-- TOP HERO / PAGE INTRO -->
+<section class="flex flex-col md:flex-row md:items-end justify-between gap-6 pt-4">
+<div class="flex flex-col max-w-3xl space-y-3">
+<div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed">
+<span class="material-symbols-outlined text-[16px] text-primary">stars</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">DỊCH VỤ ĐẶT CHỖ &amp; TIỆC THƯỢNG HẠNG</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl md:font-display-lg md:text-display-lg text-on-surface tracking-tight leading-tight">
+          Đặt Bàn Trực Tuyến &amp; Quản Lý Lịch Hẹn
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+          Chọn trước không gian bàn tiệc ưng ý, thời gian thưởng thức và yêu cầu ẩm thực đặc biệt để trải nghiệm ẩm thực trọn vẹn nhất.
+        </p>
+</div>
+<!-- Live Dining Room Badge -->
+<div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest shadow-sm self-start md:self-auto shrink-0">
+<div class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</div>
+<div class="flex flex-col">
+<div class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="">Trực tuyến: 8 Bàn trống sẵn sàng</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hotline 24/7: <strong class="text-primary font-bold">1900 6607</strong></span>
+</div>
+</div>
+</section>
+<!-- MAIN TWO-COLUMN SPLIT: BOOKING ENGINE (LEFT 65%) + ACTIVE RESERVATIONS & AMENITIES (RIGHT 35%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- LEFT: INTERACTIVE BOOKING ENGINE -->
+<section class="lg:col-span-8 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-6 md:p-8 flex flex-col gap-8">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold font-label-md">1</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Lựa Chọn Thời Gian &amp; Số Lượng Khách</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hỗ trợ xếp chỗ tối ưu theo nhóm thực khách</p>
+</div>
+</div>
+<span class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary">info</span> Đặt trước ít nhất 45 phút
+            </span>
+</div>
+<!-- Quick Date Strip -->
+<div class="flex flex-col gap-2.5">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Ngày Thưởng Thức</label>
+<div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5" id="date-strip">
+<button class="date-btn flex flex-col items-center justify-center py-3 px-2 rounded-xl bg-primary text-on-primary shadow-md transition-all scale-[1.02]" type="button">
+<span class="font-label-sm text-label-sm uppercase font-semibold">Hôm nay</span>
+<span class="font-display-sm text-headline-md leading-tight mt-0.5">18/11</span>
+<span class="font-label-sm text-label-sm opacity-90">Thứ Hai</span>
+</button>
+<button class="date-btn flex flex-col items-center justify-center py-3 px-2 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container hover:text-on-surface transition-all" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Ngày mai</span>
+<span class="font-display-sm text-headline-md leading-tight mt-0.5">19/11</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Thứ Ba</span>
+</button>
+<button class="date-btn flex flex-col items-center justify-center py-3 px-2 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container hover:text-on-surface transition-all" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Sắp tới</span>
+<span class="font-display-sm text-headline-md leading-tight mt-0.5">20/11</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Thứ Tư</span>
+</button>
+<button class="date-btn flex flex-col items-center justify-center py-3 px-2 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container hover:text-on-surface transition-all" type="button">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Sắp tới</span>
+<span class="font-display-sm text-headline-md leading-tight mt-0.5">21/11</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Thứ Năm</span>
+</button>
+<button class="date-btn flex flex-col items-center justify-center py-3 px-2 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container hover:text-on-surface transition-all" type="button">
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-semibold">Dịp Tuần</span>
+<span class="font-display-sm text-headline-md leading-tight mt-0.5">23/11</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Thứ Bảy</span>
+</button>
+</div>
+</div>
+<!-- Party Size Selector -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Số Lượng Thực Khách</label>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bàn 10+ khách vui lòng xác nhận trước menu</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3" id="guest-strip">
+<button class="guest-btn p-3.5 rounded-xl bg-surface-container-low text-left hover:bg-surface-container transition-all flex flex-col gap-1" type="button">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">2 Khách</span>
+<span class="material-symbols-outlined text-[18px] text-primary">favorite</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bàn Đôi Lãng Mạn</span>
+</button>
+<button class="guest-btn p-3.5 rounded-xl bg-primary text-on-primary shadow-sm text-left transition-all flex flex-col gap-1" type="button">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-primary font-semibold">4 Khách</span>
+<span class="material-symbols-outlined text-[18px] text-on-primary">groups</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-primary/80">Bàn Gia Đình Chuẩn</span>
+</button>
+<button class="guest-btn p-3.5 rounded-xl bg-surface-container-low text-left hover:bg-surface-container transition-all flex flex-col gap-1" type="button">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">6 - 8 Khách</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">group_work</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bàn Tiệc Hội Ngộ</span>
+</button>
+<button class="guest-btn p-3.5 rounded-xl bg-surface-container-low text-left hover:bg-surface-container transition-all flex flex-col gap-1" type="button">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">10+ Khách</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">meeting_room</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Phòng VIP Riêng Tư</span>
+</button>
+</div>
+</div>
+<!-- Meal Sessions & Time Slots -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Khung Giờ Phục Vụ</label>
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Khuyên dùng
+                </span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span> Còn ít chỗ
+                </span>
+</div>
+</div>
+<!-- Lunch session -->
+<div class="p-3.5 rounded-xl bg-surface-container-low/70 flex flex-col gap-2.5">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-tertiary">wb_sunny</span>
+<span class="font-title-sm text-title-sm font-semibold">Khung Giờ Trưa (11:30 - 14:00)</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">11:30</button>
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">12:00</button>
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">12:30</button>
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">13:00</button>
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">13:30</button>
+</div>
+</div>
+<!-- Dinner session -->
+<div class="p-3.5 rounded-xl bg-surface-container-low/70 flex flex-col gap-2.5">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">nightlight</span>
+<span class="font-title-sm text-title-sm font-semibold">Khung Giờ Tối (17:30 - 22:30)</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">17:30</button>
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">18:00</button>
+<button class="time-btn relative px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">
+                  18:45
+                  <span class="absolute -top-1.5 -right-1 px-1 py-0.2 rounded bg-secondary-container text-on-secondary-container font-label-sm text-[9px] uppercase font-bold">Còn 2 bàn</span>
+</button>
+<button class="time-btn px-4 py-2 rounded-lg bg-primary text-on-primary font-data-mono text-data-mono font-bold shadow-sm transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+                  19:15
+                  <span class="font-label-sm text-[10px] bg-on-primary/20 px-1 rounded uppercase">Prime</span>
+</button>
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">20:00</button>
+<button class="time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all" type="button">20:30</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-highest text-on-surface-variant/40 font-data-mono text-data-mono cursor-not-allowed line-through" disabled="" type="button">21:00</button>
+</div>
+</div>
+</div>
+<div class="h-[1px] w-full bg-surface-container-high"></div>
+<!-- Section 2: Atmosphere & Zone Selection -->
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold font-label-md">2</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Không Gian &amp; Khu Vực Ẩm Thực</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lựa chọn góc nhìn phù hợp cho trải nghiệm bữa tiệc</p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="zone-cards">
+<!-- Zone 1 -->
+<label class="cursor-pointer relative rounded-xl p-3.5 bg-surface-container-low hover:bg-surface-container transition-all flex items-start gap-3">
+<input class="mt-1 accent-primary" name="zone" type="radio" value="atrium">
+<div class="flex flex-col flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Sảnh Hoàng Hôn (Atrium Center)</span>
+<span class="material-symbols-outlined text-primary text-[18px]">light_mode</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Giếng trời đón ánh sáng tự nhiên hoàng hôn, đài phun nước êm dịu giữa sảnh.</p>
+<span class="font-label-sm text-label-sm text-tertiary mt-2 font-medium">Bàn tròn &amp; ghế bọc da nhung</span>
+</div>
+</label>
+<!-- Zone 2 (Selected by default) -->
+<label class="cursor-pointer relative rounded-xl p-3.5 bg-surface-container-lowest shadow-md transition-all flex items-start gap-3">
+<input checked="" class="mt-1 accent-primary" name="zone" type="radio" value="lake">
+<div class="flex flex-col flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Ban Công Hồ &amp; Vườn Kính</span>
+<span class="material-symbols-outlined text-primary text-[18px]">nature_people</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Gió hồ trong lành, kính tràn ngập view vườn nhiệt đới, lý tưởng cho hẹn hò.</p>
+<span class="font-label-sm text-label-sm text-primary mt-2 font-medium">Được chọn nhiều nhất tuần này</span>
+</div>
+</label>
+<!-- Zone 3 -->
+<label class="cursor-pointer relative rounded-xl p-3.5 bg-surface-container-low hover:bg-surface-container transition-all flex items-start gap-3">
+<input class="mt-1 accent-primary" name="zone" type="radio" value="vip">
+<div class="flex flex-col flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Phòng VIP Yến Tiệc (Salon)</span>
+<span class="material-symbols-outlined text-primary text-[18px]">shield</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Cách âm tuyệt đối, lối đi riêng cho khách bảo mật, tích hợp quầy bar phụ.</p>
+<span class="font-label-sm text-label-sm text-tertiary mt-2 font-medium">Phụ thu set up riêng</span>
+</div>
+</label>
+<!-- Zone 4 -->
+<label class="cursor-pointer relative rounded-xl p-3.5 bg-surface-container-low hover:bg-surface-container transition-all flex items-start gap-3">
+<input class="mt-1 accent-primary" name="zone" type="radio" value="chef">
+<div class="flex flex-col flex-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Quầy Bar Chef's Counter</span>
+<span class="material-symbols-outlined text-primary text-[18px]">skillet</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Trực diện gian bếp mở Michelin, tương tác trực tiếp với Bếp trưởng.</p>
+<span class="font-label-sm text-label-sm text-tertiary mt-2 font-medium">Bao gồm 1 Welcome Drink</span>
+</div>
+</label>
+</div>
+<div class="h-[1px] w-full bg-surface-container-high"></div>
+<!-- Section 3: Special Requests & Notes -->
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold font-label-md">3</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Yêu Cầu Ẩm Thực &amp; Ghi Chú Phục Vụ</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Giúp đội ngũ bếp cá nhân hóa từng món ăn của quý khách</p>
+</div>
+</div>
+<!-- Quick Checkbox tags -->
+<div class="flex flex-wrap gap-2.5">
+<label class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-all">
+<input checked="" class="accent-primary rounded" type="checkbox">
+<span class="">Dị ứng Hải sản / Động vật có vỏ</span>
+</label>
+<label class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-all">
+<input class="accent-primary rounded" type="checkbox">
+<span class="">Dị ứng Hạt &amp; Đậu phộng</span>
+</label>
+<label class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-all">
+<input checked="" class="accent-primary rounded" type="checkbox">
+<span class="">Dịp Kỷ Niệm / Sinh Nhật (Cần hoa &amp; nến)</span>
+</label>
+<label class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm transition-all">
+<input class="accent-primary rounded" type="checkbox">
+<span class="">Tư vấn Sommelier rượu vang tại bàn</span>
+</label>
+</div>
+<!-- Note text area -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant font-semibold uppercase tracking-wider">Ghi chú bổ sung cho Bếp Trưởng</label>
+<textarea class="w-full p-3 rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-on-surface-variant/50 focus:outline-none focus:ring-1 focus:ring-primary shadow-inner resize-none" placeholder="Ví dụ: Cần bàn gần cửa sổ, ăn giảm ngọt, chuẩn bị ly vang Pinot Noir ướp lạnh sẵn sàng..." rows="3"></textarea>
+</div>
+<!-- Action Button -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">verified_user</span>
+<span class="">Xác nhận tức thì qua SMS &amp; Ứng dụng</span>
+</div>
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-headline-md text-headline-md tracking-normal flex items-center justify-center gap-2.5 shadow-lg shadow-primary/20 transition-all hover:scale-[1.01] active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+<span class="">Xác Nhận Giữ Bàn Ngay</span>
+</button>
+</div>
+</div>
+</section>
+<!-- RIGHT COLUMN: CURRENT RESERVATIONS & VIP HOSPITALITY -->
+<aside class="lg:col-span-4 flex flex-col gap-6">
+<!-- Booking Manager Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-6 flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">event_upcoming</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Lịch Hẹn Của Bạn</h3>
+</div>
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-primary font-label-sm text-label-sm font-bold">2 Lịch đặt</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant -mt-2">Thực khách: <strong class="text-on-surface">Elena Rostova</strong> (VIP Gold)</p>
+<div class="flex flex-col gap-4">
+<!-- Reservation Card 1: Today Confirmed -->
+<div class="p-4 rounded-xl bg-surface-container-low flex flex-col gap-3 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-2 h-full bg-primary"></div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded bg-[#EAF2ED] text-[#2D5A3A] font-label-sm text-label-sm uppercase font-semibold">ĐÃ XÁC NHẬN</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mã: #SR-8842</span>
+</div>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mt-1">Bàn 14 • Terrace Bay</h4>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-lowest text-center shrink-0">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">Hôm nay</span>
+<span class="block font-headline-md text-headline-md font-bold text-primary">19:00</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">groups</span>
+<span class="">4 Thực khách • Vườn kính lãng mạn</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">wine_bar</span>
+<span class="">Set vang Pinot Noir ướp lạnh trước giờ đón</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-surface-container-high/60">
+<button class="text-primary hover:text-on-surface font-label-md text-label-md font-semibold flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_calendar</span> Đổi Giờ
+                </button>
+<button class="text-error hover:text-error/80 font-label-md text-label-md font-medium transition-colors" type="button">
+                  Hủy Bàn
+                </button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm font-semibold flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">qr_code_2</span> Mã Check-in
+                </button>
+</div>
+</div>
+<!-- Reservation Card 2: Upcoming Weekend -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-3">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase font-semibold">ĐANG XỬ LÝ CỌC</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mã: #SR-9104</span>
+</div>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mt-1">Phòng VIP 02 • Sky Salon</h4>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low text-center shrink-0">
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">23/11</span>
+<span class="block font-headline-md text-headline-md font-bold text-on-surface">20:00</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">groups</span>
+<span class="">8 Thực khách • Tiệc kỷ niệm công ty</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">room_service</span>
+<span class="">Set Menu 7 món tuyển chọn Michelin</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 border-t border-surface-container-high/60">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cần xác nhận trước 12:00 mai</span>
+<button class="px-3 py-1 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-semibold" type="button">
+                  Hoàn Tất Cọc
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Ambience Preview Feature -->
+<div class="relative rounded-2xl overflow-hidden shadow-sm h-56 flex flex-col justify-end p-5 text-on-primary">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Sophisticated upscale restaurant dining hall at twilight with warm brass chandeliers, pristine linen tables, and floor-to-ceiling glass wall reflecting an illuminated garden" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCSkCjr43gPbOUv4hSQ_rB4snnp7AlseJNdfvUgWocVCeGt5JACoML_nb6kJzlZAUzOB4mleQpO76avn_LXkTr0AS6bjNJABXSeTVTKikGdP5A9_578IcQ_UQ09sBlNsdMR9oG9WI1-uxlEA65JRpPUi1RBXz9cDhVDGqSQFuWombq3r_kihcPc07Fpdunaghapy2xoZLNkbD8y9bItGMYS1MsCGn7PkE47cv2-x9w&quot;);"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent"></div>
+<div class="relative z-10 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-fixed-dim font-bold">Không Gian Ẩm Thực</span>
+<h4 class="font-headline-lg text-headline-lg text-on-primary leading-tight">Terrace Bay &amp; Vườn Kính</h4>
+<p class="font-body-sm text-body-sm text-on-primary/80 line-clamp-2">Khám phá tầm nhìn lộng lẫy và trải nghiệm ánh sáng hoàng hôn tuyệt mỹ.</p>
+</div>
+</div>
+<!-- Quick Pairing NFC / Check-in Notice -->
+
+</aside>
+</div>
+<!-- POLICY & HOSPITALITY GUARANTEES -->
+
+</div>
+</div>
+<script>
+  // Simple interactive selection logic for seamless user feel
+  document.querySelectorAll('#date-strip .date-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#date-strip .date-btn').forEach(b => {
+        b.className = 'date-btn flex flex-col items-center justify-center py-3 px-2 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container hover:text-on-surface transition-all';
+        const topTag = b.querySelector('span:first-child');
+        if (topTag) topTag.className = 'font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold';
+      });
+      btn.className = 'date-btn flex flex-col items-center justify-center py-3 px-2 rounded-xl bg-primary text-on-primary shadow-md transition-all scale-[1.02]';
+      const activeTag = btn.querySelector('span:first-child');
+      if (activeTag) activeTag.className = 'font-label-sm text-label-sm uppercase font-semibold';
+    });
+  });
+
+  document.querySelectorAll('#guest-strip .guest-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#guest-strip .guest-btn').forEach(b => {
+        b.className = 'guest-btn p-3.5 rounded-xl bg-surface-container-low text-left hover:bg-surface-container transition-all flex flex-col gap-1';
+        const icon = b.querySelector('.material-symbols-outlined');
+        if(icon) icon.className = 'material-symbols-outlined text-[18px] text-on-surface-variant';
+        const sub = b.querySelector('span:last-child');
+        if(sub) sub.className = 'font-body-sm text-body-sm text-on-surface-variant';
+      });
+      btn.className = 'guest-btn p-3.5 rounded-xl bg-primary text-on-primary shadow-sm text-left transition-all flex flex-col gap-1';
+      const activeIcon = btn.querySelector('.material-symbols-outlined');
+      if(activeIcon) activeIcon.className = 'material-symbols-outlined text-[18px] text-on-primary';
+      const activeSub = btn.querySelector('span:last-child');
+      if(activeSub) activeSub.className = 'font-body-sm text-body-sm text-on-primary/80';
+    });
+  });
+
+  document.querySelectorAll('.time-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.time-btn').forEach(b => {
+        if(!b.classList.contains('bg-surface-container-highest')) {
+          b.className = 'time-btn px-4 py-2 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface font-data-mono text-data-mono font-medium transition-all';
+        }
+      });
+      btn.className = 'time-btn px-4 py-2 rounded-lg bg-primary text-on-primary font-data-mono text-data-mono font-bold shadow-sm transition-all';
+    });
+  });
+</script></main><div class="fixed bottom-0 left-0 right-0 z-40 flex justify-center pointer-events-none pb-4"></div><footer class="w-full bg-surface-container-low py-8 pb-32"></footer>
+
+</body></html>

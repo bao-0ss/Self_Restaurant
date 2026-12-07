@@ -1,0 +1,646 @@
+<!DOCTYPE html><html class="h-full bg-slate-50 text-slate-800" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Sơ Đồ Chọn Chỗ &amp; Dịch Vụ - G-Gaming Center &amp; Lounge</title>
+<!-- Tailwind CSS CDN with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#bf542c',
+              hover: '#9f3c16',
+              light: '#ffdbcf'
+            },
+            surface: {
+              DEFAULT: '#ffffff',
+              subtle: '#f8fafc',
+              border: '#e2e8f0'
+            }
+          },
+          boxShadow: {
+            'light-card': '0 4px 20px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04)',
+            'selected-glow': '0 0 16px rgba(234, 88, 12, 0.5)'
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Custom Floor Styles -->
+<style data-purpose="light-mode-effects">
+    /* Architectural floor boundary & subtle light perspective */
+    .arena-boundary {
+      background: radial-gradient(circle at 50% 30%, #ffffff 0%, #f8fafc 85%);
+      box-shadow: 0 10px 40px -10px rgba(15, 23, 42, 0.1), inset 0 0 40px rgba(226, 232, 240, 0.4);
+    }
+    
+    .dashed-path {
+      stroke-dasharray: 6 6;
+      animation: dashMove 30s linear infinite;
+    }
+    
+    @keyframes dashMove {
+      to {
+        stroke-dashoffset: -100;
+      }
+    }
+
+    /* Custom scrollbars for light mode */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+<!-- END: Custom Floor Styles -->
+</head>
+<body class="h-full flex flex-col font-sans antialiased overflow-x-hidden select-none bg-[#f8f9fa] text-slate-800">
+<!-- BEGIN: FilterAndLegendBar -->
+<section class="bg-white border-b border-slate-200 py-3 px-6 flex flex-wrap items-center justify-between gap-4 text-xs z-30 shadow-sm" data-purpose="user-guidance-bar">
+<!-- Seat Categories Filters -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1 sm:pb-0" id="filter-container">
+<span class="text-slate-500 font-medium whitespace-nowrap mr-1 flex items-center gap-1.5">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="filter" aria-hidden="true" class="lucide lucide-filter w-3.5 h-3.5 text-primary"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"></path></svg> Lọc khu vực:
+</span>
+<button class="filter-btn px-3.5 py-1.5 rounded-lg font-semibold transition bg-slate-100 text-slate-600 border border-slate-200" onclick="filterSeats('all')">Tất cả (68)</button>
+<button class="filter-btn px-3.5 py-1.5 rounded-lg hover:text-slate-900 hover:bg-slate-200 font-medium transition bg-slate-100 text-slate-600 border border-slate-200" onclick="filterSeats('vip')">Sân VIP (69-71)</button>
+<button class="filter-btn px-3.5 py-1.5 rounded-lg hover:text-slate-900 hover:bg-slate-200 font-medium transition bg-primary text-white shadow-sm" onclick="filterSeats('center')">Khu Trung Tâm (01-30)</button>
+<button class="filter-btn px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:text-slate-900 hover:bg-slate-200 border border-slate-200 font-medium transition" onclick="filterSeats('wing')">Khu Cánh Riêng Tư</button>
+<button class="filter-btn px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:text-slate-900 hover:bg-slate-200 border border-slate-200 font-medium transition" onclick="filterSeats('lounge')">Khu Cụm Ghế Đôi Phía Nam</button>
+</div>
+<!-- Color Legend for Customer -->
+<div class="flex items-center gap-6 text-slate-600 font-medium">
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-teal-50 border-2 border-teal-500 shadow-sm"></span>
+<span>Bàn trống (Chọn được)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-amber-100 border-2 border-amber-500"></span>
+<span>Đang có khách</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-orange-600 border border-orange-400 shadow-sm animate-pulse"></span>
+<span class="text-orange-700 font-bold">Đang chọn</span>
+</div>
+</div>
+</section>
+<!-- END: FilterAndLegendBar -->
+<!-- BEGIN: MainContent -->
+<main class="flex-1 relative flex overflow-hidden">
+<!-- Interactive Map Canvas Area -->
+<div class="flex-1 overflow-auto p-4 md:p-8 flex items-center justify-center relative bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:24px_24px] bg-slate-50/70">
+<!-- Ambient Subtle Backdrops -->
+<div class="absolute inset-0 pointer-events-none flex justify-between px-10 opacity-30">
+<div class="w-72 h-full bg-gradient-to-r from-orange-100/40 to-transparent blur-3xl"></div>
+<div class="w-72 h-full bg-gradient-to-l from-teal-100/40 to-transparent blur-3xl"></div>
+</div>
+<!-- Sponsor Badges -->
+<div class="absolute top-4 left-8 text-xs font-extrabold tracking-wider text-slate-800 uppercase flex items-center gap-2 bg-white/80 backdrop-blur-sm px-3 py-1.5 rounded-md border border-slate-200 shadow-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>&nbsp;ARENA WING
+</div>
+<!-- Floor Plan Blueprint Board -->
+<div class="relative w-[1020px] h-[780px] bg-white rounded-3xl border border-slate-300 p-6 arena-boundary shadow-light-card transition-all">
+<!-- SVG Visual Pathways & Zones Lines -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+<!-- Outer Architectural Boundary -->
+<polygon fill="none" points="510,40 680,180 780,240 850,560 880,680 730,680 650,750 370,750 290,680 150,680 160,530 250,420 340,180" stroke="#94a3b8" stroke-width="2"></polygon>
+<!-- Dashed Customer Walking Pathways -->
+<!-- Main Vertical Spine Corridor -->
+<line class="dashed-path" opacity="0.8" stroke="#64748b" stroke-width="1.8" x1="475" x2="475" y1="90" y2="730"></line>
+<line class="dashed-path" opacity="0.8" stroke="#64748b" stroke-width="1.8" x1="545" x2="545" y1="90" y2="730"></line>
+<!-- Cross Intersections to Facilities -->
+<line class="dashed-path" opacity="0.7" stroke="#64748b" stroke-width="1.8" x1="280" x2="475" y1="460" y2="460"></line>
+<line class="dashed-path" opacity="0.7" stroke="#64748b" stroke-width="1.8" x1="260" x2="475" y1="570" y2="570"></line>
+<line class="dashed-path" opacity="0.7" stroke="#64748b" stroke-width="1.8" x1="545" x2="780" y1="460" y2="460"></line>
+<line class="dashed-path" opacity="0.7" stroke="#64748b" stroke-width="1.8" x1="545" x2="760" y1="570" y2="570"></line>
+<line class="dashed-path" opacity="0.6" stroke="#64748b" stroke-width="1.8" x1="545" x2="660" y1="210" y2="210"></line>
+<!-- Pathway to Restrooms and Cashier -->
+<line class="dashed-path" opacity="0.7" stroke="#64748b" stroke-width="1.8" x1="320" x2="220" y1="620" y2="720"></line>
+</svg>
+<!-- BEGIN: Functional Facilities Overlay -->
+<!-- 1. Snack & Beverage Bar -->
+<div class="absolute w-36 h-12 rounded-lg bg-emerald-50 border-2 border-emerald-500 shadow-sm flex flex-col items-center justify-center cursor-pointer hover:bg-emerald-100 transition z-20 group left-[225px] top-[490px]" id="snack-bar-facility" onclick="openMenuModal()">
+<div class="flex items-center gap-1.5 text-emerald-800 font-bold text-xs uppercase tracking-wide">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="coffee" aria-hidden="true" class="lucide lucide-coffee w-3.5 h-3.5 text-emerald-600 group-hover:scale-110 transition"><path d="M10 2v2"></path><path d="M14 2v2"></path><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path><path d="M6 2v2"></path></svg>
+<span>Đồ Ăn &amp; Đồ Uống</span>
+</div>
+<span class="text-[9px] font-medium text-emerald-700">Nhấn để xem Menu gọi món</span>
+</div>
+<!-- 2. Cashier Counter ("quầy thu ngân") -->
+<div class="absolute top-[550px] w-28 h-10 -rotate-12 rounded-md bg-white border border-slate-300 shadow-sm flex items-center justify-center text-slate-700 text-xs font-semibold gap-1.5 hover:border-primary hover:text-primary transition cursor-pointer left-[225px]" title="Hỗ trợ thanh toán và nạp tài khoản">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wallet" aria-hidden="true" class="lucide lucide-wallet w-3.5 h-3.5 text-primary"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+<span>Quầy Thu Ngân</span>
+</div>
+<!-- 3. Restrooms ("phòng vệ sinh") -->
+<div class="absolute top-[620px] left-[225px] flex flex-col gap-2">
+<div class="w-24 h-11 rounded-md bg-white border border-slate-300 shadow-sm flex items-center justify-center gap-1.5 text-slate-700 text-xs font-medium hover:border-slate-400 transition">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bath" aria-hidden="true" class="lucide lucide-bath w-3.5 h-3.5 text-indigo-600"><path d="M10 4 8 6"></path><path d="M17 19v2"></path><path d="M2 12h20"></path><path d="M7 19v2"></path><path d="M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path></svg>
+<span>Phòng Vệ Sinh</span>
+</div>
+<div class="w-24 h-11 rounded-md bg-white border border-slate-300 shadow-sm flex items-center justify-center gap-1.5 text-slate-700 text-xs font-medium hover:border-slate-400 transition">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bath" aria-hidden="true" class="lucide lucide-bath w-3.5 h-3.5 text-indigo-600"><path d="M10 4 8 6"></path><path d="M17 19v2"></path><path d="M2 12h20"></path><path d="M7 19v2"></path><path d="M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path></svg>
+<span>Phòng Vệ Sinh</span>
+</div>
+</div>
+<!-- 4. Smoking Room ("Phòng hút thuốc") -->
+<div class="absolute bottom-[28px] right-[170px] w-28 h-20 rounded-lg bg-amber-50/80 border border-amber-300 flex flex-col items-center justify-center text-amber-900 text-xs font-medium p-2 text-center hover:border-amber-400 shadow-sm transition">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cigarette" aria-hidden="true" class="lucide lucide-cigarette w-4 h-4 mb-1 text-amber-700"><path d="M17 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h14"></path><path d="M18 8c0-2.5-2-2.5-2-5"></path><path d="M21 16a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M22 8c0-2.5-2-2.5-2-5"></path><path d="M7 12v4"></path></svg>
+<span class="font-bold">Phòng Hút Thuốc</span>
+<span class="text-[9px] text-amber-700 font-medium">(Hệ thống hút khí)</span>
+</div>
+<!-- 5. Emergency Exit Signs -->
+<div class="absolute top-[395px] flex items-center gap-1 text-[10px] text-emerald-800 bg-emerald-100/80 px-2 py-0.5 rounded border border-emerald-300 font-semibold shadow-xs left-[270px]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="door-open" aria-hidden="true" class="lucide lucide-door-open w-3 h-3 text-emerald-700"><path d="M10 21H2"></path><path d="M10 3H7a2 2 0 00-2 2v16"></path><path d="M14 12h.01"></path><path d="M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z"></path><path d="M22 21h-3"></path></svg> Lối Thoát
+</div>
+<!-- END: Functional Facilities Overlay -->
+<!-- BEGIN: Exact Seating Layout Implementation -->
+<!-- SECTION A: TOP VIP STAGE POD (Seats: 71, 68, 70, 67, 69, 66) -->
+<div class="absolute top-[40px] left-[460px] w-[100px] flex flex-col items-center p-2 rounded-xl bg-amber-50/80 border-2 border-amber-300 shadow-sm" data-zone="vip" style="opacity: 0.3; transform: scale(1);">
+<div class="text-[9px] font-extrabold text-amber-800 uppercase tracking-widest mb-1.5 flex items-center gap-1">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trophy" aria-hidden="true" class="lucide lucide-trophy w-2.5 h-2.5 text-amber-600"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"></path><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"></path><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"></path><path d="M4 22h16"></path><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"></path></svg> Sân VIP
+</div>
+<!-- 3 rows of paired seats -->
+<div class="grid grid-cols-2 gap-1.5">
+<button class="seat-btn seat-teal" data-zone="vip" id="seat-71" onclick="selectSeat('71', 'VIP', '20.000đ', 'Core i9 14900K • RTX 4090 • Màn 360Hz')" style="opacity: 0.3; transform: scale(1);">-71</button>
+<button class="seat-btn seat-occupied" data-zone="vip" id="seat-68" onclick="selectSeat('68', 'VIP', '20.000đ', 'Core i9 14900K • RTX 4090 • Màn 360Hz')" title="Bàn 68 hiện đang có người ngồi" style="opacity: 0.3; transform: scale(1);">-68</button>
+<button class="seat-btn seat-teal" data-zone="vip" id="seat-70" onclick="selectSeat('70', 'VIP', '20.000đ', 'Core i9 14900K • RTX 4090 • Màn 360Hz')" style="opacity: 0.3; transform: scale(1);">-70</button>
+<button class="seat-btn seat-teal" data-zone="vip" id="seat-67" onclick="selectSeat('67', 'VIP', '20.000đ', 'Core i9 14900K • RTX 4090 • Màn 360Hz')" style="opacity: 0.3; transform: scale(1);">-67</button>
+<!-- Seat 69 is highlighted special in reference image -->
+<button class="seat-btn bg-amber-400 text-slate-900 font-bold border border-amber-500 hover:brightness-105" data-zone="vip" id="seat-69" onclick="selectSeat('69', 'VIP', '20.000đ', 'Core i9 14900K • RTX 4090 • Màn 360Hz')" style="opacity: 0.3; transform: scale(1);">-69</button>
+<button class="seat-btn seat-teal" data-zone="vip" id="seat-66" onclick="selectSeat('66', 'VIP', '20.000đ', 'Core i9 14900K • RTX 4090 • Màn 360Hz')" style="opacity: 0.3; transform: scale(1);">-66</button>
+</div>
+</div>
+<!-- SECTION B: CENTRAL ARENA ROWS (Facing Battle Desks) -->
+<div class="absolute top-[175px] left-[415px] flex flex-col gap-6" data-zone="center" style="opacity: 1; transform: scale(1.02);">
+<!-- Central Row 1: Top 30-26, Bottom 21-25 -->
+<div class="p-2.5 rounded-xl bg-slate-50 border border-slate-300 shadow-sm">
+<!-- Screen back monitors graphic -->
+<div class="flex justify-between px-2 mb-1 text-[8px] text-slate-500 font-mono font-semibold">
+<span>◄ DÃY CHIẾN ĐẤU A (5vs5) ►</span>
+</div>
+<!-- Row 30 down to 26 -->
+<div class="grid grid-cols-5 gap-1.5 mb-1.5">
+<button class="seat-btn seat-teal" id="seat-30" onclick="selectSeat('30', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">30</button>
+<button class="seat-btn seat-teal" id="seat-29" onclick="selectSeat('29', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">29</button>
+<button class="seat-btn seat-teal" id="seat-28" onclick="selectSeat('28', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">28</button>
+<button class="seat-btn seat-occupied" id="seat-27" onclick="selectSeat('27', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')" title="Bàn 27 hiện đang có người ngồi">27</button>
+<button class="seat-btn seat-selected" id="seat-26" onclick="selectSeat('26', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">26</button>
+</div>
+<!-- Row 21 to 25 (facing) -->
+<div class="grid grid-cols-5 gap-1.5">
+<button class="seat-btn seat-teal" id="seat-21" onclick="selectSeat('21', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-21</button>
+<button class="seat-btn seat-occupied" id="seat-22" onclick="selectSeat('22', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')" title="Bàn 22 hiện đang có người ngồi">-22</button>
+<button class="seat-btn seat-teal" id="seat-23" onclick="selectSeat('23', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-23</button>
+<button class="seat-btn seat-teal" id="seat-24" onclick="selectSeat('24', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-24</button>
+<button class="seat-btn seat-teal" id="seat-25" onclick="selectSeat('25', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-25</button>
+</div>
+</div>
+<!-- Central Row 2: Top 20-16, Bottom 11-15 -->
+<div class="p-2.5 rounded-xl bg-slate-50 border border-slate-300 shadow-sm">
+<div class="grid grid-cols-5 gap-1.5 mb-1.5">
+<button class="seat-btn seat-teal" id="seat-20" onclick="selectSeat('20', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-20</button>
+<button class="seat-btn seat-teal" id="seat-19" onclick="selectSeat('19', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-19</button>
+<button class="seat-btn seat-teal" id="seat-18" onclick="selectSeat('18', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-18</button>
+<button class="seat-btn seat-teal" id="seat-17" onclick="selectSeat('17', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-17</button>
+<button class="seat-btn seat-teal" id="seat-16" onclick="selectSeat('16', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-16</button>
+</div>
+<div class="grid grid-cols-5 gap-1.5">
+<button class="seat-btn seat-teal" id="seat-11" onclick="selectSeat('11', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-11</button>
+<button class="seat-btn seat-teal" id="seat-12" onclick="selectSeat('12', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-12</button>
+<button class="seat-btn seat-teal" id="seat-13" onclick="selectSeat('13', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-13</button>
+<button class="seat-btn seat-occupied" id="seat-14" onclick="selectSeat('14', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')" title="Bàn 14 hiện đang có người ngồi">-14</button>
+<button class="seat-btn seat-teal" id="seat-15" onclick="selectSeat('15', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-15</button>
+</div>
+</div>
+<!-- Central Row 3: Top 10-06, Bottom 01-05 -->
+<div class="p-2.5 rounded-xl bg-slate-50 border border-slate-300 shadow-sm">
+<div class="grid grid-cols-5 gap-1.5 mb-1.5">
+<button class="seat-btn seat-teal" id="seat-10" onclick="selectSeat('10', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-10</button>
+<button class="seat-btn seat-teal" id="seat-09" onclick="selectSeat('09', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-09</button>
+<button class="seat-btn seat-occupied" id="seat-08" onclick="selectSeat('08', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')" title="Bàn 08 hiện đang có người ngồi">-08</button>
+<button class="seat-btn seat-teal" id="seat-07" onclick="selectSeat('07', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-07</button>
+<button class="seat-btn seat-teal" id="seat-06" onclick="selectSeat('06', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-06</button>
+</div>
+<div class="grid grid-cols-5 gap-1.5">
+<button class="seat-btn seat-teal" id="seat-01" onclick="selectSeat('01', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-01</button>
+<button class="seat-btn seat-occupied" id="seat-02" onclick="selectSeat('02', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')" title="Bàn 02 hiện đang có người ngồi">-02</button>
+<button class="seat-btn seat-teal" id="seat-03" onclick="selectSeat('03', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-03</button>
+<button class="seat-btn seat-teal" id="seat-04" onclick="selectSeat('04', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-04</button>
+<button class="seat-btn seat-teal" id="seat-05" onclick="selectSeat('05', 'Khu Đấu Trung Tâm', '15.000đ', 'i7 14700KF • RTX 4070Ti • 240Hz')">-05</button>
+</div>
+</div>
+</div>
+<!-- SECTION C: LEFT WING PODS (Seats: 72, 74 & 73) -->
+<div class="absolute top-[310px] left-[390px]" data-zone="wing" style="opacity: 0.3; transform: scale(1);">
+<button class="seat-btn seat-teal" id="seat-72" onclick="selectSeat('72', 'Khu Cánh Riêng Tư', '16.000đ', 'i7 • RTX 4080 • Yên tĩnh view đẹp')">-72</button>
+</div>
+<div class="absolute top-[375px] left-[380px] flex gap-1.5 p-1 rounded-lg bg-slate-100 border border-slate-300" data-zone="wing" style="opacity: 0.3; transform: scale(1);">
+<button class="seat-btn seat-teal" id="seat-74" onclick="selectSeat('74', 'Khu Cánh Đôi', '16.000đ', 'i7 • RTX 4080 • Cặp đôi Stream')">-74</button>
+<button class="seat-btn seat-teal" id="seat-73" onclick="selectSeat('73', 'Khu Cánh Đôi', '16.000đ', 'i7 • RTX 4080 • Cặp đôi Stream')">-73</button>
+</div>
+<!-- SECTION D: RIGHT WING PODS (Seats: 65, 63-64, 60-62, 56-59) -->
+<div class="absolute top-[280px] right-[320px]" data-zone="wing" style="opacity: 0.3; transform: scale(1);">
+<button class="seat-btn seat-teal" id="seat-65" onclick="selectSeat('65', 'Khu Ghế Độc Bản', '17.000đ', 'Ghế Gaming bọc da • Màn cong Ultrawide')">65</button>
+</div>
+<div class="absolute top-[330px] right-[290px] flex gap-1.5 p-1 rounded-lg bg-slate-100 border border-slate-300" data-zone="wing" style="opacity: 0.3; transform: scale(1);">
+<button class="seat-btn seat-teal" id="seat-63" onclick="selectSeat('63', 'Cụm Ghế Phụ Tác Chiến', '15.000đ', 'i7 13700 • RTX 4070')">-63</button>
+<button class="seat-btn seat-teal" id="seat-64" onclick="selectSeat('64', 'Cụm Ghế Phụ Tác Chiến', '15.000đ', 'i7 13700 • RTX 4070')">-64</button>
+</div>
+<div class="absolute top-[410px] right-[260px] flex gap-1.5 p-1.5 rounded-lg bg-slate-100 border border-slate-300" data-zone="wing" style="opacity: 0.3; transform: scale(1);">
+<button class="seat-btn seat-teal" id="seat-60" onclick="selectSeat('60', 'Cụm Tác Chiến 3 Người', '15.000đ', 'Bộ 3 người • Phù hợp leo rank')">-60</button>
+<button class="seat-btn seat-teal" id="seat-61" onclick="selectSeat('61', 'Cụm Tác Chiến 3 Người', '15.000đ', 'Bộ 3 người • Phù hợp leo rank')">-61</button>
+<button class="seat-btn seat-teal" id="seat-62" onclick="selectSeat('62', 'Cụm Tác Chiến 3 Người', '15.000đ', 'Bộ 3 người • Phù hợp leo rank')">-62</button>
+</div>
+<div class="absolute top-[490px] right-[230px] flex gap-1.5 p-1.5 rounded-lg bg-slate-100 border border-slate-300" data-zone="wing" style="opacity: 0.3; transform: scale(1);">
+<button class="seat-btn seat-teal" id="seat-56" onclick="selectSeat('56', 'Dãy Phía Đông', '14.000đ', 'RTX 4060Ti • 180Hz IPS')">-56</button>
+<button class="seat-btn seat-occupied" id="seat-57" onclick="selectSeat('57', 'Dãy Phía Đông', '14.000đ', 'RTX 4060Ti • 180Hz IPS')" title="Bàn 57 hiện đang có người ngồi">-57</button>
+<button class="seat-btn seat-teal" id="seat-58" onclick="selectSeat('58', 'Dãy Phía Đông', '14.000đ', 'RTX 4060Ti • 180Hz IPS')">-58</button>
+<button class="seat-btn seat-teal" id="seat-59" onclick="selectSeat('59', 'Dãy Phía Đông', '14.000đ', 'RTX 4060Ti • 180Hz IPS')">-59</button>
+</div>
+<!-- SECTION E: BOTTOM POD COLUMNS (Lounge / Pairs / Groups) -->
+<div class="absolute bottom-[28px] left-[430px] flex gap-6" data-zone="lounge" style="opacity: 0.3; transform: scale(1);">
+<!-- Column 1 (Left): 31/35, 32/36, 33/37, 34/38 -->
+<div class="flex flex-col gap-1 p-2 rounded-xl bg-slate-50 border border-slate-300 shadow-sm">
+<span class="text-[8px] text-center text-slate-500 font-mono font-bold">CỤM 1</span>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-31" onclick="selectSeat('31', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-31</button>
+<button class="seat-btn seat-selected" id="seat-35" onclick="selectSeat('35', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-35</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-32" onclick="selectSeat('32', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-32</button>
+<button class="seat-btn seat-teal" id="seat-36" onclick="selectSeat('36', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-36</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-occupied" id="seat-33" onclick="selectSeat('33', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')" title="Bàn 33 hiện đang có người ngồi">-33</button>
+<button class="seat-btn seat-teal" id="seat-37" onclick="selectSeat('37', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-37</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-34" onclick="selectSeat('34', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-34</button>
+<button class="seat-btn seat-teal" id="seat-38" onclick="selectSeat('38', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">38</button>
+</div>
+</div>
+<!-- Column 2 (Center): 39/46, 40/45, 41/44, 42/43 -->
+<div class="flex flex-col gap-1 p-2 rounded-xl bg-slate-50 border border-slate-300 shadow-sm">
+<span class="text-[8px] text-center text-slate-500 font-mono font-bold">CỤM 2</span>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-39" onclick="selectSeat('39', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-39</button>
+<button class="seat-btn seat-teal" id="seat-46" onclick="selectSeat('46', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-46</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-40" onclick="selectSeat('40', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-40</button>
+<button class="seat-btn seat-teal" id="seat-45" onclick="selectSeat('45', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-45</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-occupied" id="seat-41" onclick="selectSeat('41', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')" title="Bàn 41 hiện đang có người ngồi">-41</button>
+<button class="seat-btn seat-teal" id="seat-44" onclick="selectSeat('44', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-44</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-42" onclick="selectSeat('42', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-42</button>
+<button class="seat-btn seat-teal" id="seat-43" onclick="selectSeat('43', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-43</button>
+</div>
+</div>
+<!-- Column 3 (Right): 47/54, 48/53, 49/52, 50/51 -->
+<div class="flex flex-col gap-1 p-2 rounded-xl bg-slate-50 border border-slate-300 shadow-sm">
+<span class="text-[8px] text-center text-slate-500 font-mono font-bold">CỤM 3</span>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-47" onclick="selectSeat('47', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-47</button>
+<button class="seat-btn seat-teal" id="seat-54" onclick="selectSeat('54', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-54</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-occupied" id="seat-48" onclick="selectSeat('48', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')" title="Bàn 48 hiện đang có người ngồi">-48</button>
+<button class="seat-btn seat-teal" id="seat-53" onclick="selectSeat('53', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-53</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-49" onclick="selectSeat('49', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-49</button>
+<button class="seat-btn seat-teal" id="seat-52" onclick="selectSeat('52', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-52</button>
+</div>
+<div class="flex gap-1.5">
+<button class="seat-btn seat-teal" id="seat-50" onclick="selectSeat('50', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-50</button>
+<button class="seat-btn seat-teal" id="seat-51" onclick="selectSeat('51', 'Cụm Ghế Đôi', '14.000đ', 'i5 14600K • RTX 4060')">-51</button>
+</div>
+</div>
+<!-- Solo Corner Seat 55 -->
+<div class="self-start mt-4 ml-1">
+<button class="seat-btn seat-teal" id="seat-55" onclick="selectSeat('55', 'Ghế Góc Riêng Biệt', '14.000đ', 'Gần lối ra &amp; Phòng hút thuốc')">-55</button>
+</div>
+</div>
+<!-- END: Exact Seating Layout Implementation -->
+</div>
+</div>
+</main>
+<!-- END: MainContent -->
+<!-- BEGIN: BottomSelectionBar (User Order & Booking Drawer) -->
+<aside class="fixed bottom-0 inset-x-0 bg-white/95 border-t border-slate-200 backdrop-blur-md px-6 py-4 z-40 transform transition-transform duration-300 shadow-2xl flex flex-wrap items-center justify-between gap-4" id="selection-bar">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-orange-50 border border-orange-200 flex items-center justify-center text-primary shadow-sm">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="monitor" aria-hidden="true" class="lucide lucide-monitor w-6 h-6"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="text-xs uppercase tracking-wider text-primary font-bold" id="drawer-zone">Khu Đấu Trung Tâm</span>
+<span class="text-xs text-slate-500">• Bàn số:</span>
+<span class="text-lg font-black text-slate-900 px-2 py-0.5 rounded bg-slate-100 border border-slate-300" id="drawer-seat-num">26</span>
+</div>
+
+</div>
+</div>
+<div class="flex items-center gap-6">
+
+<div class="flex items-center gap-2.5">
+<button class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-xs font-semibold text-slate-700 shadow-sm transition flex items-center gap-2" onclick="openMenuModal()">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="utensils" aria-hidden="true" class="lucide lucide-utensils w-4 h-4 text-emerald-600"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg>
+<span>Gọi Món Đem Tới Bàn</span>
+</button>
+<button class="px-6 py-2.5 rounded-xl bg-primary hover:bg-primary-hover font-bold text-white text-xs tracking-wider uppercase transition shadow-md flex items-center gap-2" onclick="confirmBooking()">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle" aria-hidden="true" class="lucide lucide-check-circle w-4 h-4 text-white"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11 3 3L22 4"></path></svg>
+<span>Xác Nhận Giữ Chỗ Ngay</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- END: BottomSelectionBar -->
+<!-- BEGIN: SnackAndFoodMenuModal -->
+<div class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden" id="menu-modal">
+<div class="bg-white border border-slate-200 rounded-2xl w-full max-w-2xl max-h-[85vh] flex flex-col overflow-hidden shadow-2xl">
+<!-- Modal Header -->
+<div class="p-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="coffee" aria-hidden="true" class="lucide lucide-coffee w-4 h-4"><path d="M10 2v2"></path><path d="M14 2v2"></path><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path><path d="M6 2v2"></path></svg>
+</div>
+<div>
+<h3 class="font-bold text-base text-slate-900">Quầy Đồ Ăn Nhẹ &amp; Đồ Uống Phục Vụ Tại Bàn</h3>
+<p class="text-xs text-slate-500">Giao nhanh trực tiếp tới vị trí máy trong 5 - 10 phút</p>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200 transition" onclick="closeMenuModal()">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+</button>
+</div>
+<!-- Food & Drink Items -->
+<div class="p-6 overflow-y-auto space-y-5">
+<!-- Category: Đồ Uống -->
+<div>
+<h4 class="text-xs font-bold text-teal-700 uppercase tracking-wider mb-3">Đồ Uống &amp; Nước Tăng Lực Pha Chế</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center hover:border-slate-300 transition">
+<div>
+<p class="font-semibold text-slate-900">Cà Phê Muối Gaming Đặc Biệt</p>
+<span class="text-teal-700 font-bold">25.000đ</span>
+</div>
+<button class="px-3 py-1 rounded bg-teal-100 hover:bg-teal-600 text-teal-800 hover:text-white font-bold transition" onclick="addSnack('Cà Phê Muối')">Thêm</button>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center hover:border-slate-300 transition">
+<div>
+<p class="font-semibold text-slate-900">Trà Đào Cam Sả Khổng Lồ</p>
+<span class="text-teal-700 font-bold">30.000đ</span>
+</div>
+<button class="px-3 py-1 rounded bg-teal-100 hover:bg-teal-600 text-teal-800 hover:text-white font-bold transition" onclick="addSnack('Trà Đào Cam Sả')">Thêm</button>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center hover:border-slate-300 transition">
+<div>
+<p class="font-semibold text-slate-900">Redbull Thái Chanh Bạc Hà</p>
+<span class="text-teal-700 font-bold">28.000đ</span>
+</div>
+<button class="px-3 py-1 rounded bg-teal-100 hover:bg-teal-600 text-teal-800 hover:text-white font-bold transition" onclick="addSnack('Redbull Pha Chế')">Thêm</button>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center hover:border-slate-300 transition">
+<div>
+<p class="font-semibold text-slate-900">Trà Sữa Ô Long Nướng Trân Châu</p>
+<span class="text-teal-700 font-bold">35.000đ</span>
+</div>
+<button class="px-3 py-1 rounded bg-teal-100 hover:bg-teal-600 text-teal-800 hover:text-white font-bold transition" onclick="addSnack('Trà Sữa Ô Long')">Thêm</button>
+</div>
+</div>
+</div>
+<!-- Category: Đồ Ăn Nóng Nhanh -->
+<div>
+<h4 class="text-xs font-bold text-amber-700 uppercase tracking-wider mb-3">Món Ăn Nóng &amp; Ăn Vặt</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center hover:border-slate-300 transition">
+<div>
+<p class="font-semibold text-slate-900">Mì Trộn Indomie Bò Trứng Xúc Xích</p>
+<span class="text-amber-700 font-bold">38.000đ</span>
+</div>
+<button class="px-3 py-1 rounded bg-amber-100 hover:bg-amber-600 text-amber-800 hover:text-white font-bold transition" onclick="addSnack('Mì Trộn Indomie')">Thêm</button>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center hover:border-slate-300 transition">
+<div>
+<p class="font-semibold text-slate-900">Cơm Rang Dưa Bò Kim Chi</p>
+<span class="text-amber-700 font-bold">45.000đ</span>
+</div>
+<button class="px-3 py-1 rounded bg-amber-100 hover:bg-amber-600 text-amber-800 hover:text-white font-bold transition" onclick="addSnack('Cơm Rang Dưa Bò')">Thêm</button>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center hover:border-slate-300 transition">
+<div>
+<p class="font-semibold text-slate-900">Gà Xiên Que Sốt Cay Giòn</p>
+<span class="text-amber-700 font-bold">25.000đ</span>
+</div>
+<button class="px-3 py-1 rounded bg-amber-100 hover:bg-amber-600 text-amber-800 hover:text-white font-bold transition" onclick="addSnack('Gà Xiên Que')">Thêm</button>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center hover:border-slate-300 transition">
+<div>
+<p class="font-semibold text-slate-900">Khoai Tây Lắc Phô Mai BBQ</p>
+<span class="text-amber-700 font-bold">22.000đ</span>
+</div>
+<button class="px-3 py-1 rounded bg-amber-100 hover:bg-amber-600 text-amber-800 hover:text-white font-bold transition" onclick="addSnack('Khoai Tây Lắc')">Thêm</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="p-4 border-t border-slate-200 bg-slate-50 flex items-center justify-between">
+<span class="text-xs text-slate-600 font-medium" id="cart-status">Đã chọn: Chưa có món</span>
+<button class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition" onclick="closeMenuModal()">Lưu &amp; Tiếp Tục</button>
+</div>
+</div>
+</div>
+<!-- END: SnackAndFoodMenuModal -->
+<!-- BEGIN: Custom Seat Stylesheets -->
+<style data-purpose="seat-styling">
+    .seat-btn {
+      width: 32px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 700;
+      border-radius: 4px;
+      transition: all 0.15s ease-in-out;
+      cursor: pointer;
+    }
+
+    /* Available seats: Crisp light teal */
+    .seat-teal {
+      background-color: #f0fdfa;
+      border: 1.5px solid #0d9488;
+      color: #0f766e;
+      box-shadow: 0 1px 2px rgba(13, 148, 136, 0.1);
+    }
+
+    .seat-teal:hover {
+      background-color: #ccfbf1;
+      transform: scale(1.1);
+      box-shadow: 0 2px 8px rgba(13, 148, 136, 0.25);
+      color: #115e59;
+    }
+
+    /* Occupied state */
+    .seat-occupied {
+      background-color: #fef3c7 !important;
+      border: 1.5px solid #d97706 !important;
+      color: #92400e !important;
+      cursor: not-allowed;
+      opacity: 0.85;
+    }
+
+    /* Currently selected seat state */
+    .seat-selected {
+      background: linear-gradient(135deg, #ea580c, #c2410c) !important;
+      color: #ffffff !important;
+      border: 2px solid #ffffff !important;
+      font-weight: 900 !important;
+      transform: scale(1.15) !important;
+      box-shadow: 0 0 16px rgba(234, 88, 12, 0.6) !important;
+      animation: pulseSelection 1.8s infinite;
+      z-index: 25;
+    }
+
+    @keyframes pulseSelection {
+      0%, 100% { box-shadow: 0 0 12px rgba(234, 88, 12, 0.6); }
+      50% { box-shadow: 0 0 20px rgba(234, 88, 12, 0.9); }
+    }
+  </style>
+<!-- END: Custom Seat Stylesheets -->
+<!-- BEGIN: Interactive Seat Logic -->
+<script data-purpose="seating-interactivity">
+    // Current user selection state
+    let currentSelectedSeatId = null;
+    let selectedSnacksCount = 0;
+
+    // Simulate some already occupied seats (realistic customer view)
+    const occupiedSeatIds = ['02', '08', '14', '22', '27', '33', '41', '48', '57', '68'];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Mark occupied seats
+      occupiedSeatIds.forEach(id => {
+        const el = document.getElementById('seat-' + id);
+        if (el) {
+          el.classList.remove('seat-teal');
+          el.classList.add('seat-occupied');
+          el.title = 'Bàn ' + id + ' hiện đang có người ngồi';
+          el.onclick = () => {
+            alert('Bàn số ' + id + ' hiện đang có khách sử dụng. Quý khách vui lòng chọn vị trí có viền xanh dạ quang!');
+          };
+        }
+      });
+
+      // Initialize icons
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    });
+
+    // Seat selection handler
+    function selectSeat(seatNumber, zoneName, pricePerHour, specs) {
+      // Prevent selecting occupied seat
+      if (occupiedSeatIds.includes(seatNumber)) return;
+
+      // Remove previous selection styling
+      if (currentSelectedSeatId) {
+        const prevEl = document.getElementById('seat-' + currentSelectedSeatId);
+        if (prevEl && !occupiedSeatIds.includes(currentSelectedSeatId)) {
+          prevEl.classList.remove('seat-selected');
+          prevEl.classList.add('seat-teal');
+        }
+      }
+
+      // Add styling to new selection
+      currentSelectedSeatId = seatNumber;
+      const currentEl = document.getElementById('seat-' + seatNumber);
+      if (currentEl) {
+        currentEl.classList.remove('seat-teal');
+        currentEl.classList.add('seat-selected');
+      }
+
+      // Update and display Drawer
+      document.getElementById('drawer-seat-num').innerText = seatNumber;
+      document.getElementById('drawer-zone').innerText = zoneName;
+      document.getElementById('drawer-price').innerHTML = `${pricePerHour} <span class="text-xs font-normal text-slate-500">/giờ</span>`;
+      document.getElementById('drawer-specs').innerText = `Thông số vị trí: ${specs}`;
+
+      const drawer = document.getElementById('selection-bar');
+      drawer.classList.remove('translate-y-full');
+    }
+
+    // Category Filter Handler
+    function filterSeats(category) {
+      // Highlight active button
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-primary', 'text-white', 'shadow-sm');
+        btn.classList.add('bg-slate-100', 'text-slate-600', 'border', 'border-slate-200');
+      });
+      event.target.classList.remove('bg-slate-100', 'text-slate-600', 'border', 'border-slate-200');
+      event.target.classList.add('bg-primary', 'text-white', 'shadow-sm');
+
+      // Highlight corresponding nodes on arena
+      const allZoneElements = document.querySelectorAll('[data-zone]');
+      if (category === 'all') {
+        allZoneElements.forEach(el => el.style.opacity = '1');
+      } else {
+        allZoneElements.forEach(el => {
+          if (el.getAttribute('data-zone') === category) {
+            el.style.opacity = '1';
+            el.style.transform = 'scale(1.02)';
+          } else {
+            el.style.opacity = '0.3';
+            el.style.transform = 'scale(1)';
+          }
+        });
+      }
+    }
+
+    // Modal Operations
+    function openMenuModal() {
+      document.getElementById('menu-modal').classList.remove('hidden');
+    }
+
+    function closeMenuModal() {
+      document.getElementById('menu-modal').classList.add('hidden');
+    }
+
+    function addSnack(name) {
+      selectedSnacksCount++;
+      document.getElementById('cart-status').innerText = `Đã chọn (${selectedSnacksCount} món) • Món mới nhất: ${name}`;
+    }
+
+    // Confirm Booking Action
+    function confirmBooking() {
+      if (!currentSelectedSeatId) return;
+      alert(`🎉 ĐÃ ĐẶT CHỖ THÀNH CÔNG!\n\n• Vị trí: Bàn ${currentSelectedSeatId}\n• Nhân viên quầy đã nhận thông báo và bật nguồn máy tính cho quý khách.\n• Chúc quý khách có trải nghiệm tuyệt vời tại G-Gaming Center!`);
+    }
+  </script>
+<!-- END: Interactive Seat Logic -->
+
+
+
+
+
+
+</body></html>

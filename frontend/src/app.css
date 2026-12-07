@@ -1,0 +1,39 @@
+/*
+ * Nền tảng giao diện của Self Restaurant — Tailwind CSS 4.
+ *
+ * - @theme: token thiết kế (màu, font, breakpoint). Mỗi --color-* sinh ra utility
+ *   (bg-brand, text-navy, border-line…), nên markup không cần màu hard-code.
+ * - @layer base: style gốc cho thẻ (thay cho reboot của Bootstrap).
+ * - @layer components: các mẫu lặp ở nhiều nơi (nút, thẻ, badge, ô nhập, bảng).
+ *   Nằm trong @layer nên utility viết ngay trên phần tử luôn ghi đè được.
+ * - mobile.css (import ngay sau file này) giữ nguyên phần chỉnh cho điện thoại.
+ */
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+
+  /* Bootstrap cũng dùng sm/md/lg là 576/768/992. Tailwind mặc định xl là 1280
+     nên ghi đè lại thành 1200 và thêm xxl 1400 để khớp hệ lưới cũ. */
+  --breakpoint-xs: 36rem;
+  --breakpoint-xl: 75rem;
+  --breakpoint-xxl: 87.5rem;
+
+  /* Màu thương hiệu. Tên ngắn để đọc thuận: bg-brand, text-navy, border-line… */
+  --color-brand: #f36b3d;
+  --color-brand-dark: #e85b31;
+  --color-navy: #253b53;
+  --color-navy-dark: #1d2f43;
+  --color-ink: #18202b;
+  --color-page: #f7f8fa;
+  --color-warm: #fbfaf9;
+  --color-line: #e2e8f0;
+  --color-muted: #64748b;
+  --color-subtle: #94a3b8;
+  --color-tint: #fff5ef;
+  --color-tint-strong: #fff0e9;
+
+  /* Vành đai nội dung (thay cho .container-xl / .container của Bootstrap). */
+  --container-page: 1280px;
+  --container-kiosk: 1140px;
+}

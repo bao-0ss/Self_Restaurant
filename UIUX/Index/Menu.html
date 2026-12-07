@@ -1,0 +1,1952 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="web_standard" name="shell-type" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @layer base {
+        html,
+        body {
+          margin: 0;
+          padding: 0;
+        }
+        body {
+          overscroll-behavior: none;
+        }
+        main > :first-child {
+          margin-top: 0 !important;
+        }
+        main > :last-child {
+          margin-bottom: 0 !important;
+        }
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#edecff",
+              background: "#fbf8ff",
+              "inverse-on-surface": "#f1efff",
+              "tertiary-fixed": "#ffdeae",
+              "primary-fixed": "#ffdbcf",
+              error: "#ba1a1a",
+              "inverse-surface": "#2d2f44",
+              "outline-variant": "#dec0b7",
+              "secondary-fixed-dim": "#ffb4a1",
+              "tertiary-container": "#9c6b00",
+              "inverse-primary": "#ffb59c",
+              "on-secondary-fixed": "#3c0800",
+              secondary: "#9a442d",
+              "on-primary-container": "#fffbff",
+              primary: "#9f3c16",
+              "surface-container-highest": "#e0e0fc",
+              "on-secondary-container": "#742814",
+              surface: "#fbf8ff",
+              "on-primary": "#ffffff",
+              "surface-container-low": "#f4f2ff",
+              "error-container": "#ffdad6",
+              "secondary-fixed": "#ffdbd2",
+              "on-tertiary-container": "#fffbff",
+              "on-secondary-fixed-variant": "#7c2e19",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#604100",
+              outline: "#8a726a",
+              "surface-container-lowest": "#ffffff",
+              "surface-variant": "#e0e0fc",
+              "on-error-container": "#93000a",
+              "on-background": "#181a2e",
+              "on-surface-variant": "#57423b",
+              "tertiary-fixed-dim": "#fdba45",
+              "primary-fixed-dim": "#ffb59c",
+              "surface-bright": "#fbf8ff",
+              "on-error": "#ffffff",
+              "surface-tint": "#a23e18",
+              "on-primary-fixed-variant": "#822801",
+              "on-surface": "#181a2e",
+              "surface-dim": "#d7d8f4",
+              "on-secondary": "#ffffff",
+              tertiary: "#7c5400",
+              "surface-container-high": "#e6e6ff",
+              "secondary-container": "#fc9174",
+              "primary-container": "#bf542c",
+              "on-tertiary-fixed": "#281900",
+              "on-primary-fixed": "#390c00",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              gutter: "1rem",
+              "space-sm": "0.5rem",
+              "space-xs": "0.25rem",
+              "space-md": "0.75rem",
+              "gutter-compact": "0.5rem",
+              margin: "1.5rem",
+              "margin-edge": "2rem",
+              "space-lg": "1rem",
+              "space-xl": "1.5rem",
+            },
+            fontFamily: {
+              "display-lg": ["Playfair Display"],
+              "label-md": ["Plus Jakarta Sans"],
+              "headline-xl": ["Playfair Display"],
+              "body-sm": ["Plus Jakarta Sans"],
+              "headline-lg": ["Playfair Display"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "headline-md": ["Plus Jakarta Sans"],
+              "label-sm": ["Plus Jakarta Sans"],
+              "data-mono": ["Plus Jakarta Sans"],
+              "title-sm": ["Plus Jakarta Sans"],
+              "display-sm": ["Playfair Display"],
+              "body-md": ["Plus Jakarta Sans"],
+            },
+            fontSize: {
+              "display-lg": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.03em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-xl": [
+                "26px",
+                {
+                  lineHeight: "32px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-sm": [
+                "13px",
+                {
+                  lineHeight: "18px",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-lg": [
+                "22px",
+                {
+                  lineHeight: "28px",
+                  fontWeight: "500",
+                },
+              ],
+              "body-lg": [
+                "16px",
+                {
+                  lineHeight: "24px",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-md": [
+                "18px",
+                {
+                  lineHeight: "24px",
+                  letterSpacing: "-0.005em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "14px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "600",
+                },
+              ],
+              "data-mono": [
+                "13px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+              "title-sm": [
+                "15px",
+                {
+                  lineHeight: "20px",
+                  fontWeight: "600",
+                },
+              ],
+              "display-sm": [
+                "32px",
+                {
+                  lineHeight: "38px",
+                  letterSpacing: "-0.015em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  fontWeight: "400",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background text-on-surface font-body-md text-body-md min-h-screen selection:bg-primary-fixed selection:text-on-primary-fixed"
+  >
+    <header
+      class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(43,45,66,0.05)]"
+    >
+      <div
+        class="h-16 w-full px-margin flex items-center justify-between gap-space-md"
+      >
+        <div class="flex items-center gap-space-md min-w-[260px]">
+          <div class="flex items-center gap-space-xs text-primary">
+            <span class="material-symbols-outlined text-[26px]"
+              >restaurant</span
+            >
+            <div class="flex flex-col">
+              <span
+                class="font-headline-md text-headline-md tracking-tight text-on-surface leading-none"
+                >Self_Restaurant</span
+              ><span
+                class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5"
+                >Michelin Experience</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="flex-1 max-w-xl mx-space-md hidden md:block">
+          <div class="relative flex items-center w-full">
+            <span
+              class="material-symbols-outlined absolute left-3 text-[18px] text-on-surface-variant pointer-events-none"
+              >search</span
+            ><input
+              class="w-full h-9 pl-9 pr-4 rounded bg-surface-container-lowest text-on-surface font-body-sm text-body-sm placeholder:text-on-surface-variant/60 shadow-[0_1px_3px_rgba(43,45,66,0.04)] focus:outline-none focus:ring-1 focus:ring-primary transition-all"
+              placeholder="Tìm món ăn, bàn đặt, dịch vụ..."
+              type="text"
+            />
+          </div>
+        </div>
+        <div class="flex items-center gap-space-md justify-end">
+          <button
+            aria-label="Thông báo"
+            class="relative w-9 h-9 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"
+            type="button"
+          >
+            <span class="material-symbols-outlined text-[20px]"
+              >notifications</span
+            ><span
+              class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"
+            ></span>
+          </button>
+          <div class="flex items-center gap-space-sm pl-space-xs">
+            <div
+              class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"
+            >
+              <span
+                class="material-symbols-outlined text-on-primary text-[18px]"
+                >person</span
+              >
+            </div>
+            <div class="hidden 2xl:flex flex-col text-left">
+              <span
+                class="font-label-md text-label-md text-on-surface leading-tight"
+                >Elena Rostova</span
+              ><span
+                class="font-label-sm text-label-sm text-tertiary font-semibold tracking-wide"
+                >Hạng Đồng / VIP</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main
+      class="relative w-full pt-16 pb-28 min-h-screen bg-surface-bright bg-[radial-gradient(#dec0b7_1px,transparent_1px)] [background-size:24px_24px]"
+    >
+      <div class="flex flex-col w-full">
+        <!-- Top Subtle Notification Bar -->
+
+        <!-- Hero & Filter Console -->
+        <section class="relative w-full px-margin pt-space-xl pb-space-lg">
+          <div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+            <!-- Editorial Title Header -->
+            <div
+              class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg"
+            >
+              <div class="max-w-3xl flex flex-col gap-space-xs">
+                <div class="flex items-center gap-space-xs text-primary">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-widest font-semibold"
+                    >Botanical Haute Cuisine • Le Menu Botanique</span
+                  >
+                  <span class="inline-block w-8 h-[1px] bg-primary/40"></span>
+                </div>
+                <h1
+                  class="font-display-lg text-display-lg text-on-surface tracking-tight"
+                >
+                  Thực Đơn Ẩm Thực &amp;
+                  <span class="italic font-normal text-primary"
+                    >Nghệ Thuật Hương Liệu</span
+                  >
+                </h1>
+                <p
+                  class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed"
+                >
+                  Khám phá bản hòa tấu hương vị tinh hoa tuyển chọn từ các loại
+                  thảo mộc hữu cơ, gia vị quý bản địa và nguyên liệu thượng hạng
+                  chuẩn sao Michelin.
+                </p>
+              </div>
+              <!-- Quick Summary Metrics -->
+              <div
+                class="flex items-center gap-space-md bg-surface-container-lowest p-space-md rounded-xl shadow-sm"
+              >
+                <div class="flex flex-col pr-space-md">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                    >Món Tinh Tuyển</span
+                  >
+                  <span
+                    class="font-headline-lg text-headline-lg text-primary font-semibold"
+                    >24 Món</span
+                  >
+                </div>
+                <div class="w-[1px] h-8 bg-outline-variant/30"></div>
+                <div class="flex flex-col pr-space-md">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                    >Hương Liệu Quý</span
+                  >
+                  <span
+                    class="font-headline-lg text-headline-lg text-tertiary font-semibold"
+                    >18 Loại</span
+                  >
+                </div>
+                <div class="w-[1px] h-8 bg-outline-variant/30"></div>
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                    >Hầm Rượu Đính Kèm</span
+                  >
+                  <span
+                    class="font-headline-lg text-headline-lg text-on-surface font-semibold"
+                    >120+ Nhãn</span
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Search & Multi-tier Filter Bar -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-md"
+            >
+              <!-- Search and Primary Category Row -->
+              <div
+                class="flex flex-col md:flex-row items-stretch md:items-center gap-space-md"
+              >
+                <div class="relative flex-1">
+                  <span
+                    class="material-symbols-outlined absolute left-3 top-2.5 text-[20px] text-on-surface-variant"
+                    >search</span
+                  ><input
+                    class="w-full h-11 pl-10 pr-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/70 focus:outline-none focus:ring-2 focus:ring-primary/40 transition-all"
+                    placeholder="Tìm kiếm món ăn, nốt hương thảo mộc hoặc gia vị trong thực đơn..."
+                    type="text"
+                  />
+                </div>
+                <div class="flex items-center gap-space-xs">
+                  <a
+                    href="#menu-section-a"
+                    class="h-10 px-3.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md whitespace-nowrap transition-all flex items-center gap-1.5"
+                    ><span
+                      class="material-symbols-outlined text-[16px] text-primary"
+                      >tasting</span
+                    ><span class="">A. Khai Vị</span></a
+                  ><a
+                    href="#menu-section-b"
+                    class="h-10 px-3.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md whitespace-nowrap transition-all flex items-center gap-1.5"
+                    ><span
+                      class="material-symbols-outlined text-[16px] text-primary"
+                      >skillet</span
+                    ><span class="">B. Món Chính</span></a
+                  ><a
+                    href="#menu-section-c"
+                    class="h-10 px-3.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md whitespace-nowrap transition-all flex items-center gap-1.5"
+                    ><span
+                      class="material-symbols-outlined text-[16px] text-primary"
+                      >bakery_dining</span
+                    ><span class="">C. Tráng Miệng</span></a
+                  >
+                </div>
+              </div>
+              <!-- Secondary Aromatic Preference Pills -->
+              <div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold mr-space-xs flex items-center gap-1"
+                >
+                  <span
+                    class="material-symbols-outlined text-[15px] text-tertiary"
+                    >tune</span
+                  >
+                  Tầng hương chọn lọc:
+                </span>
+                <button
+                  class="h-7 px-3 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm hover:brightness-95 transition-all flex items-center gap-1"
+                >
+                  <span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                  <span class="">Hương thảo mộc tươi (Fresh Herbal)</span>
+                </button>
+                <button
+                  class="h-7 px-3 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-all flex items-center gap-1"
+                >
+                  <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  <span class="">Hương đất &amp; Nấm Truffle (Earthy)</span>
+                </button>
+                <button
+                  class="h-7 px-3 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-all flex items-center gap-1"
+                >
+                  <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  <span class="">Tiêu rừng &amp; Hoa hồi ấm nồng (Spiced)</span>
+                </button>
+                <button
+                  class="h-7 px-3 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-all flex items-center gap-1"
+                >
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-tertiary-container"
+                  ></span>
+                  <span class=""
+                    >Gỗ sồi &amp; Vani êm dịu (Oak &amp; Vanilla)</span
+                  >
+                </button>
+                <button
+                  class="h-7 px-3 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-all flex items-center gap-1"
+                >
+                  <span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                  <span class="">Không chứa Gluten (Gluten-Free)</span>
+                </button>
+                <button
+                  class="h-7 px-3 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-all flex items-center gap-1"
+                >
+                  <span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                  <span class="">Thuần chay thảo mộc (Vegan)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Botanical & Aromatic Showcase Section (Interactive Carousel / Grid) -->
+        <section class="w-full px-margin py-space-lg">
+          <div class="max-w-7xl mx-auto flex flex-col">
+            <div class="flex flex-col mb-4">
+              <h2
+                class="font-headline-xl text-[26px] font-bold text-on-surface mb-1"
+              >
+                Thịt bò · heo · cừu
+              </h2>
+              <div
+                class="text-primary font-semibold text-body-sm pb-1.5 border-b border-primary/30"
+              >
+                30 món · 43.200đ–972.000đ
+              </div>
+              <p class="font-body-sm text-on-surface-variant text-[13px] pt-2">
+                Thái lát mỏng để nhúng nhanh; phần "nửa phần" hợp khi muốn thử
+                nhiều loại.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 md:gap-4">
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Thịt bò Wagyu Nhật A5 (nửa phần)"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTrohRCQlSI056O_odptFlvbasMhMrplY7--sOE-6k-AAeeoJ8eaOjzqkiWY_V_073isQw5W_W2AMev4DbmWUrhyEIJYIbEFA6nmExWDrbotJY8NcxAgzXWKGX-LVA67mQP6rMLVkpOjBe-_rOm_SCEY1k7-WUxy1uUTa1C12JiWpWVsfbFS7a5dhclej8XO0JOYMzQ6w1HItyDd12KsFLaqcXtdnXgEu4ZX-zmDk"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Thịt bò Wagyu Nhật A5
+                  <span class="text-[13px] text-on-surface-variant font-normal"
+                    >(nửa phần)</span
+                  >
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >972.000đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <div
+                    class="w-full h-full flex flex-col items-center justify-center bg-surface-container-lowest border border-outline-variant/20 rounded-lg p-4 text-center"
+                  >
+                    <div
+                      class="w-20 h-20 rounded-full border-4 border-primary flex items-center justify-center text-primary font-bold text-2xl mb-1"
+                    >
+                      Hi
+                    </div>
+                    <span
+                      class="text-[10px] text-on-surface-variant tracking-wider uppercase"
+                      >Haidilao Selected</span
+                    >
+                  </div>
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Bò Wagyu F1 thăn ngoại tuyển chọn
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >950.400đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Thịt bò Haidilao"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDszifgZviGfI18A31-hinyw1I0DAUZ8fnRbGSgiHEkpTAFd1T-LS0a8YTY-d-lHzf0hPV-jlnxlffrt7zkuw0bB4Yydxw2I0wO0peQmkJrGU6zPsFzkhBqUNGdCSALZ9Vp_x8nQnkhGlGFTTQH0pyBTPzrfNgwLs10Tsi2ZzuGJ81ny4xriZkhHKw15fGGsE5E_3ydyOaYI637k_2aF5QIlFi_t3Ywlhco9FujEpo"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Thịt bò Haidilao
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >237.600đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Ba chỉ bò"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTrohRCQlSI056O_odptFlvbasMhMrplY7--sOE-6k-AAeeoJ8eaOjzqkiWY_V_073isQw5W_W2AMev4DbmWUrhyEIJYIbEFA6nmExWDrbotJY8NcxAgzXWKGX-LVA67mQP6rMLVkpOjBe-_rOm_SCEY1k7-WUxy1uUTa1C12JiWpWVsfbFS7a5dhclej8XO0JOYMzQ6w1HItyDd12KsFLaqcXtdnXgEu4ZX-zmDk"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Ba chỉ bò
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >237.600đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Thịt bò cao cấp"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDszifgZviGfI18A31-hinyw1I0DAUZ8fnRbGSgiHEkpTAFd1T-LS0a8YTY-d-lHzf0hPV-jlnxlffrt7zkuw0bB4Yydxw2I0wO0peQmkJrGU6zPsFzkhBqUNGdCSALZ9Vp_x8nQnkhGlGFTTQH0pyBTPzrfNgwLs10Tsi2ZzuGJ81ny4xriZkhHKw15fGGsE5E_3ydyOaYI637k_2aF5QIlFi_t3Ywlhco9FujEpo"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Thịt bò cao cấp
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >237.600đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Bao tử giòn Haidilao"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0t3XhHohS3IREOeTZvWid8jBVNk6Q6YvD7XEbupaxUwrvRewelV2_nXBYvkYZTOi5VeJTFkQi-rhUmpz-uySPQTWgyw8Pz0uxhLDCGQw2eHMnvmbVscFVRSgaIRhavkbS_TIP4hO3bSk2a02ytMOhiInraL3cS48XHZoARIDJuS1pC3_AQWanfdSQgVnmz5yVDf1RTdnBBPDMgp-hob5n7IxTgly0n1bownXjbog"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Bao tử giòn Haidilao
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >237.600đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Lá sách thiên tầng giòn"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRK9wEjTGv5q_vZKQjscuTgmXI-GeojzDFcfZPIryARGYzK1sATZidm-eXH7JfMmBUC1ltFpzdTqd5etAhQPvfnAZUB_5apgS650PvNyY_j3KB-qrZwcrp8SOHoEq-7M9JH3afEY9IvLCb3ZcngK7B5peaEhub3Sm8DULI5nKunSwh2-Va_aoB-8sideQkE8UgA5cxkI_XgBVE0n1sMBcTaU6KzsGDDoAQwDpvE4s"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Lá sách thiên tầng giòn
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >162.000đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Lá sách thiên tầng trắng"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvjaoN_xPwtqGAKJsK0Bfk7OSlEbvQByK-EcBYPGfrSXzrpxyRSDYKgOx9wjmw_i4w8ECC_c5Dy4xUGb0St8CB96KRf3KIMOa4DpU1LoPZ9giI2r5XRr-MAnKhs1kwzsg7vAu8X-cQW9jKXG5lvt5PaLqknD0iVbUOJz0RzkxFnpvrIK_OrOJPqhN0SzfXXm6jTxUp-O5Gh39OHNqU0i93XfQaWfUHV96FE557bR8"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Lá sách thiên tầng trắng
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >162.000đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Thịt bò bông tuyết tươi thái lát"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDszifgZviGfI18A31-hinyw1I0DAUZ8fnRbGSgiHEkpTAFd1T-LS0a8YTY-d-lHzf0hPV-jlnxlffrt7zkuw0bB4Yydxw2I0wO0peQmkJrGU6zPsFzkhBqUNGdCSALZ9Vp_x8nQnkhGlGFTTQH0pyBTPzrfNgwLs10Tsi2ZzuGJ81ny4xriZkhHKw15fGGsE5E_3ydyOaYI637k_2aF5QIlFi_t3Ywlhco9FujEpo"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Thịt bò bông tuyết tươi thái lát
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >162.000đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Chân gà rút xương"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAafqTQPao4CMSyBoan0ovh4zux0TFmMhSqAPIdG0OSF8yxY3bHrVVkMfAunNsf-xyQIcQjQiymrRuShaq8dcSYHdUg4lQyauX6W6y85XwSESB0tNhOsBpfT1yJxUXTazhyFthdOVvNy70cr8VfNmsxZrFN9T6OLEnGNfOLHcIMYteKRQGhLjYWNt2gUn5-bIzYoyxSmDAHITivkp148_Z-7NVwz4Nx-Bf_5FKdgPQ"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Chân gà rút xương
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >151.200đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Thịt bò Haidilao (nửa phần)"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUeB6iZbgZouFVQfzAAs9VVyvLAlxxOf20CI_fr38n4DFRtee60D0YZirx0JDjxVPpSb2HBEJJCmDN_kIL6vCfB3-1MtAewJFt0r5QXhsBMMEAbuADvypQJe60DwPAm_Uike9wVuDwFcKMZgTwjmjzNrYiCpbzQJJDQ-6N3cM9PrB0NXXR5OuhL-G31DbQmHsyKEHN-TY0tFOThd62aVcYGtgL6Oo53fuewdLoU6g"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Thịt bò Haidilao
+                  <span class="text-[13px] text-on-surface-variant font-normal"
+                    >(nửa phần)</span
+                  >
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >129.600đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col p-2.5 overflow-hidden border border-outline-variant/30"
+              >
+                <div
+                  class="rounded-lg overflow-hidden relative mb-2.5 bg-surface-container aspect-square"
+                >
+                  <img
+                    alt="Ba chỉ bò (nửa phần)"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTrohRCQlSI056O_odptFlvbasMhMrplY7--sOE-6k-AAeeoJ8eaOjzqkiWY_V_073isQw5W_W2AMev4DbmWUrhyEIJYIbEFA6nmExWDrbotJY8NcxAgzXWKGX-LVA67mQP6rMLVkpOjBe-_rOm_SCEY1k7-WUxy1uUTa1C12JiWpWVsfbFS7a5dhclej8XO0JOYMzQ6w1HItyDd12KsFLaqcXtdnXgEu4ZX-zmDk"
+                  />
+                </div>
+                <h3
+                  class="font-semibold text-on-surface text-[14px] mb-2 line-clamp-1"
+                >
+                  Ba chỉ bò
+                  <span class="text-[13px] text-on-surface-variant font-normal"
+                    >(nửa phần)</span
+                  >
+                </h3>
+                <div class="mt-auto flex items-center justify-between pt-1">
+                  <span class="font-bold text-primary text-[14px]"
+                    >129.600đ</span
+                  ><button
+                    class="px-2.5 py-1 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary font-label-sm text-[12px] font-medium transition-all"
+                  >
+                    Đặt món
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Comprehensive Michelin-Grade Menu Grid Section -->
+        <section class="w-full px-margin py-space-xl">
+          <div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+            <!-- CATEGORY A: STARTERS & RAW BAR -->
+            <div class="flex flex-col gap-space-lg" id="menu-section-a">
+              <!-- Category Title Bar -->
+              <div
+                class="flex flex-col md:flex-row md:items-end justify-between pb-space-sm border-b-0"
+              >
+                <div>
+                  <div class="flex items-center gap-space-xs text-primary mb-1">
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-widest font-semibold"
+                      >Khởi đầu bàn tiệc • Entrées &amp; Crudo</span
+                    >
+                  </div>
+                  <h2 class="font-headline-xl text-headline-xl text-on-surface">
+                    A. Khai Vị &amp; Tinh Hoa Tươi Mới
+                  </h2>
+                </div>
+                <span
+                  class="font-body-sm text-body-sm text-on-surface-variant mt-1 md:mt-0"
+                  >Đánh thức vị giác bằng độ tươi mọng và các nốt hương chua
+                  thanh, cay nhẹ</span
+                >
+              </div>
+              <!-- Starters Cards Grid (3 Items) -->
+              <div class="flex flex-wrap items-center gap-space-xs py-space-xs">
+                <button
+                  class="h-8 px-3.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest"
+                  ></span
+                  ><span class="">Tất cả Khai vị (8 món)</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-primary"
+                    >restaurant</span
+                  ><span class="">Khai vị tươi sống &amp; Crudo</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-secondary"
+                    >local_florist</span
+                  ><span class="">Gỏi &amp; Salad thảo mộc</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-tertiary"
+                    >set_meal</span
+                  ><span class="">Hải sản tươi biển sâu</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-outline"
+                    >soup_kitchen</span
+                  ><span class="">Khai vị ấm nóng &amp; Súp thảo mộc</span>
+                </button>
+              </div>
+              <div class="grid grid-cols-1 gap-space-lg md:grid-cols-2">
+                <!-- Dish 1: Wagyu Tartare -->
+                <div
+                  class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
+                >
+                  <div
+                    class="relative h-56 w-full overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="A Michelin star gourmet Wagyu beef tartare served on artisanal ceramic plate with black Perigord truffle shavings, smoked quail egg yolk, micro herbs, fine dining presentation, warm amber lighting"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTrohRCQlSI056O_odptFlvbasMhMrplY7--sOE-6k-AAeeoJ8eaOjzqkiWY_V_073isQw5W_W2AMev4DbmWUrhyEIJYIbEFA6nmExWDrbotJY8NcxAgzXWKGX-LVA67mQP6rMLVkpOjBe-_rOm_SCEY1k7-WUxy1uUTa1C12JiWpWVsfbFS7a5dhclej8XO0JOYMzQ6w1HItyDd12KsFLaqcXtdnXgEu4ZX-zmDk"
+                    />
+                    <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+                      <span
+                        class="px-2.5 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold tracking-wider uppercase shadow-sm"
+                      >
+                        Signature Chef
+                      </span>
+                      <span
+                        class="px-2 py-1 rounded bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm"
+                      >
+                        Michelin Selection
+                      </span>
+                    </div>
+                    <div
+                      class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-on-surface font-data-mono text-data-mono font-semibold shadow-sm"
+                    >
+                      420 kcal • 1 Khách
+                    </div>
+                  </div>
+                  <div
+                    class="p-space-lg flex-1 flex flex-col justify-between gap-space-md"
+                  >
+                    <div>
+                      <div class="flex items-baseline justify-between mb-1">
+                        <h3
+                          class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors"
+                        >
+                          Bò Wagyu A5 Tartare &amp; Truffle Đen
+                        </h3>
+                      </div>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-sm"
+                      >
+                        Tartare de Bœuf Wagyu A5 à la Truffe Noire du Périgord
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-space-md"
+                      >
+                        Thịt thăn Wagyu A5 băm nhỏ ướp dầu nấm Truffle trắng,
+                        lòng đỏ trứng cút xông khói gỗ dẻ, giấm thơm Balsamic 12
+                        năm và bánh giòn kiều mạch.
+                      </p>
+                      <!-- Aromatics Breakdown Badge List -->
+                      <div class="flex flex-wrap gap-1.5 mb-space-sm">
+                        <span
+                          class="px-2 py-0.5 rounded bg-primary-fixed/40 text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1"
+                        >
+                          <span class="material-symbols-outlined text-[13px]"
+                            >yard</span
+                          >
+                          Nấm Truffle Périgord
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Hẹ tây nướng than
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Mù tạt Dijon cổ truyền
+                        </span>
+                      </div>
+                      <div
+                        class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm"
+                      >
+                        <span class="material-symbols-outlined text-[15px]"
+                          >wine_bar</span
+                        >
+                        <span class=""
+                          >Sommelier: Pinot Noir Bourgogne Domaine Faiveley
+                          2019</span
+                        >
+                      </div>
+                    </div>
+                    <!-- Price & Action Button -->
+                    <div class="pt-space-sm flex items-center justify-between">
+                      <div class="flex flex-col">
+                        <span
+                          class="font-label-sm text-label-sm text-on-surface-variant"
+                          >Giá phần ăn</span
+                        >
+                        <span
+                          class="font-headline-lg text-headline-lg text-primary font-bold"
+                          >480.000đ</span
+                        >
+                      </div>
+                      <button
+                        class="h-10 px-4 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-2 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[18px]"
+                          >add_shopping_cart</span
+                        >
+                        <span class="">Thêm món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <!-- Dish 2: Hokkaido Scallop -->
+                <div
+                  class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
+                >
+                  <div
+                    class="relative h-56 w-full overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="Pan seared fresh Hokkaido giant scallop with golden brown crust, herb butter emulsified sauce, sturgeon caviar pearls, edible yellow pansy flowers on luxury white porcelain plate"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0t3XhHohS3IREOeTZvWid8jBVNk6Q6YvD7XEbupaxUwrvRewelV2_nXBYvkYZTOi5VeJTFkQi-rhUmpz-uySPQTWgyw8Pz0uxhLDCGQw2eHMnvmbVscFVRSgaIRhavkbS_TIP4hO3bSk2a02ytMOhiInraL3cS48XHZoARIDJuS1pC3_AQWanfdSQgVnmz5yVDf1RTdnBBPDMgp-hob5n7IxTgly0n1bownXjbog"
+                    />
+                    <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+                      <span
+                        class="px-2.5 py-1 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-semibold tracking-wider uppercase shadow-sm"
+                      >
+                        Best Seller
+                      </span>
+                      <span
+                        class="px-2 py-1 rounded bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm"
+                      >
+                        Caviar De Venise
+                      </span>
+                    </div>
+                    <div
+                      class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-on-surface font-data-mono text-data-mono font-semibold shadow-sm"
+                    >
+                      280 kcal • 1 Khách
+                    </div>
+                  </div>
+                  <div
+                    class="p-space-lg flex-1 flex flex-col justify-between gap-space-md"
+                  >
+                    <div>
+                      <div class="flex items-baseline justify-between mb-1">
+                        <h3
+                          class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors"
+                        >
+                          Sò Điệp Hokkaido &amp; Trứng Cá Caviar
+                        </h3>
+                      </div>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-sm"
+                      >
+                        Coquilles Saint-Jacques de Hokkaido &amp; Caviar
+                        Impérial
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-space-md"
+                      >
+                        Cồi sò điệp đại dương áp chảo xém vàng mặt ngoài nhưng
+                        mọng nước bên trong, sốt bơ chanh thảo mộc nhũ tương và
+                        trứng cá tầm Caviar muối nhẹ.
+                      </p>
+                      <div class="flex flex-wrap gap-1.5 mb-space-sm">
+                        <span
+                          class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1"
+                        >
+                          <span class="material-symbols-outlined text-[13px]"
+                            >grass</span
+                          >
+                          Xạ hương tươi Pháp
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Tiêu hồng Madagascar
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Vỏ chanh vàng Amalfi
+                        </span>
+                      </div>
+                      <div
+                        class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm"
+                      >
+                        <span class="material-symbols-outlined text-[15px]"
+                          >wine_bar</span
+                        >
+                        <span class=""
+                          >Sommelier: Chablis Premier Cru Domaine Laroche
+                          2021</span
+                        >
+                      </div>
+                    </div>
+                    <div class="pt-space-sm flex items-center justify-between">
+                      <div class="flex flex-col">
+                        <span
+                          class="font-label-sm text-label-sm text-on-surface-variant"
+                          >Giá phần ăn</span
+                        >
+                        <span
+                          class="font-headline-lg text-headline-lg text-primary font-bold"
+                          >520.000đ</span
+                        >
+                      </div>
+                      <button
+                        class="h-10 px-4 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-2 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[18px]"
+                          >add_shopping_cart</span
+                        >
+                        <span class="">Thêm món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <!-- Dish 3: Lobster Banana Blossom Salad -->
+                <div
+                  class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
+                >
+                  <div
+                    class="relative h-56 w-full overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="Artisanal Vietnamese high-end lobster salad with shredded mountain wild banana blossom, fresh passion fruit emulsion drizzle, wild highland chili, cilantro microgreens on dark stoneware bowl"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRK9wEjTGv5q_vZKQjscuTgmXI-GeojzDFcfZPIryARGYzK1sATZidm-eXH7JfMmBUC1ltFpzdTqd5etAhQPvfnAZUB_5apgS650PvNyY_j3KB-qrZwcrp8SOHoEq-7M9JH3afEY9IvLCb3ZcngK7B5peaEhub3Sm8DULI5nKunSwh2-Va_aoB-8sideQkE8UgA5cxkI_XgBVE0n1sMBcTaU6KzsGDDoAQwDpvE4s"
+                    />
+                    <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+                      <span
+                        class="px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold tracking-wider uppercase shadow-sm"
+                      >
+                        Bản Địa Tây Bắc
+                      </span>
+                      <span
+                        class="px-2 py-1 rounded bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm"
+                      >
+                        Tươi Mới Thanh Vị
+                      </span>
+                    </div>
+                    <div
+                      class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-on-surface font-data-mono text-data-mono font-semibold shadow-sm"
+                    >
+                      310 kcal • 2 Khách
+                    </div>
+                  </div>
+                  <div
+                    class="p-space-lg flex-1 flex flex-col justify-between gap-space-md"
+                  >
+                    <div>
+                      <div class="flex items-baseline justify-between mb-1">
+                        <h3
+                          class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors"
+                        >
+                          Gỏi Tôm Hùm Hoa Chuối Rừng
+                        </h3>
+                      </div>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-sm"
+                      >
+                        Salade de Homard Bleu &amp; Fleurs de Bananier Sauvage
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-space-md"
+                      >
+                        Tôm hùm Nha Trang trần sơ giữ vị ngọt giòn, hoa chuối
+                        rừng Tây Bắc thái chỉ giòn tan, hòa quyện sốt chanh leo
+                        sả rừng và nước mắm nhỉ Phú Quốc ủ chượp 3 năm.
+                      </p>
+                      <div class="flex flex-wrap gap-1.5 mb-space-sm">
+                        <span
+                          class="px-2 py-0.5 rounded bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-semibold flex items-center gap-1"
+                        >
+                          <span class="material-symbols-outlined text-[13px]"
+                            >local_florist</span
+                          >
+                          Hoa chuối hột rừng
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Ngò gai bản địa
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Ớt sim rừng cay thơm
+                        </span>
+                      </div>
+                      <div
+                        class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm"
+                      >
+                        <span class="material-symbols-outlined text-[15px]"
+                          >wine_bar</span
+                        >
+                        <span class=""
+                          >Sommelier: Sauvignon Blanc Cloudy Bay Marlborough
+                          2022</span
+                        >
+                      </div>
+                    </div>
+                    <div class="pt-space-sm flex items-center justify-between">
+                      <div class="flex flex-col">
+                        <span
+                          class="font-label-sm text-label-sm text-on-surface-variant"
+                          >Giá phần ăn</span
+                        >
+                        <span
+                          class="font-headline-lg text-headline-lg text-primary font-bold"
+                          >450.000đ</span
+                        >
+                      </div>
+                      <button
+                        class="h-10 px-4 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-2 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[18px]"
+                          >add_shopping_cart</span
+                        >
+                        <span class="">Thêm món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- CATEGORY B: MAINS & SIGNATURE CUTS -->
+            <div
+              class="flex flex-col gap-space-lg pt-space-md"
+              id="menu-section-b"
+            >
+              <!-- Category Title Bar -->
+              <div
+                class="flex flex-col md:flex-row md:items-end justify-between pb-space-sm"
+              >
+                <div>
+                  <div class="flex items-center gap-space-xs text-primary mb-1">
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-widest font-semibold"
+                      >Tâm Điểm Bàn Tiệc • Plats Principaux &amp;
+                      Rôtisserie</span
+                    >
+                  </div>
+                  <h2 class="font-headline-xl text-headline-xl text-on-surface">
+                    B. Món Chính Thượng Hạng &amp; Thịt Nướng Than Hoa
+                  </h2>
+                </div>
+                <span
+                  class="font-body-sm text-body-sm text-on-surface-variant mt-1 md:mt-0"
+                  >Những lát cắt tuyển chọn kết hợp cùng các dòng sốt ủ từ thảo
+                  quả và vang đỏ cao cấp</span
+                >
+              </div>
+              <!-- Mains Cards Grid (4 Items) -->
+              <div class="flex flex-wrap items-center gap-space-xs py-space-xs">
+                <button
+                  class="h-8 px-3.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest"
+                  ></span
+                  ><span class="">Tất cả Món chính (10 món)</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-primary"
+                    >kebab_dining</span
+                  ><span class="">Bò Wagyu &amp; Angus ủ khô</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-tertiary"
+                    >set_meal</span
+                  ><span class=""
+                    >Cá tuyết &amp; Hải sản nướng chậm</span
+                  ></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-secondary"
+                    >outdoor_grill</span
+                  ><span class="">Cừu &amp; Gia cầm thảo mộc</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-outline"
+                    >skillet</span
+                  ><span class="">Món hầm nấm &amp; Thảo quả 48h</span>
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+                <!-- Dish 4: Angus Beef Tenderloin -->
+                <div
+                  class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
+                >
+                  <div
+                    class="relative h-48 w-full overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="Juicy Black Angus beef tenderloin steak grilled medium rare, dark glossy forest pepper and fermented black garlic glaze sauce, roasted root vegetables, rosemary sprig on dark slate plate"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDszifgZviGfI18A31-hinyw1I0DAUZ8fnRbGSgiHEkpTAFd1T-LS0a8YTY-d-lHzf0hPV-jlnxlffrt7zkuw0bB4Yydxw2I0wO0peQmkJrGU6zPsFzkhBqUNGdCSALZ9Vp_x8nQnkhGlGFTTQH0pyBTPzrfNgwLs10Tsi2ZzuGJ81ny4xriZkhHKw15fGGsE5E_3ydyOaYI637k_2aF5QIlFi_t3Ywlhco9FujEpo"
+                    />
+                    <div class="absolute top-3 left-3">
+                      <span
+                        class="px-2.5 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold uppercase shadow-sm"
+                      >
+                        Signature
+                      </span>
+                    </div>
+                    <div
+                      class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-on-surface font-data-mono text-data-mono font-semibold shadow-sm"
+                    >
+                      560 kcal • 1-2 Khách
+                    </div>
+                  </div>
+                  <div
+                    class="p-space-md flex-1 flex flex-col justify-between gap-space-md"
+                  >
+                    <div>
+                      <h3
+                        class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-snug"
+                      >
+                        Bò Angus Thăn Nội Sốt Tiêu Rừng &amp; Tỏi Đen
+                      </h3>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2"
+                      >
+                        Filet de Bœuf Angus aux Poivres Sauvages &amp; Ail Noir
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-space-sm"
+                      >
+                        Bò thăn nội Black Angus ủ khô 28 ngày, áp chảo thơm lừng
+                        cùng thảo mộc và phủ đẫm sốt tiêu rừng Măng Đen ninh tỏi
+                        đen Lý Sơn 48 giờ.
+                      </p>
+                      <div class="flex flex-wrap gap-1 mb-space-sm">
+                        <span
+                          class="px-2 py-0.5 rounded bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-medium"
+                        >
+                          Tiêu rừng Tây Bắc
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Hương thảo tươi
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Vang đỏ Barolo
+                        </span>
+                      </div>
+                    </div>
+                    <div class="pt-space-xs flex items-center justify-between">
+                      <span
+                        class="font-headline-md text-headline-md text-primary font-bold"
+                        >780.000đ</span
+                      >
+                      <button
+                        class="h-9 px-3 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-1 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[16px]"
+                          >add</span
+                        >
+                        <span class="">Chọn món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <!-- Dish 5: Chilean Seabass Saffron -->
+                <div
+                  class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
+                >
+                  <div
+                    class="relative h-48 w-full overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="Slow cooked Chilean seabass fillet with golden crispy skin in radiant yellow saffron orange cream reduction, glazed baby carrots and dill oil drizzle, fine dining plating"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvjaoN_xPwtqGAKJsK0Bfk7OSlEbvQByK-EcBYPGfrSXzrpxyRSDYKgOx9wjmw_i4w8ECC_c5Dy4xUGb0St8CB96KRf3KIMOa4DpU1LoPZ9giI2r5XRr-MAnKhs1kwzsg7vAu8X-cQW9jKXG5lvt5PaLqknD0iVbUOJz0RzkxFnpvrIK_OrOJPqhN0SzfXXm6jTxUp-O5Gh39OHNqU0i93XfQaWfUHV96FE557bR8"
+                    />
+                    <div class="absolute top-3 left-3">
+                      <span
+                        class="px-2.5 py-1 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-semibold uppercase shadow-sm"
+                      >
+                        Chef Choice
+                      </span>
+                    </div>
+                    <div
+                      class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-on-surface font-data-mono text-data-mono font-semibold shadow-sm"
+                    >
+                      440 kcal • 1 Khách
+                    </div>
+                  </div>
+                  <div
+                    class="p-space-md flex-1 flex flex-col justify-between gap-space-md"
+                  >
+                    <div>
+                      <h3
+                        class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-snug"
+                      >
+                        Cá Vược Chi-lê Sốt Cam Saffron Hoàng Gia
+                      </h3>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2"
+                      >
+                        Loup de Mer Chilien au Safran &amp; Réduction d’Orange
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-space-sm"
+                      >
+                        Thịt cá vược tuyết mềm tan như bơ, nướng chậm ở 62°C,
+                        thấm đượm sốt nhụy hoa nghệ tây Saffron và cam vàng tây
+                        Địa Trung Hải.
+                      </p>
+                      <div class="flex flex-wrap gap-1 mb-space-sm">
+                        <span
+                          class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-medium"
+                        >
+                          Nhụy hoa Saffron
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Vỏ cam vàng Tây
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Bơ hạt dẻ Noisette
+                        </span>
+                      </div>
+                    </div>
+                    <div class="pt-space-xs flex items-center justify-between">
+                      <span
+                        class="font-headline-md text-headline-md text-primary font-bold"
+                        >620.000đ</span
+                      >
+                      <button
+                        class="h-9 px-3 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-1 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[16px]"
+                          >add</span
+                        >
+                        <span class="">Chọn món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <!-- Dish 6: Duck Confit -->
+                <div
+                  class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
+                >
+                  <div
+                    class="relative h-48 w-full overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="Crispy French duck breast confit sliced with deep ruby red plum and star anise cinnamon reduction, spiced sweet potato purée, Michelin restaurant table setting"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAafqTQPao4CMSyBoan0ovh4zux0TFmMhSqAPIdG0OSF8yxY3bHrVVkMfAunNsf-xyQIcQjQiymrRuShaq8dcSYHdUg4lQyauX6W6y85XwSESB0tNhOsBpfT1yJxUXTazhyFthdOVvNy70cr8VfNmsxZrFN9T6OLEnGNfOLHcIMYteKRQGhLjYWNt2gUn5-bIzYoyxSmDAHITivkp148_Z-7NVwz4Nx-Bf_5FKdgPQ"
+                    />
+                    <div class="absolute top-3 left-3">
+                      <span
+                        class="px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold uppercase shadow-sm"
+                      >
+                        Truyền Thống Pháp
+                      </span>
+                    </div>
+                    <div
+                      class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-on-surface font-data-mono text-data-mono font-semibold shadow-sm"
+                    >
+                      510 kcal • 1 Khách
+                    </div>
+                  </div>
+                  <div
+                    class="p-space-md flex-1 flex flex-col justify-between gap-space-md"
+                  >
+                    <div>
+                      <h3
+                        class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-snug"
+                      >
+                        Ức Vịt Confit Sốt Mận Đỏ &amp; Quế Hồi
+                      </h3>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2"
+                      >
+                        Magret de Canard Confit aux Prunes &amp; Épices Douces
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-space-sm"
+                      >
+                        Ức vịt nuôi thảo mộc làm chín chậm trong mỡ thơm, áp
+                        chảo da giòn rụm, quyện sốt mận máu Sa Pa cùng quế thanh
+                        Yên Bái ấm áp.
+                      </p>
+                      <div class="flex flex-wrap gap-1 mb-space-sm">
+                        <span
+                          class="px-2 py-0.5 rounded bg-tertiary-fixed-dim/40 text-tertiary font-label-sm text-label-sm font-medium"
+                        >
+                          Quế thanh Yên Bái
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Hoa hồi Lạng Sơn
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Mận rừng Sa Pa
+                        </span>
+                      </div>
+                    </div>
+                    <div class="pt-space-xs flex items-center justify-between">
+                      <span
+                        class="font-headline-md text-headline-md text-primary font-bold"
+                        >490.000đ</span
+                      >
+                      <button
+                        class="h-9 px-3 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-1 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[16px]"
+                          >add</span
+                        >
+                        <span class="">Chọn món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <!-- Dish 7: Roasted Lamb Rack -->
+                <div
+                  class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col overflow-hidden group"
+                >
+                  <div
+                    class="relative h-48 w-full overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="Herb crusted oven roasted rack of Australian lamb cutlets, glossy wild blackberry and mint honey glaze, roasted confit garlic cloves, fine dining restaurant plating"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUeB6iZbgZouFVQfzAAs9VVyvLAlxxOf20CI_fr38n4DFRtee60D0YZirx0JDjxVPpSb2HBEJJCmDN_kIL6vCfB3-1MtAewJFt0r5QXhsBMMEAbuADvypQJe60DwPAm_Uike9wVuDwFcKMZgTwjmjzNrYiCpbzQJJDQ-6N3cM9PrB0NXXR5OuhL-G31DbQmHsyKEHN-TY0tFOThd62aVcYGtgL6Oo53fuewdLoU6g"
+                    />
+                    <div class="absolute top-3 left-3">
+                      <span
+                        class="px-2.5 py-1 rounded bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm uppercase backdrop-blur-sm shadow-sm"
+                      >
+                        New Season Cut
+                      </span>
+                    </div>
+                    <div
+                      class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-on-surface font-data-mono text-data-mono font-semibold shadow-sm"
+                    >
+                      610 kcal • 1-2 Khách
+                    </div>
+                  </div>
+                  <div
+                    class="p-space-md flex-1 flex flex-col justify-between gap-space-md"
+                  >
+                    <div>
+                      <h3
+                        class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-snug"
+                      >
+                        Cừu Nướng Thảo Mộc Sốt Dâu Rừng &amp; Bạc Hà
+                      </h3>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-2"
+                      >
+                        Carré d'Agneau Rôti aux Herbes &amp; Miel de Menthe
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-space-sm"
+                      >
+                        Sườn cừu Úc ủ xô thơm và lá xạ hương đút lò giòn vỏ
+                        ngoài hồng mọng bên trong, chấm cùng mật ong bạc hà Mèo
+                        Vạc và dâu rừng chua ngọt.
+                      </p>
+                      <div class="flex flex-wrap gap-1 mb-space-sm">
+                        <span
+                          class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-medium"
+                        >
+                          Mật ong bạc hà
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Lá xô thơm (Sage)
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Tỏi nướng than
+                        </span>
+                      </div>
+                    </div>
+                    <div class="pt-space-xs flex items-center justify-between">
+                      <span
+                        class="font-headline-md text-headline-md text-primary font-bold"
+                        >690.000đ</span
+                      >
+                      <button
+                        class="h-9 px-3 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-1 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[16px]"
+                          >add</span
+                        >
+                        <span class="">Chọn món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- CATEGORY C: DESSERTS & ARTISANAL TEA -->
+            <div
+              class="flex flex-col gap-space-lg pt-space-md"
+              id="menu-section-c"
+            >
+              <!-- Category Title Bar -->
+              <div
+                class="flex flex-col md:flex-row md:items-end justify-between pb-space-sm"
+              >
+                <div>
+                  <div class="flex items-center gap-space-xs text-primary mb-1">
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-widest font-semibold"
+                      >Khép lại tiệc thi vị • Desserts &amp; Thés Rares</span
+                    >
+                  </div>
+                  <h2 class="font-headline-xl text-headline-xl text-on-surface">
+                    C. Tráng Miệng &amp; Trà Hoa Thanh Khiết
+                  </h2>
+                </div>
+                <span
+                  class="font-body-sm text-body-sm text-on-surface-variant mt-1 md:mt-0"
+                  >Khẽ vỗ về cảm xúc bằng tầng hương ngọt ấm của Vani tự nhiên
+                  và hoa sen bách diệp</span
+                >
+              </div>
+              <!-- Dessert Grid (2 Large Detailed Cards) -->
+              <div class="flex flex-wrap items-center gap-space-xs py-space-xs">
+                <button
+                  class="h-8 px-3.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest"
+                  ></span
+                  ><span class="">Tất cả Tráng miệng (6 món)</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-secondary"
+                    >cake</span
+                  ><span class=""
+                    >Mousse thanh vị &amp; Kem Gelato</span
+                  ></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-tertiary"
+                    >bakery_dining</span
+                  ><span class="">Trái cây ủ ấm &amp; Gia vị ngọt</span></button
+                ><button
+                  class="h-8 px-3.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1.5 transition-all"
+                >
+                  <span
+                    class="material-symbols-outlined text-[14px] text-primary"
+                    >local_cafe</span
+                  ><span class="">Trà sen cổ thụ &amp; Rượu ngọt kết tiệc</span>
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+                <!-- Dessert 1: Mousse Sen Tay Ho -->
+                <div
+                  class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col md:flex-row gap-space-lg"
+                >
+                  <div
+                    class="md:w-5/12 h-64 md:h-auto rounded-lg overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="Exquisite pastry dessert lotus green tea white chocolate mousse cake, delicate edible pink lotus petal and crushed green pistachios, minimalist porcelain presentation"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfRmZRB0sZnkJJIu-jMbOSKApGqVuU_p94sAZQ-rlr1L0XVr27QctS7IJfCQ2jJKz9BeA75mL4UOr5BESuiID_InHBNAdG4cn5MZuG1uX50OwKbV3yJ3hfaorZyWB1r3eILXI-7CS21Rwjul0Dc1kxDR6JYdNIcvJTuy61CMLsrEBWJMf2-lwp_Na6XbT_2ngcR0NHWVRzbbN7Oc5ysRKXKrdm5KHZQ0K9_8l0hcg"
+                    />
+                    <span
+                      class="absolute top-3 left-3 px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold"
+                    >
+                      Độc Bản Tràng An
+                    </span>
+                  </div>
+                  <div class="md:w-7/12 flex flex-col justify-between">
+                    <div>
+                      <h3
+                        class="font-headline-lg text-headline-lg text-on-surface mb-1"
+                      >
+                        Bánh Mousse Trà Sen Tây Hồ &amp; Socola Trắng
+                      </h3>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-sm"
+                      >
+                        Entremets au Thé de Lotus de Hanoï &amp; Chocolat Blanc
+                        Ivoire
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant mb-space-md"
+                      >
+                        Tầng cốt bánh giòn vụn hạt dẻ cười Pistachio, lớp mousse
+                        mềm mịn truyền hương từ lá trà cổ thụ ướp gạo sen Tây Hồ
+                        nguyên bông và thạch hoa lài thanh ngát.
+                      </p>
+                      <div class="flex flex-wrap gap-1.5 mb-space-md">
+                        <span
+                          class="px-2 py-0.5 rounded bg-secondary-fixed-dim/40 text-secondary font-label-sm text-label-sm font-semibold"
+                        >
+                          Trà sen ướp thủ công
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Hoa lài sấy lạnh
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Socola Valrhona Pháp
+                        </span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-space-xs">
+                      <div class="flex flex-col">
+                        <span
+                          class="font-label-sm text-label-sm text-on-surface-variant"
+                          >Giá món</span
+                        >
+                        <span
+                          class="font-headline-md text-headline-md text-primary font-bold"
+                          >220.000đ</span
+                        >
+                      </div>
+                      <button
+                        class="h-10 px-4 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-2 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[18px]"
+                          >add_shopping_cart</span
+                        >
+                        <span class="">Chọn món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <!-- Dessert 2: Poached Pear Wine -->
+                <div
+                  class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col md:flex-row gap-space-lg"
+                >
+                  <div
+                    class="md:w-5/12 h-64 md:h-auto rounded-lg overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-alt="Poached Williams pear in mulled ruby port wine with whole cinnamon stick and star anise, served with Madagascar bourbon vanilla bean gelato scoop in crystal dish"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpnRrIthvM2Xt6IYzm5rYT_30tKVv4_PQulEU3-lO8IlQD6neIjJCkbe_AedmCuN9dIjRkg4A8dSJtGO69B68NQZ5RCh8HwRr10buAec2Km_jMnrPyF9k5Yw02OwEUKqfVGnTaoRn4Y_UVc8admFb6gC_Q_GoCXR-_GSxhpEscsssWWILWQQX2EfXUirddHtrE9_4h-reM-pleMWNx5y2qgopyqBKfGYurV1Gu__c"
+                    />
+                    <span
+                      class="absolute top-3 left-3 px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold"
+                    >
+                      Tầng Hương Ấm
+                    </span>
+                  </div>
+                  <div class="md:w-7/12 flex flex-col justify-between">
+                    <div>
+                      <h3
+                        class="font-headline-lg text-headline-lg text-on-surface mb-1"
+                      >
+                        Lê Hấp Vang Ấm Quế Hồi &amp; Kem Vani Bourbon
+                      </h3>
+                      <p
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-sm"
+                      >
+                        Poire Pochée au Vin Chaud Épicé &amp; Glace Vanille
+                        Bourbon
+                      </p>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant mb-space-md"
+                      >
+                        Quả lê Williams hữu cơ ninh trong rượu vang đỏ Bordeaux
+                        cùng 5 vị thảo mộc ấm áp, dùng kèm viên kem gelato vani
+                        Madagascar thơm phức đốm hạt tự nhiên.
+                      </p>
+                      <div class="flex flex-wrap gap-1.5 mb-space-md">
+                        <span
+                          class="px-2 py-0.5 rounded bg-tertiary-fixed-dim/40 text-tertiary font-label-sm text-label-sm font-semibold"
+                        >
+                          Quế thanh &amp; Đinh hương
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Vani Bourbon tự nhiên
+                        </span>
+                        <span
+                          class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                        >
+                          Vang Bordeaux nấu chậm
+                        </span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-space-xs">
+                      <div class="flex flex-col">
+                        <span
+                          class="font-label-sm text-label-sm text-on-surface-variant"
+                          >Giá món</span
+                        >
+                        <span
+                          class="font-headline-md text-headline-md text-primary font-bold"
+                          >210.000đ</span
+                        >
+                      </div>
+                      <button
+                        class="h-10 px-4 rounded bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-2 shadow-sm"
+                      >
+                        <span class="material-symbols-outlined text-[18px]"
+                          >add_shopping_cart</span
+                        >
+                        <span class="">Chọn món</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Sommelier Pairing & Aroma Harmony Guide Banner -->
+        <section class="w-full px-margin py-space-lg mb-space-xl">
+          <div
+            class="max-w-7xl mx-auto bg-gradient-to-br from-surface-container-high via-surface-container-lowest to-surface-container-low rounded-2xl p-space-xl shadow-sm flex flex-col lg:flex-row items-center justify-between gap-space-lg relative overflow-hidden"
+          >
+            <div class="flex flex-col gap-space-xs max-w-2xl relative z-10">
+              <div class="flex items-center gap-space-xs text-primary">
+                <span class="material-symbols-outlined text-[20px]"
+                  >wine_bar</span
+                >
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-widest font-semibold"
+                  >Nghệ thuật kết hợp ẩm thực &amp; Men say</span
+                >
+              </div>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface">
+                Quy Tắc Hòa Hợp Tầng Hương Sommelier
+              </h2>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant leading-relaxed"
+              >
+                Chúng tôi chuẩn bị bảng kết hợp chính xác giữa vị khoáng của
+                rượu vang trắng vùng Chablis với hương cỏ xạ hương tươi; độ đậm
+                chát của Cabernet Sauvignon với hạt tiêu rừng Măng Đen. Đội ngũ
+                Sommelier luôn sẵn lòng tư vấn từng ly rượu cho từng tầng món ăn
+                của bạn.
+              </p>
+              <div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+                <div
+                  class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface"
+                >
+                  <span
+                    class="material-symbols-outlined text-[16px] text-tertiary"
+                    >check_circle</span
+                  >
+                  <span class="">Rượu vang theo ly (Wine by the Glass)</span>
+                </div>
+                <div
+                  class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface"
+                >
+                  <span
+                    class="material-symbols-outlined text-[16px] text-tertiary"
+                    >check_circle</span
+                  >
+                  <span class="">Gói Pairing 5 món tuyển chọn</span>
+                </div>
+                <div
+                  class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface"
+                >
+                  <span
+                    class="material-symbols-outlined text-[16px] text-tertiary"
+                    >check_circle</span
+                  >
+                  <span class="">Trà thảo mộc hữu cơ dưỡng vị</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-col sm:flex-row items-center gap-space-md relative z-10 w-full lg:w-auto"
+            >
+              <button
+                class="w-full sm:w-auto h-12 px-6 rounded-lg bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-all flex items-center justify-center gap-2"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >download</span
+                >
+                <span class="">Tải Menu Rượu (PDF)</span>
+              </button>
+              <button
+                class="w-full sm:w-auto h-12 px-6 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md shadow-sm transition-all flex items-center justify-center gap-2"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >support_agent</span
+                >
+                <span class="">Gặp Sommelier tư vấn</span>
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- Sticky Bottom Navigation Bar (Matching Home & Reservation Experience) -->
+        <div
+          class="fixed bottom-4 left-0 right-0 z-40 flex justify-center pointer-events-none px-4"
+        ></div>
+      </div>
+      <script>
+        // Simple interactive micro-interactions for adding items and counter feedback
+        document.querySelectorAll("button").forEach((btn) => {
+          if (
+            btn.innerText.includes("Thêm món") ||
+            btn.innerText.includes("Chọn món")
+          ) {
+            btn.addEventListener("click", function () {
+              const originalText = this.innerHTML;
+              this.innerHTML =
+                '<span class="material-symbols-outlined text-[18px]">check</span><span>Đã chọn</span>';
+              this.classList.add("bg-tertiary-container");
+              setTimeout(() => {
+                this.innerHTML = originalText;
+                this.classList.remove("bg-tertiary-container");
+              }, 1400);
+            });
+          }
+        });
+      </script>
+    </main>
+    <div
+      class="fixed bottom-0 left-0 right-0 z-40 flex justify-center pointer-events-none pb-4"
+    ></div>
+    <footer class="w-full bg-surface-container-low py-8 pb-32"></footer>
+  </body>
+</html>

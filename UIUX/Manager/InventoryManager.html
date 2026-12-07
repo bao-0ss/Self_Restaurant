@@ -1,0 +1,1957 @@
+<!doctype html>
+<html
+  lang="vi"
+  style="width: 1280px; height: 1986px; overflow: hidden; position: relative"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+      Quản Lý Kho Hàng &amp; Kiểm Kê Tồn Kho - Fine Dining Inventory
+    </title>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Phosphor Icons for Luxury Dining & Inventory UI -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/thin/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/light/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/thin/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/light/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/thin/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/light/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/thin/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/light/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/thin/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/light/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- Tailwind CSS v3 with Forms & Container Queries -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              terra: {
+                50: "#fdf8f6",
+                100: "#f7eee9",
+                200: "#ebd9cf",
+                500: "#c85a32" /* Primary Warm Editorial Terracotta */,
+                600: "#b14a24",
+                700: "#943b1a",
+                900: "#52200e",
+              },
+              cream: {
+                50: "#fbf8ff",
+                100: "#f5eff8",
+                200: "#ece3f0",
+                300: "#ded2e4",
+              },
+              charcoal: {
+                800: "#231f20",
+                900: "#171415",
+              },
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', "Georgia", "serif"],
+              sans: ['"Plus Jakarta Sans"', "sans-serif"],
+            },
+            boxShadow: {
+              "warm-sm": "0 2px 8px -2px rgba(82, 32, 14, 0.06)",
+              "warm-md":
+                "0 8px 24px -4px rgba(82, 32, 14, 0.08), 0 2px 6px -1px rgba(82, 32, 14, 0.04)",
+              "warm-lg":
+                "0 20px 35px -8px rgba(82, 32, 14, 0.12), 0 4px 10px -2px rgba(82, 32, 14, 0.05)",
+              drawer: "-10px 0 35px -5px rgba(23, 20, 21, 0.15)",
+            },
+          },
+        },
+      };
+    </script>
+    <!-- BEGIN: Custom Styles -->
+    <style data-purpose="base-styling">
+      body {
+        background-color: #fbf8ff;
+        color: #231f20;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 5px;
+        height: 5px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f5eff8;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #ebd9cf;
+        border-radius: 9999px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #c85a32;
+      }
+    </style>
+    <style data-purpose="badge-and-animations">
+      @keyframes pulse-subtle {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.6;
+        }
+      }
+      .pulse-alert {
+        animation: pulse-subtle 2s infinite ease-in-out;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.88);
+        backdrop-filter: blur(8px);
+      }
+    </style>
+    <!-- END: Custom Styles -->
+  </head>
+  <body
+    class="min-h-screen text-charcoal-800 antialiased p-4 md:p-8 lg:p-10 selection:bg-terra-500 selection:text-white"
+  >
+    <!-- BEGIN: MainInventoryContainer -->
+    <main
+      class="max-w-[1720px] mx-auto space-y-7"
+      data-purpose="inventory-root-container"
+    >
+      <!-- BEGIN: OperationalHeader -->
+      <!-- Không header chung, trực tiếp vào tiêu đề nghiệp vụ Quản Lý Kho & Kiểm Kê -->
+      <header
+        class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-6 pb-6 border-b border-cream-200"
+        data-purpose="business-header"
+      >
+        <div></div>
+        <!-- Quick Action Buttons -->
+      </header>
+      <!-- END: OperationalHeader -->
+      <!-- BEGIN: KpiMetricsSection -->
+
+      <!-- END: KpiMetricsSection -->
+      <!-- BEGIN: SearchFilterToolbar -->
+      <section
+        class="bg-white p-4 sm:p-5 rounded-xl border border-cream-200 shadow-warm-sm space-y-4"
+        data-purpose="filtering-and-search"
+      >
+        <!-- Top Row: Search and Quick Dropdowns -->
+        <div
+          class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4"
+        >
+          <!-- Search Input -->
+          <div class="relative flex-1 max-w-2xl">
+            <i
+              class="ph-bold ph-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400 text-lg"
+            ></i>
+            <input
+              class="w-full pl-10 pr-10 py-2.5 rounded-lg border-stone-300 text-sm focus:border-terra-500 focus:ring-terra-500 placeholder-stone-400 bg-stone-50/50"
+              id="searchInput"
+              onkeyup="filterInventoryTable()"
+              placeholder="thịt"
+              type="text"
+            />
+            <button
+              class="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-600 text-xs font-semibold px-1 hidden"
+              id="clearSearchBtn"
+              onclick="clearSearch()"
+            >
+              ESC
+            </button>
+          </div>
+          <!-- Filter Selects -->
+          <div class="flex flex-wrap items-center gap-3">
+            <!-- Filter by Status -->
+            <div class="flex items-center gap-2">
+              <label
+                class="text-xs font-medium text-stone-500 whitespace-nowrap"
+                for="statusFilter"
+                >Trạng thái:</label
+              >
+              <select
+                class="py-2 pl-3 pr-8 rounded-lg border-stone-300 text-xs sm:text-sm font-medium focus:border-terra-500 focus:ring-terra-500 bg-white"
+                id="statusFilter"
+                onchange="filterInventoryTable()"
+              >
+                <option value="ALL">Tất cả tình trạng</option>
+                <option value="SAFE">Tồn kho an toàn</option>
+                <option value="LOW">Cảnh báo sắp hết</option>
+                <option value="EXPIRING">Cận hạn FIFO (Cần xuất gấp)</option>
+              </select>
+            </div>
+            <!-- Sort Dropdown -->
+            <div class="flex items-center gap-2">
+              <label
+                class="text-xs font-medium text-stone-500 whitespace-nowrap"
+                for="sortSelector"
+                >Sắp xếp:</label
+              >
+              <select
+                class="py-2 pl-3 pr-8 rounded-lg border-stone-300 text-xs sm:text-sm font-medium focus:border-terra-500 focus:ring-terra-500 bg-white"
+                id="sortSelector"
+                onchange="sortInventoryTable()"
+              >
+                <option value="val-desc">Giá trị tồn giảm dần</option>
+                <option value="val-asc">Giá trị tồn tăng dần</option>
+                <option value="stock-asc">Tỷ lệ tồn thấp nhất</option>
+                <option value="date-asc">Hạn sử dụng gần nhất</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom Row: Category Tabs (Pills) -->
+        <div
+          class="pt-3 border-t border-cream-100 flex items-center justify-between gap-4 overflow-x-auto custom-scrollbar pb-1"
+        >
+          <div
+            class="flex items-center gap-2 min-w-max"
+            id="categoryPillContainer"
+          >
+            <button
+              class="category-pill active-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors bg-terra-500 text-white shadow-sm"
+              onclick="selectCategory('ALL', this)"
+            >
+              Tất cả danh mục <span class="ml-1 opacity-80">(8)</span>
+            </button>
+            <button
+              class="category-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors hover:bg-terra-50 hover:text-terra-700 bg-cream-50 text-stone-600"
+              onclick="selectCategory('BEEF', this)"
+            >
+              🥩 Thịt bò cao cấp (Wagyu/Angus)
+            </button>
+            <button
+              class="category-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors hover:bg-terra-50 hover:text-terra-700 bg-cream-50 text-stone-600"
+              onclick="selectCategory('SEAFOOD', this)"
+            >
+              🐟 Hải sản tươi sống
+            </button>
+            <button
+              class="category-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors hover:bg-terra-50 hover:text-terra-700 bg-cream-50 text-stone-600"
+              onclick="selectCategory('TRUFFLE', this)"
+            >
+              🍄 Nấm Truffle &amp; Rau củ quả
+            </button>
+            <button
+              class="category-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors hover:bg-terra-50 hover:text-terra-700 bg-cream-50 text-stone-600"
+              onclick="selectCategory('WINE', this)"
+            >
+              🍷 Rượu vang &amp; Thức uống
+            </button>
+            <button
+              class="category-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors hover:bg-terra-50 hover:text-terra-700 bg-cream-50 text-stone-600"
+              onclick="selectCategory('DAIRY', this)"
+            >
+              🧀 Gia vị, Bơ &amp; Phô mai
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- END: SearchFilterToolbar -->
+      <!-- BEGIN: InventoryDataTableSection -->
+      <section
+        class="bg-white rounded-xl border border-cream-200 shadow-warm-sm overflow-hidden"
+        data-purpose="inventory-main-table"
+      >
+        <div class="overflow-x-auto custom-scrollbar">
+          <table class="w-full text-left border-collapse" id="inventoryTable">
+            <thead>
+              <tr
+                class="bg-cream-100/70 border-b border-cream-200 text-[11px] uppercase tracking-wider font-semibold text-stone-600"
+              >
+                <th class="py-4 px-6 w-[34%]" scope="col">
+                  Mã SKU &amp; Nguyên liệu
+                </th>
+                <th class="py-4 px-5 w-[14%]" scope="col">Phân loại</th>
+                <th class="py-4 px-4 w-[10%]" scope="col">Đơn vị</th>
+                <th class="py-4 px-5 text-right w-[14%]" scope="col">
+                  Đơn giá BQ
+                </th>
+                <th class="py-4 px-5 w-[15%]" scope="col">
+                  Hạn FIFO / Ngày nhập
+                </th>
+                <th class="py-4 px-4 text-center w-[12%]" scope="col">
+                  Trạng thái
+                </th>
+                <th class="py-4 px-5 text-center w-[7%]" scope="col">
+                  Thao tác
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-cream-100 text-sm" id="tableBody">
+              <!-- Item 1: Wagyu A5 (Critical Low) -->
+              <tr
+                class="hover:bg-cream-50/60 transition-colors group cursor-pointer"
+                data-category="BEEF"
+                data-date="2025-05-18"
+                data-sku="WAG-992"
+                data-status="LOW"
+                data-stock-ratio="0.62"
+                data-val="69750000"
+                onclick="openDrawer('WAG-992')"
+              >
+                <td class="py-4 px-6">
+                  <div class="flex items-center gap-4">
+                    <img
+                      alt="Bò Wagyu A5 Nhật Bản"
+                      class="w-12 h-12 rounded-lg object-cover border border-stone-200 shadow-sm flex-shrink-0"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_BjM5pZhkMTd0D8sI9rE9L50vKMVCdZXKzlQTf9llp1tkYBZ71gxIcToCWR4HLFvtFaR-P9CKhwNHm1QVZg6iM1p5K0tmTa4Va0iUwZgrqc_4reW_3VdOQS-beW1olCDYRSM6OxdlKTJzI5iJxbQfmgkZ_mp5Y8lZxoea85fTxHjJwkcYAR6UIV06Nz6NEAuwOU9KSYiEUww7cO-rhkeq4kQfgXf1x8UkZZeOFuw"
+                    />
+                    <div>
+                      <div
+                        class="font-semibold text-charcoal-900 group-hover:text-terra-600 transition-colors flex items-center gap-2"
+                      >
+                        <span>Bò Wagyu A5 Nhật Bản (Thăn Lưng Ribeye)</span>
+                        <span
+                          class="text-[10px] bg-terra-100 text-terra-700 px-2 py-0.5 rounded font-mono font-medium"
+                          >#WAG-992</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-xs text-stone-700 font-medium">
+                  Thịt bò cao cấp
+                </td>
+                <td class="py-4 px-4 text-stone-600 text-xs">Kilogram (kg)</td>
+                <td
+                  class="py-4 px-5 text-right font-mono text-sm text-charcoal-900 font-semibold"
+                >
+                  4.500.000₫
+                </td>
+                <td class="py-4 px-5 text-xs">
+                  <div class="font-medium text-charcoal-800">18/05/2025</div>
+                  <div class="text-[11px] text-stone-500 mt-0.5">
+                    Nhập: 10/05 (Lô #8821)
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200"
+                  >
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    Sắp hết (-9.5kg)
+                  </span>
+                </td>
+                <td
+                  class="py-4 px-5 text-center"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-center gap-2">
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-white hover:bg-terra-500 transition-colors"
+                      onclick="
+                        openRestockModal(
+                          'WAG-992',
+                          'Bò Wagyu A5 Nhật Bản (Thăn Lưng Ribeye)',
+                          15.5,
+                          25.0,
+                          'kg',
+                        )
+                      "
+                      title="Đề xuất nhập thêm"
+                    >
+                      <i class="ph-bold ph-plus-circle text-base"></i>
+                    </button>
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-terra-600 hover:bg-terra-50 transition-colors"
+                      onclick="openDrawer('WAG-992')"
+                      title="Xem chi tiết thẻ kho"
+                    >
+                      <i class="ph-bold ph-cards text-base"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Item 2: Salmon Sashimi Grade (Expiring soon) -->
+              <tr
+                class="hover:bg-cream-50/60 transition-colors group cursor-pointer"
+                data-category="SEAFOOD"
+                data-date="2025-05-14"
+                data-sku="SAL-102"
+                data-status="EXPIRING"
+                data-stock-ratio="0.80"
+                data-val="14400000"
+                onclick="openDrawer('SAL-102')"
+              >
+                <td class="py-4 px-6">
+                  <div class="flex items-center gap-4">
+                    <img
+                      alt="Cá Hồi Tươi Na Uy"
+                      class="w-12 h-12 rounded-lg object-cover border border-stone-200 shadow-sm flex-shrink-0"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp-7D57qJT8tkqMEKgHaM6QSymAWniWssI8oTtIGzD0uFY01N18A7GEzUxgQlEXJnwNF6FcEejn0-q9HbV1kJVbNRRBQ7E6MaILENxSTFNek6GgG214ivw5PuLvjp-jNenb2GVOuqo-Yju4S1CnlqWfV_xk3Z-pJ9g_VzFIo3CND92dp-_MCRo50pM3zOUjTEeO3vQJX1DzlJuT7djjPpDQGX5dRK98Kg21yoLMTo"
+                    />
+                    <div>
+                      <div
+                        class="font-semibold text-charcoal-900 group-hover:text-terra-600 transition-colors flex items-center gap-2"
+                      >
+                        <span>Cá Hồi Tươi Nguyên Con Na Uy (Superior)</span>
+                        <span
+                          class="text-[10px] bg-stone-100 text-stone-700 px-2 py-0.5 rounded font-mono font-medium"
+                          >#SAL-102</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-xs text-stone-700 font-medium">
+                  Hải sản tươi sống
+                </td>
+                <td class="py-4 px-4 text-stone-600 text-xs">Kilogram (kg)</td>
+                <td
+                  class="py-4 px-5 text-right font-mono text-sm text-charcoal-900 font-semibold"
+                >
+                  600.000₫
+                </td>
+                <td class="py-4 px-5 text-xs">
+                  <div
+                    class="font-semibold text-rose-600 flex items-center gap-1"
+                  >
+                    <i class="ph-bold ph-warning text-xs"></i> 14/05/2025 (Còn
+                    24h)
+                  </div>
+                  <div class="text-[11px] text-stone-500 mt-0.5">
+                    Nhập: 10/05 (Lô #9102)
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200"
+                  >
+                    <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
+                    Cận hạn FIFO
+                  </span>
+                </td>
+                <td
+                  class="py-4 px-5 text-center"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-center gap-2">
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-white hover:bg-terra-500 transition-colors"
+                      onclick="
+                        openRestockModal(
+                          'SAL-102',
+                          'Cá Hồi Tươi Nguyên Con Na Uy',
+                          24.0,
+                          30.0,
+                          'kg',
+                        )
+                      "
+                      title="Đề xuất nhập thêm"
+                    >
+                      <i class="ph-bold ph-plus-circle text-base"></i>
+                    </button>
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-terra-600 hover:bg-terra-50 transition-colors"
+                      onclick="openDrawer('SAL-102')"
+                      title="Xem chi tiết thẻ kho"
+                    >
+                      <i class="ph-bold ph-cards text-base"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Item 3: Black Truffle (Safe) -->
+              <tr
+                class="hover:bg-cream-50/60 transition-colors group cursor-pointer"
+                data-category="TRUFFLE"
+                data-date="2025-05-24"
+                data-sku="TRU-005"
+                data-status="SAFE"
+                data-stock-ratio="1.2"
+                data-val="52000000"
+                onclick="openDrawer('TRU-005')"
+              >
+                <td class="py-4 px-6">
+                  <div class="flex items-center gap-4">
+                    <img
+                      alt="Nấm Truffle Đen Perigord"
+                      class="w-12 h-12 rounded-lg object-cover border border-stone-200 shadow-sm flex-shrink-0"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ9JkfjQ3Jwjf2JqOrEKQh2X621W82rLR7LgO0wSuy9eVY0-1MUMfg2mHBNyTrldv86XpB3_aJeTZEVNicfgq3sr3Pv9rf5N00uieRu9etlAUgaVYvO9UUMyod0tmO3LocnBSMuEPbYGTUdOE1KMcVwuzXPB_aZA6JrQNBU_H5qRqE9jnArlX0rh-D-9TB2J-lKk8196eEH7U7agwGexiMLL-t08raiP1DXvjAB-U"
+                    />
+                    <div>
+                      <div
+                        class="font-semibold text-charcoal-900 group-hover:text-terra-600 transition-colors flex items-center gap-2"
+                      >
+                        <span>Nấm Truffle Đen Tươi Périgord (Pháp)</span>
+                        <span
+                          class="text-[10px] bg-stone-100 text-stone-700 px-2 py-0.5 rounded font-mono font-medium"
+                          >#TRU-005</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-xs text-stone-700 font-medium">
+                  Nấm &amp; Rau củ quả
+                </td>
+                <td class="py-4 px-4 text-stone-600 text-xs">Kilogram (kg)</td>
+                <td
+                  class="py-4 px-5 text-right font-mono text-sm text-charcoal-900 font-semibold"
+                >
+                  32.500.000₫
+                </td>
+                <td class="py-4 px-5 text-xs">
+                  <div class="font-medium text-charcoal-800">24/05/2025</div>
+                  <div class="text-[11px] text-stone-500 mt-0.5">
+                    Nhập: 08/05 (Lô #5541)
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200"
+                  >
+                    <span
+                      class="w-1.5 h-1.5 rounded-full bg-emerald-500"
+                    ></span>
+                    Đủ an toàn
+                  </span>
+                </td>
+                <td
+                  class="py-4 px-5 text-center"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-center gap-2">
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-white hover:bg-terra-500 transition-colors"
+                      onclick="
+                        openRestockModal(
+                          'TRU-005',
+                          'Nấm Truffle Đen Tươi Périgord',
+                          1.6,
+                          1.0,
+                          'kg',
+                        )
+                      "
+                      title="Đề xuất nhập thêm"
+                    >
+                      <i class="ph-bold ph-plus-circle text-base"></i>
+                    </button>
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-terra-600 hover:bg-terra-50 transition-colors"
+                      onclick="openDrawer('TRU-005')"
+                      title="Xem chi tiết thẻ kho"
+                    >
+                      <i class="ph-bold ph-cards text-base"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Item 4: Bordeaux Chateau Margaux 2015 -->
+              <tr
+                class="hover:bg-cream-50/60 transition-colors group cursor-pointer"
+                data-category="WINE"
+                data-date="2035-12-31"
+                data-sku="WIN-889"
+                data-status="SAFE"
+                data-stock-ratio="1.0"
+                data-val="118000000"
+                onclick="openDrawer('WIN-889')"
+              >
+                <td class="py-4 px-6">
+                  <div class="flex items-center gap-4">
+                    <img
+                      alt="Château Margaux Premier Grand Cru"
+                      class="w-12 h-12 rounded-lg object-cover border border-stone-200 shadow-sm flex-shrink-0"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPtXUHN8NPbk8UTSSdiRFtQ-K6TPjuVmFBhFIUGHsNIBY7yzQ4bhrTzfHmpfnP3ant8lzP9G9bna0k2R0GmGpjYwYlyPmCdcdcnuKKY-Mt2xVXefpoEA1xirlyoEiIYJGJkgb1Iyj_ovvzYIm8pgn0onMNa2_nT-iZW-OmlxuDTCmFV3_QjHhaSjb3f3O-RupEHhHP2HvxrtTI6IsavKtnnO76eXgVJwW-kj1hMmY"
+                    />
+                    <div>
+                      <div
+                        class="font-semibold text-charcoal-900 group-hover:text-terra-600 transition-colors flex items-center gap-2"
+                      >
+                        <span
+                          >Château Margaux Premier Grand Cru Classé 2015</span
+                        >
+                        <span
+                          class="text-[10px] bg-stone-100 text-stone-700 px-2 py-0.5 rounded font-mono font-medium"
+                          >#WIN-889</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-xs text-stone-700 font-medium">
+                  Rượu vang &amp; Thức uống
+                </td>
+                <td class="py-4 px-4 text-stone-600 text-xs">Chai (750ml)</td>
+                <td
+                  class="py-4 px-5 text-right font-mono text-sm text-charcoal-900 font-semibold"
+                >
+                  14.750.000₫
+                </td>
+                <td class="py-4 px-5 text-xs">
+                  <div class="font-medium text-charcoal-800">Niên vụ 2015</div>
+                  <div class="text-[11px] text-stone-500 mt-0.5">
+                    Nhập: 15/01 (Lô #V-301)
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200"
+                  >
+                    <span
+                      class="w-1.5 h-1.5 rounded-full bg-emerald-500"
+                    ></span>
+                    Chuẩn hầm
+                  </span>
+                </td>
+                <td
+                  class="py-4 px-5 text-center"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-center gap-2">
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-white hover:bg-terra-500 transition-colors"
+                      onclick="
+                        openRestockModal(
+                          'WIN-889',
+                          'Château Margaux 2015',
+                          8,
+                          6,
+                          'chai',
+                        )
+                      "
+                      title="Đề xuất nhập thêm"
+                    >
+                      <i class="ph-bold ph-plus-circle text-base"></i>
+                    </button>
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-terra-600 hover:bg-terra-50 transition-colors"
+                      onclick="openDrawer('WIN-889')"
+                      title="Xem chi tiết thẻ kho"
+                    >
+                      <i class="ph-bold ph-cards text-base"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Item 5: French Butter Echire (Low Stock) -->
+              <tr
+                class="hover:bg-cream-50/60 transition-colors group cursor-pointer"
+                data-category="DAIRY"
+                data-date="2025-06-01"
+                data-sku="BUT-220"
+                data-status="LOW"
+                data-stock-ratio="0.35"
+                data-val="5250000"
+                onclick="openDrawer('BUT-220')"
+              >
+                <td class="py-4 px-6">
+                  <div class="flex items-center gap-4">
+                    <img
+                      alt="Bơ Échiré AOP Pháp"
+                      class="w-12 h-12 rounded-lg object-cover border border-stone-200 shadow-sm flex-shrink-0"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFjwPhqlFVkOGuFRIDLaeZ6u9SMosg1UEN8nGTrR5gxh-o30NYw9A6K7CcycU4v8-LcLLn2ukbd6naU717Opf0uix6MoUHZRU4MrMW39A5-rlJUBvl4h3nApvTv3ZCWRtZu95wArg9FqhBnjXGPEJIj5MR8WO5oIJCug8KHcsfOfCjA5bFq3VPqA0psLtPnVPPf6LXApXkxKL5s8SaitN1HKqcKR4SgXg_pvNjmdA"
+                    />
+                    <div>
+                      <div
+                        class="font-semibold text-charcoal-900 group-hover:text-terra-600 transition-colors flex items-center gap-2"
+                      >
+                        <span>Bơ Échiré Doux AOP 250g (Pháp)</span>
+                        <span
+                          class="text-[10px] bg-terra-100 text-terra-700 px-2 py-0.5 rounded font-mono font-medium"
+                          >#BUT-220</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-xs text-stone-700 font-medium">
+                  Gia vị, Bơ &amp; Phô mai
+                </td>
+                <td class="py-4 px-4 text-stone-600 text-xs">Khối (250g)</td>
+                <td
+                  class="py-4 px-5 text-right font-mono text-sm text-charcoal-900 font-semibold"
+                >
+                  750.000₫
+                </td>
+                <td class="py-4 px-5 text-xs">
+                  <div class="font-medium text-charcoal-800">01/06/2025</div>
+                  <div class="text-[11px] text-stone-500 mt-0.5">
+                    Nhập: 28/04 (Lô #ECH-04)
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200"
+                  >
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    Thiếu hụt (-13 khối)
+                  </span>
+                </td>
+                <td
+                  class="py-4 px-5 text-center"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-center gap-2">
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-white hover:bg-terra-500 transition-colors"
+                      onclick="
+                        openRestockModal(
+                          'BUT-220',
+                          'Bơ Échiré Doux AOP',
+                          7,
+                          20,
+                          'khối',
+                        )
+                      "
+                      title="Đề xuất nhập thêm"
+                    >
+                      <i class="ph-bold ph-plus-circle text-base"></i>
+                    </button>
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-terra-600 hover:bg-terra-50 transition-colors"
+                      onclick="openDrawer('BUT-220')"
+                      title="Xem chi tiết thẻ kho"
+                    >
+                      <i class="ph-bold ph-cards text-base"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Item 6: Caviar Sturia Oscietra -->
+              <tr
+                class="hover:bg-cream-50/60 transition-colors group cursor-pointer"
+                data-category="SEAFOOD"
+                data-date="2025-05-16"
+                data-sku="CAV-012"
+                data-status="EXPIRING"
+                data-stock-ratio="0.90"
+                data-val="68400000"
+                onclick="openDrawer('CAV-012')"
+              >
+                <td class="py-4 px-6">
+                  <div class="flex items-center gap-4">
+                    <img
+                      alt="Trứng Cá Tầm Caviar Oscietra"
+                      class="w-12 h-12 rounded-lg object-cover border border-stone-200 shadow-sm flex-shrink-0"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeP-BfZqUbNn9npzCq0krIsAP9NMGfXlH742v7_D4FzyQZ6gm-W3rWwydybrsW9nruF9U90tsYyE4fCxvmdYLz_XdLPJVOS_H9vcOX5sfbkV0D5v3NvRUnV9qKZLZqH0nRKt_YGAMZrt3xlhitfmw9gFhJEKEL4zNjUXWka3IzV3LsP-KTkKC_bQIKr3ITYhsTuJWhmXlHbElQZq8JkhhyN5AtfhklYCTA45tfpjc"
+                    />
+                    <div>
+                      <div
+                        class="font-semibold text-charcoal-900 group-hover:text-terra-600 transition-colors flex items-center gap-2"
+                      >
+                        <span
+                          >Trứng Cá Tầm Sturia Oscietra Grand Cru (50g)</span
+                        >
+                        <span
+                          class="text-[10px] bg-stone-100 text-stone-700 px-2 py-0.5 rounded font-mono font-medium"
+                          >#CAV-012</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-xs text-stone-700 font-medium">
+                  Hải sản tươi sống
+                </td>
+                <td class="py-4 px-4 text-stone-600 text-xs">Hộp (50g)</td>
+                <td
+                  class="py-4 px-5 text-right font-mono text-sm text-charcoal-900 font-semibold"
+                >
+                  3.800.000₫
+                </td>
+                <td class="py-4 px-5 text-xs">
+                  <div
+                    class="font-semibold text-rose-600 flex items-center gap-1"
+                  >
+                    <i class="ph-bold ph-hourglass text-xs"></i> 16/05/2025 (Còn
+                    48h)
+                  </div>
+                  <div class="text-[11px] text-stone-500 mt-0.5">
+                    Nhập: 01/05 (Lô #CV-99)
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200"
+                  >
+                    <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
+                    Cận hạn FIFO
+                  </span>
+                </td>
+                <td
+                  class="py-4 px-5 text-center"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-center gap-2">
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-white hover:bg-terra-500 transition-colors"
+                      onclick="
+                        openRestockModal(
+                          'CAV-012',
+                          'Caviar Sturia Oscietra Grand Cru',
+                          18,
+                          20,
+                          'hộp',
+                        )
+                      "
+                      title="Đề xuất nhập thêm"
+                    >
+                      <i class="ph-bold ph-plus-circle text-base"></i>
+                    </button>
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-terra-600 hover:bg-terra-50 transition-colors"
+                      onclick="openDrawer('CAV-012')"
+                      title="Xem chi tiết thẻ kho"
+                    >
+                      <i class="ph-bold ph-cards text-base"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Item 7: Black Angus Ribeye USDA Prime -->
+              <tr
+                class="hover:bg-cream-50/60 transition-colors group cursor-pointer"
+                data-category="BEEF"
+                data-date="2025-06-15"
+                data-sku="ANG-410"
+                data-status="SAFE"
+                data-stock-ratio="1.1"
+                data-val="12300000"
+                onclick="openDrawer('ANG-410')"
+              >
+                <td class="py-4 px-6">
+                  <div class="flex items-center gap-4">
+                    <img
+                      alt="Bò Black Angus USDA Prime"
+                      class="w-12 h-12 rounded-lg object-cover border border-stone-200 shadow-sm flex-shrink-0"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-H0S9_q71xL0pgkby-70r4P0SdiYEufCDFNcZZRaN4Ob38CHUsEeB4QZd_sPAt6eeIFSOThn441mrpzNyfhXnUNRsXX5PcmDcXeKyH74oF7FEImOMypEuQkvrK-HLtRpm9G8Cfy_SdtcR_w26p5siBrLbUxCa1_W6aJ1Tlzz6eb9VJ9YWOkVFI8wzPApe-kEvh551aw47Tvj89iWF14J50N30OM1NsqEyMG5PcEk"
+                    />
+                    <div>
+                      <div
+                        class="font-semibold text-charcoal-900 group-hover:text-terra-600 transition-colors flex items-center gap-2"
+                      >
+                        <span>Bò Black Angus USDA Prime Dry-Aged 45 Days</span>
+                        <span
+                          class="text-[10px] bg-stone-100 text-stone-700 px-2 py-0.5 rounded font-mono font-medium"
+                          >#ANG-410</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-xs text-stone-700 font-medium">
+                  Thịt bò cao cấp
+                </td>
+                <td class="py-4 px-4 text-stone-600 text-xs">Kilogram (kg)</td>
+                <td
+                  class="py-4 px-5 text-right font-mono text-sm text-charcoal-900 font-semibold"
+                >
+                  1.500.000₫
+                </td>
+                <td class="py-4 px-5 text-xs">
+                  <div class="font-medium text-charcoal-800">15/06/2025</div>
+                  <div class="text-[11px] text-stone-500 mt-0.5">
+                    Nhập: 20/04 (Lô #US-88)
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200"
+                  >
+                    <span
+                      class="w-1.5 h-1.5 rounded-full bg-emerald-500"
+                    ></span>
+                    Đủ hàng
+                  </span>
+                </td>
+                <td
+                  class="py-4 px-5 text-center"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-center gap-2">
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-white hover:bg-terra-500 transition-colors"
+                      onclick="
+                        openRestockModal(
+                          'ANG-410',
+                          'Bò Black Angus USDA Prime',
+                          8.2,
+                          7.5,
+                          'kg',
+                        )
+                      "
+                      title="Đề xuất nhập thêm"
+                    >
+                      <i class="ph-bold ph-plus-circle text-base"></i>
+                    </button>
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-terra-600 hover:bg-terra-50 transition-colors"
+                      onclick="openDrawer('ANG-410')"
+                      title="Xem chi tiết thẻ kho"
+                    >
+                      <i class="ph-bold ph-cards text-base"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <!-- Item 8: Parmigiano Reggiano 24M -->
+              <tr
+                class="hover:bg-cream-50/60 transition-colors group cursor-pointer"
+                data-category="DAIRY"
+                data-date="2025-09-30"
+                data-sku="CHE-305"
+                data-status="SAFE"
+                data-stock-ratio="1.0"
+                data-val="2750000"
+                onclick="openDrawer('CHE-305')"
+              >
+                <td class="py-4 px-6">
+                  <div class="flex items-center gap-4">
+                    <img
+                      alt="Phô mai Parmigiano Reggiano"
+                      class="w-12 h-12 rounded-lg object-cover border border-stone-200 shadow-sm flex-shrink-0"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJf66ECsVrElwFcqsqqjeCQ_PxRWT7pmEQPS1IWLPFRJg835f6lut-aEq1kn-muXSELHDRAFp9OAZyqufMAoPPPZ_XStX8nxq6_DSv7h8KLk4Wbw4uK3xyA8Knq2tbgxNELEcwliPGMz7NjPHvbD_Vh69tdhnO7HHI31UbGIseEGzsOhRYnW4TV_D2ebNZ40DAp8lApkvchGu28TmQFMs9pZE1e9vdv0tvjaS21dU"
+                    />
+                    <div>
+                      <div
+                        class="font-semibold text-charcoal-900 group-hover:text-terra-600 transition-colors flex items-center gap-2"
+                      >
+                        <span
+                          >Phô Mai Parmigiano Reggiano DOP 24 Tháng (Ý)</span
+                        >
+                        <span
+                          class="text-[10px] bg-stone-100 text-stone-700 px-2 py-0.5 rounded font-mono font-medium"
+                          >#CHE-305</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-xs text-stone-700 font-medium">
+                  Gia vị, Bơ &amp; Phô mai
+                </td>
+                <td class="py-4 px-4 text-stone-600 text-xs">Kilogram (kg)</td>
+                <td
+                  class="py-4 px-5 text-right font-mono text-sm text-charcoal-900 font-semibold"
+                >
+                  550.000₫
+                </td>
+                <td class="py-4 px-5 text-xs">
+                  <div class="font-medium text-charcoal-800">30/09/2025</div>
+                  <div class="text-[11px] text-stone-500 mt-0.5">
+                    Nhập: 12/03 (Lô #PR-24)
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-center">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200"
+                  >
+                    <span
+                      class="w-1.5 h-1.5 rounded-full bg-emerald-500"
+                    ></span>
+                    Đủ hàng
+                  </span>
+                </td>
+                <td
+                  class="py-4 px-5 text-center"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-center gap-2">
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-white hover:bg-terra-500 transition-colors"
+                      onclick="
+                        openRestockModal(
+                          'CHE-305',
+                          'Phô Mai Parmigiano Reggiano DOP',
+                          5.0,
+                          5.0,
+                          'kg',
+                        )
+                      "
+                      title="Đề xuất nhập thêm"
+                    >
+                      <i class="ph-bold ph-plus-circle text-base"></i>
+                    </button>
+                    <button
+                      class="p-1.5 rounded text-stone-500 hover:text-terra-600 hover:bg-terra-50 transition-colors"
+                      onclick="openDrawer('CHE-305')"
+                      title="Xem chi tiết thẻ kho"
+                    >
+                      <i class="ph-bold ph-cards text-base"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- BEGIN: PaginationFooter -->
+        <footer
+          class="p-4 bg-cream-50/70 border-t border-cream-200 flex flex-col sm:flex-row items-center justify-between gap-4"
+          data-purpose="table-pagination"
+        >
+          <!-- Pagination Controls -->
+          <nav
+            aria-label="Pagination"
+            class="inline-flex items-center -space-x-px rounded-lg border border-stone-200 bg-white shadow-sm overflow-hidden"
+          >
+            <button
+              class="px-3 py-1.5 text-xs text-stone-400 cursor-not-allowed border-r border-stone-200 flex items-center gap-1"
+              disabled=""
+            >
+              <i class="ph-bold ph-caret-left"></i> Trước
+            </button>
+            <button
+              class="px-3 py-1.5 text-xs font-bold text-white bg-terra-500 border-r border-terra-500"
+            >
+              1
+            </button>
+            <button
+              class="px-3 py-1.5 text-xs font-medium text-stone-600 hover:bg-cream-100 transition-colors border-r border-stone-200"
+            >
+              2
+            </button>
+            <button
+              class="px-3 py-1.5 text-xs font-medium text-stone-600 hover:bg-cream-100 transition-colors"
+            >
+              Sau <i class="ph-bold ph-caret-right ml-1"></i>
+            </button>
+          </nav>
+        </footer>
+        <!-- END: PaginationFooter -->
+      </section>
+      <div
+        class="glass-card bg-white p-5 rounded-xl border shadow-warm-sm relative overflow-hidden group hover:border-rose-400 transition-all border-cream-200"
+      >
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button
+            class="w-full flex items-center justify-between px-3 py-2 rounded-lg bg-terra-500 hover:bg-terra-600 text-white font-medium text-xs shadow-warm-sm transition-all transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
+            onclick="
+              openRestockModal(
+                'WAG-992',
+                'Bò Wagyu A5 Nhật Bản (Thăn Lưng Ribeye)',
+                15.5,
+                25.0,
+                'kg',
+              )
+            "
+            type="button"
+          >
+            <span class="flex items-center gap-2"
+              ><i class="ph-bold ph-plus-circle text-base"></i
+              ><span>Thêm nguyên liệu mới</span></span
+            ><i class="ph-bold ph-caret-right text-xs opacity-75"></i></button
+          ><button
+            class="w-full flex items-center justify-between px-3 py-2 rounded-lg bg-cream-50 hover:bg-terra-50 text-stone-700 hover:text-terra-700 border border-cream-200 font-medium text-xs transition-colors cursor-pointer"
+            onclick="
+              showToast('Đang tải nhật ký và lịch sử nhập hàng gần nhất...')
+            "
+            type="button"
+          >
+            <span class="flex items-center gap-2"
+              ><i class="ph-bold ph-clipboard-text text-base text-terra-500"></i
+              ><span>Lịch sử nhập hàng</span></span
+            ><i class="ph-bold ph-caret-right text-xs opacity-50"></i></button
+          ><button
+            class="w-full flex items-center justify-between px-3 py-2 rounded-lg bg-cream-50 hover:bg-terra-50 text-stone-700 hover:text-terra-700 border border-cream-200 font-medium text-xs transition-colors cursor-pointer"
+            onclick="showToast('Đang trích xuất báo cáo tồn kho tổng hợp...')"
+            type="button"
+          >
+            <span class="flex items-center gap-2"
+              ><i class="ph-bold ph-file-xls text-base text-emerald-600"></i
+              ><span>Xuất báo cáo</span></span
+            ><i class="ph-bold ph-caret-right text-xs opacity-50"></i>
+          </button>
+        </div>
+      </div>
+      <!-- END: InventoryDataTableSection -->
+    </main>
+    <!-- END: MainInventoryContainer -->
+    <!-- BEGIN: DetailDrawerModal (Slide-over Card / Thẻ kho chi tiết) -->
+    <aside
+      aria-label="Chi tiết thẻ kho nguyên liệu"
+      class="fixed inset-y-0 right-0 w-full max-w-xl bg-white shadow-drawer z-50 transform transition-transform duration-300 ease-in-out flex flex-col border-l border-cream-200 translate-x-full"
+      data-purpose="inventory-card-drawer"
+      id="detailDrawer"
+    >
+      <!-- Drawer Header -->
+      <div
+        class="p-5 border-b border-cream-200 flex items-center justify-between bg-cream-50/50"
+      >
+        <div class="flex items-center gap-2.5">
+          <div
+            class="w-9 h-9 rounded-lg bg-terra-100 text-terra-600 flex items-center justify-center text-xl"
+          >
+            <i class="ph-bold ph-file-text"></i>
+          </div>
+          <div>
+            <h2
+              class="font-serif font-bold text-lg text-charcoal-900"
+              id="drawerTitle"
+            >
+              Thẻ Kho &amp; Lô: #WAG-992
+            </h2>
+            <p class="text-xs text-stone-600" id="drawerSubTitle">
+              Hồ sơ truy xuất &amp; Nhật ký chu chuyển FIFO
+            </p>
+          </div>
+        </div>
+        <button
+          class="p-2 rounded-lg text-stone-400 hover:text-stone-700 hover:bg-stone-100 transition-colors"
+          onclick="closeDrawer()"
+          title="Đóng ngăn chi tiết"
+        >
+          <i class="ph-bold ph-x text-xl"></i>
+        </button>
+      </div>
+      <!-- Drawer Content Scrollable Area -->
+      <div class="p-6 overflow-y-auto custom-scrollbar flex-1 space-y-6">
+        <!-- Primary Stock Spec Box -->
+        <div
+          class="rounded-xl border border-cream-200 overflow-hidden shadow-warm-sm bg-stone-50/50"
+        >
+          <img
+            alt="Chi tiết thực phẩm"
+            class="w-full h-44 object-cover"
+            id="drawerImage"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXwtpzd5psDBpyUzUlv7JY-sMStoIfWH3wY7BlrA9MIlB2UKz6wK9Abav4eBQwIuVTOiH3i6evxjC3jTgQYRcfx1amhq6427mDClpTCzuZuFXMYwYGTeOAGgAhr0Q4_wFg4nNyEEOWMH-ec7ofDryrxKPdN-6ZBpqUUOsxzbHesmTuius6aXCYtottK9eqiFuK_e7weoIb2eomtCoNGZql13zyeiBIrnBem3zEdjk"
+          />
+          <div class="p-5 bg-white space-y-3">
+            <div class="flex justify-between items-start">
+              <div>
+                <span
+                  class="text-xs font-mono font-bold bg-terra-100 text-terra-700 px-2 py-0.5 rounded"
+                  id="drawerSkuBadge"
+                  >#WAG-992</span
+                >
+                <h3
+                  class="font-serif font-bold text-xl text-charcoal-900 mt-1"
+                  id="drawerItemName"
+                >
+                  Bò Wagyu A5 Nhật Bản (Thăn Lưng Ribeye)
+                </h3>
+              </div>
+              <span
+                class="text-xs px-2.5 py-1 rounded-full font-semibold bg-amber-50 text-amber-700 border border-amber-200"
+              >
+                Cảnh báo thiếu hụt
+              </span>
+            </div>
+            <!-- Quick Metrics Grid -->
+            <div
+              class="grid grid-cols-3 gap-2.5 pt-3 border-t border-cream-100 text-center"
+            >
+              <div class="bg-cream-50/70 p-2.5 rounded-lg">
+                <span class="text-[11px] text-stone-600 block"
+                  >Tồn hiện tại</span
+                >
+                <span
+                  class="font-bold text-charcoal-900 text-base"
+                  id="drawerCurrentStock"
+                  >15.5 kg</span
+                >
+              </div>
+              <div class="bg-cream-50/70 p-2.5 rounded-lg">
+                <span class="text-[11px] text-stone-600 block"
+                  >Định mức an toàn</span
+                >
+                <span class="font-bold text-stone-700 text-base">25.0 kg</span>
+              </div>
+              <div class="bg-rose-50 p-2.5 rounded-lg">
+                <span class="text-[11px] text-rose-600 block font-medium"
+                  >Thiếu hụt thực tế</span
+                >
+                <span class="font-bold text-rose-600 text-base">-9.5 kg</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Temperature & Preservation Environment -->
+        <div
+          class="p-4 rounded-xl border border-blue-200 bg-blue-50/30 flex items-center justify-between"
+        >
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center text-xl"
+            >
+              <i class="ph-bold ph-thermometer-cold"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold text-blue-900 block"
+                >Nhiệt Độ Cần Được Bảo Quản: -20.2°C</span
+              >
+              <span class="text-xs text-blue-700"
+                >Ngưỡng chuẩn: -18°C ~ -22°C</span
+              >
+            </div>
+          </div>
+          <span
+            class="text-[11px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded"
+            >Đạt Chuẩn</span
+          >
+        </div>
+        <!-- Supplier Info & Contact -->
+        <div class="bg-white rounded-xl border border-cream-200 p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4
+              class="text-xs font-bold uppercase tracking-wider text-stone-600 flex items-center gap-1.5"
+            >
+              <i class="ph-bold ph-storefront"></i> Thông Tin Nhà Cung Cấp
+            </h4>
+            <span
+              class="text-[11px] text-emerald-600 font-semibold bg-emerald-50 px-2 py-0.5 rounded"
+              >Nhà Cung Cấp Ưu Tiên</span
+            >
+          </div>
+          <div class="text-sm space-y-1">
+            <div class="font-semibold text-charcoal-900">
+              Tokyo Fresh Imports Co., Ltd
+            </div>
+            <p class="text-xs text-stone-600">
+              Đại diện: Miyazaki Kenji — Hotline: (+84) 0918-293-888
+            </p>
+            <p class="text-xs text-stone-600">
+              Thời gian giao hàng cam kết: Trong vòng 4 giờ kể từ khi duyệt đơn
+            </p>
+          </div>
+        </div>
+        <!-- 7-Day FIFO Movement Log -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h4
+              class="text-xs font-bold uppercase tracking-wider text-stone-600 flex items-center gap-1.5"
+            >
+              <i class="ph-bold ph-arrows-left-right"></i> Lịch Sử Xuất Nhập 7
+              Ngày Gần Nhất
+            </h4>
+          </div>
+          <div
+            class="border border-cream-200 rounded-xl overflow-hidden divide-y divide-cream-100 text-xs"
+          >
+            <!-- Log item 1 -->
+            <div
+              class="p-3 bg-white flex items-center justify-between hover:bg-stone-50"
+            >
+              <div class="flex items-center gap-2.5">
+                <span
+                  class="w-6 h-6 rounded bg-rose-100 text-rose-600 flex items-center justify-center font-bold"
+                >
+                  <i class="ph-bold ph-arrow-up-right"></i>
+                </span>
+                <div>
+                  <span class="font-semibold text-charcoal-900 block"
+                    >Xuất 4.5 kg cho Tiệc Tasting VIP #02</span
+                  >
+                  <span class="text-[11px] text-stone-600"
+                    >Người nhận: Sous Chef Hoàng Duy • Lô nhập #8821</span
+                  >
+                </div>
+              </div>
+              <div class="text-right">
+                <span class="font-mono font-medium text-stone-700"
+                  >Hôm nay, 16:30</span
+                >
+              </div>
+            </div>
+            <!-- Log item 2 -->
+            <div
+              class="p-3 bg-white flex items-center justify-between hover:bg-stone-50"
+            >
+              <div class="flex items-center gap-2.5">
+                <span
+                  class="w-6 h-6 rounded bg-rose-100 text-rose-600 flex items-center justify-center font-bold"
+                >
+                  <i class="ph-bold ph-arrow-up-right"></i>
+                </span>
+                <div>
+                  <span class="font-semibold text-charcoal-900 block"
+                    >Xuất 5.0 kg cho Ca Tối (Dinner Service)</span
+                  >
+                  <span class="text-[11px] text-stone-600"
+                    >Bếp trưởng duyệt • Hao hụt trim: 0.12kg (2.4%)</span
+                  >
+                </div>
+              </div>
+              <div class="text-right">
+                <span class="font-mono font-medium text-stone-700"
+                  >Hôm qua, 15:00</span
+                >
+              </div>
+            </div>
+            <!-- Log item 3 -->
+            <div
+              class="p-3 bg-white flex items-center justify-between hover:bg-stone-50"
+            >
+              <div class="flex items-center gap-2.5">
+                <span
+                  class="w-6 h-6 rounded bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold"
+                >
+                  <i class="ph-bold ph-arrow-down-left"></i>
+                </span>
+                <div>
+                  <span class="font-semibold text-emerald-800 block"
+                    >Nhập kho mới +25.0 kg từ Tokyo Fresh</span
+                  >
+                  <span class="text-[11px] text-stone-600"
+                    >Kiểm định đạt BMS 11 • Lô nhập #8821</span
+                  >
+                </div>
+              </div>
+              <div class="text-right">
+                <span class="font-mono font-medium text-stone-700"
+                  >10/05, 09:15</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Drawer Footer Actions -->
+      <div
+        class="p-4 border-t border-cream-200 bg-cream-50 flex items-center gap-3"
+      >
+        <button
+          class="flex-1 py-2.5 rounded-lg bg-terra-500 hover:bg-terra-600 text-white font-medium text-sm text-center shadow-warm-sm transition-all duration-200"
+          onclick="
+            openRestockModal(
+              'WAG-992',
+              'Bò Wagyu A5 Nhật Bản',
+              15.5,
+              25.0,
+              'kg',
+            )
+          "
+        >
+          <i class="ph-bold ph-paper-plane-tilt mr-1.5"></i> Tạo Đề Xuất Nhập
+          Thêm
+        </button>
+        <button
+          class="px-4 py-2.5 rounded-lg border border-stone-300 hover:bg-white text-stone-700 font-medium text-sm transition-colors"
+          onclick="closeDrawer()"
+        >
+          Đóng
+        </button>
+      </div>
+    </aside>
+    <!-- END: DetailDrawerModal -->
+    <!-- BEGIN: Backdrop -->
+    <div
+      class="fixed inset-0 bg-stone-900/40 backdrop-blur-sm z-40 transition-opacity hidden"
+      id="drawerBackdrop"
+      onclick="closeDrawer()"
+    ></div>
+    <!-- END: Backdrop -->
+    <!-- BEGIN: RestockRequestModal -->
+    <!-- Modal Đề Xuất Nhập Thêm — Báo Quản Lý mô phỏng theo ảnh tham chiếu -->
+    <!-- BEGIN: PurchaseHistoryModal -->
+
+    <!-- END: PurchaseHistoryModal -->
+    <div
+      aria-labelledby="modal-title"
+      aria-modal="true"
+      class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden"
+      data-purpose="restock-proposal-modal"
+      id="restockModal"
+      role="dialog"
+    >
+      <div
+        class="fixed inset-0 bg-stone-900/60 backdrop-blur-sm transition-opacity"
+        onclick="closeRestockModal()"
+      ></div>
+      <div
+        class="relative bg-white rounded-2xl max-w-xl w-full p-6 shadow-warm-lg border border-cream-200 z-10 overflow-hidden animate-in fade-in zoom-in-95 duration-200"
+      >
+        <!-- Modal Header -->
+        <div
+          class="flex items-start justify-between pb-4 border-b border-cream-200"
+        >
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-xl bg-terra-50 text-terra-500 flex items-center justify-center text-xl flex-shrink-0"
+            >
+              <i class="ph-bold ph-bell-ringing"></i>
+            </div>
+            <div>
+              <h3
+                class="font-serif font-bold text-lg text-charcoal-900"
+                id="modal-title"
+              >
+                Đề Xuất Nhập Thêm — Báo Quản Lý
+              </h3>
+              <p class="text-xs text-stone-600" id="restockItemHeader">
+                <span class="font-mono font-bold text-terra-600">#BUT-220</span>
+                • Bơ Échiré Doux AOP • Trạm Bếp Nóng
+              </p>
+            </div>
+          </div>
+          <button
+            class="text-stone-400 hover:text-stone-700 p-1.5 rounded-lg transition-colors"
+            onclick="closeRestockModal()"
+          >
+            <i class="ph-bold ph-x text-lg"></i>
+          </button>
+        </div>
+        <!-- Current Stock Vs Par Level Comparison -->
+        <div
+          class="my-5 p-4 rounded-xl bg-terra-50/50 border border-terra-100 flex items-center justify-between"
+        >
+          <div class="space-y-1">
+            <span class="text-xs text-stone-600">Tồn kho hiện tại</span>
+            <div
+              class="text-lg font-bold text-charcoal-900"
+              id="modalCurrentStock"
+            >
+              7 khối
+            </div>
+          </div>
+          <div class="h-8 w-[1px] bg-terra-200"></div>
+          <div class="space-y-1">
+            <span class="text-xs text-stone-600">Định mức tối thiểu</span>
+            <div class="text-lg font-bold text-charcoal-900" id="modalParLevel">
+              20 khối
+            </div>
+          </div>
+          <div class="h-8 w-[1px] bg-terra-200"></div>
+          <div>
+            <span
+              class="text-xs font-semibold px-2.5 py-1 rounded bg-rose-100 text-rose-700"
+            >
+              Thiếu hụt thực tế: <span id="modalDeficit">13.0 khối</span>
+            </span>
+          </div>
+        </div>
+        <!-- Receiver Information Callout -->
+        <div
+          class="p-3.5 rounded-xl border border-stone-200 bg-stone-50 flex items-center gap-3 text-xs mb-5"
+        >
+          <div
+            class="w-8 h-8 rounded-lg bg-terra-500 text-white flex items-center justify-center text-base flex-shrink-0"
+          >
+            <i class="ph-bold ph-paper-plane-right"></i>
+          </div>
+          <div>
+            <div class="font-semibold text-charcoal-900">
+              Người nhận báo cáo: Quản lý ca trực / Bếp trưởng điều hành
+            </div>
+            <div class="text-stone-600">
+              Thông báo tức thì qua ứng dụng quản lý &amp; màn hình điều phối
+              BOH
+            </div>
+          </div>
+        </div>
+        <!-- Form Inputs -->
+        <form class="space-y-4" onsubmit="submitRestock(event)">
+          <!-- Number Quantity Input with Stepper -->
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <label
+                class="text-xs font-bold text-charcoal-800 flex items-center gap-1"
+              >
+                <i class="ph-bold ph-scales"></i> Số Lượng Cần Báo Quản Lý Nhập
+                Thêm
+              </label>
+              <div class="flex items-center gap-2 text-xs">
+                <button
+                  class="text-terra-600 font-semibold hover:underline"
+                  type="button"
+                >
+                  Theo kg
+                </button>
+                <span class="text-stone-300">|</span>
+                <button
+                  class="text-stone-400 hover:text-stone-600"
+                  type="button"
+                >
+                  Theo Thùng
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <div
+                class="flex items-center border border-stone-300 rounded-lg overflow-hidden flex-1 bg-white"
+              >
+                <button
+                  class="p-2.5 text-stone-500 hover:bg-stone-100 transition-colors"
+                  onclick="adjustRestockQty(-1)"
+                  type="button"
+                >
+                  <i class="ph-bold ph-minus text-sm"></i>
+                </button>
+                <input
+                  class="w-full text-center border-0 font-bold text-base text-charcoal-900 focus:ring-0 py-2"
+                  id="restockQtyInput"
+                  step="0.5"
+                  type="number"
+                  value="15.0"
+                />
+                <button
+                  class="p-2.5 text-stone-500 hover:bg-stone-100 transition-colors"
+                  onclick="adjustRestockQty(1)"
+                  type="button"
+                >
+                  <i class="ph-bold ph-plus text-sm"></i>
+                </button>
+              </div>
+              <div class="w-32">
+                <select
+                  class="w-full py-2.5 rounded-lg border-stone-300 text-xs font-medium focus:ring-terra-500 focus:border-terra-500 bg-stone-50"
+                  id="modalUnitSelect"
+                >
+                  <option value="kg">Kilogram (kg)</option>
+                  <option value="thung">Thùng (Box)</option>
+                  <option value="hop">Hộp</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <!-- Note Textarea -->
+          <div>
+            <label class="text-xs font-bold text-charcoal-800 block mb-1.5"
+              >Ghi chú gửi Quản lý &amp; Thu mua</label
+            >
+            <textarea
+              class="w-full rounded-lg border-stone-300 text-xs text-charcoal-800 focus:ring-terra-500 focus:border-terra-500 placeholder-stone-400"
+              placeholder="Vd: Dự kiến khách đặt tiệc tối nay tăng, cần bổ sung gấp trước 15:00..."
+              rows="3"
+            ></textarea>
+          </div>
+          <!-- Modal Actions -->
+          <div
+            class="pt-4 flex items-center justify-end gap-3 border-t border-cream-200"
+          >
+            <button
+              class="px-5 py-2.5 rounded-lg border border-stone-300 text-stone-600 hover:bg-stone-50 text-xs font-medium transition-colors"
+              onclick="closeRestockModal()"
+              type="button"
+            >
+              Hủy bỏ
+            </button>
+            <button
+              class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg bg-terra-500 hover:bg-terra-600 text-white font-medium text-xs shadow-warm-sm transition-all"
+              type="submit"
+            >
+              <i class="ph-bold ph-paper-plane-tilt"></i> Gửi Yêu Cầu Cho Quản
+              Lý
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- END: RestockRequestModal -->
+    <!-- BEGIN: ToastNotification -->
+    <div
+      class="fixed bottom-6 right-6 z-50 transform transition-all duration-300 pointer-events-none flex items-center gap-3 bg-charcoal-900 text-white px-4 py-3 rounded-xl shadow-warm-lg border border-stone-700 translate-y-24 opacity-0"
+      data-purpose="system-feedback-toast"
+      id="toastNotification"
+    >
+      <div
+        class="w-7 h-7 rounded-full bg-terra-500 text-white flex items-center justify-center flex-shrink-0 text-sm"
+      >
+        <i class="ph-bold ph-check"></i>
+      </div>
+      <div class="text-xs font-medium" id="toastMessage">
+        Mở biểu mẫu lập phiếu nhập kho mới...
+      </div>
+    </div>
+    <!-- END: ToastNotification -->
+    <!-- BEGIN: JavaScriptInteractions -->
+    <script data-purpose="inventory-interactions">
+      // Mock Data for Quick Detail View
+      const inventoryData = {
+        "WAG-992": {
+          name: "Bò Wagyu A5 Nhật Bản (Thăn Lưng Ribeye)",
+          sku: "#WAG-992",
+          stock: "15.5 kg",
+          par: "25.0 kg",
+          deficit: "9.5 kg",
+          unit: "kg",
+          image: "https://placehold.co/600x300",
+        },
+        "SAL-102": {
+          name: "Cá Hồi Tươi Nguyên Con Na Uy (Superior)",
+          sku: "#SAL-102",
+          stock: "24.0 kg",
+          par: "30.0 kg",
+          deficit: "6.0 kg",
+          unit: "kg",
+          image: "https://placehold.co/600x300",
+        },
+        "TRU-005": {
+          name: "Nấm Truffle Đen Tươi Périgord (Pháp)",
+          sku: "#TRU-005",
+          stock: "1.6 kg",
+          par: "1.0 kg",
+          deficit: "0 kg (Đủ hàng)",
+          unit: "kg",
+          image: "https://placehold.co/600x300",
+        },
+        "WIN-889": {
+          name: "Château Margaux Premier Grand Cru 2015",
+          sku: "#WIN-889",
+          stock: "8 chai",
+          par: "6 chai",
+          deficit: "0 chai (Đủ tồn)",
+          unit: "chai",
+          image: "https://placehold.co/600x300",
+        },
+        "BUT-220": {
+          name: "Bơ Échiré Doux AOP 250g (Pháp)",
+          sku: "#BUT-220",
+          stock: "7 khối",
+          par: "20 khối",
+          deficit: "13 khối",
+          unit: "khối",
+          image: "https://placehold.co/600x300",
+        },
+        "CAV-012": {
+          name: "Trứng Cá Tầm Sturia Oscietra Grand Cru",
+          sku: "#CAV-012",
+          stock: "18 hộp",
+          par: "20 hộp",
+          deficit: "2 hộp",
+          unit: "hộp",
+          image: "https://placehold.co/600x300",
+        },
+        "ANG-410": {
+          name: "Bò Black Angus USDA Prime Dry-Aged",
+          sku: "#ANG-410",
+          stock: "8.2 kg",
+          par: "7.5 kg",
+          deficit: "0 kg (Đủ hàng)",
+          unit: "kg",
+          image: "https://placehold.co/600x300",
+        },
+        "CHE-305": {
+          name: "Phô Mai Parmigiano Reggiano DOP 24M",
+          sku: "#CHE-305",
+          stock: "5.0 kg",
+          par: "5.0 kg",
+          deficit: "0 kg (Đủ hàng)",
+          unit: "kg",
+          image: "https://placehold.co/600x300",
+        },
+      };
+
+      let activeCategory = "ALL";
+
+      // Filter Table based on Search, Category Tab, and Status Filter
+      function filterInventoryTable() {
+        const searchInput = document.getElementById("searchInput");
+        const query = searchInput.value.toLowerCase().trim();
+        const statusValue = document.getElementById("statusFilter").value;
+        const clearBtn = document.getElementById("clearSearchBtn");
+        const rows = document.querySelectorAll("#tableBody tr");
+
+        if (query.length > 0) {
+          clearBtn.classList.remove("hidden");
+        } else {
+          clearBtn.classList.add("hidden");
+        }
+
+        let visible = 0;
+
+        rows.forEach((row) => {
+          const text = row.innerText.toLowerCase();
+          const cat = row.getAttribute("data-category");
+          const st = row.getAttribute("data-status");
+
+          const matchesQuery = text.includes(query);
+          const matchesCategory =
+            activeCategory === "ALL" || cat === activeCategory;
+          const matchesStatus = statusValue === "ALL" || st === statusValue;
+
+          if (matchesQuery && matchesCategory && matchesStatus) {
+            row.style.display = "";
+            visible++;
+          } else {
+            row.style.display = "none";
+          }
+        });
+
+        const countEl = document.getElementById("visibleCount");
+        if (countEl) countEl.textContent = visible;
+      }
+
+      function clearSearch() {
+        const searchInput = document.getElementById("searchInput");
+        searchInput.value = "";
+        filterInventoryTable();
+        searchInput.focus();
+      }
+
+      // Category Pill Switcher
+      function selectCategory(category, buttonEl) {
+        activeCategory = category;
+
+        // Update pill classes
+        const pills = document.querySelectorAll(".category-pill");
+        pills.forEach((pill) => {
+          pill.classList.remove("bg-terra-500", "text-white", "shadow-sm");
+          pill.classList.add("bg-cream-50", "text-stone-600");
+        });
+
+        buttonEl.classList.remove("bg-cream-50", "text-stone-600");
+        buttonEl.classList.add("bg-terra-500", "text-white", "shadow-sm");
+
+        filterInventoryTable();
+      }
+
+      // Sorting functionality
+      function sortInventoryTable() {
+        const sortType = document.getElementById("sortSelector").value;
+        const tbody = document.getElementById("tableBody");
+        const rows = Array.from(tbody.querySelectorAll("tr"));
+
+        rows.sort((a, b) => {
+          if (sortType === "val-desc") {
+            return parseFloat(b.dataset.val) - parseFloat(a.dataset.val);
+          } else if (sortType === "val-asc") {
+            return parseFloat(a.dataset.val) - parseFloat(b.dataset.val);
+          } else if (sortType === "stock-ratio-asc") {
+            return (
+              parseFloat(a.dataset.stockRatio) -
+              parseFloat(b.dataset.stockRatio)
+            );
+          } else if (sortType === "date-asc") {
+            return new Date(a.dataset.date) - new Date(b.dataset.date);
+          }
+          return 0;
+        });
+
+        rows.forEach((r) => tbody.appendChild(r));
+        showToast("Đã sắp xếp lại bảng dữ liệu");
+      }
+
+      // Drawer Controls
+      function openDrawer(sku) {
+        const item = inventoryData[sku];
+        if (!item) return;
+
+        document.getElementById("drawerTitle").innerText =
+          "Thẻ Kho & Lô: " + item.sku;
+        document.getElementById("drawerSkuBadge").innerText = item.sku;
+        document.getElementById("drawerItemName").innerText = item.name;
+        document.getElementById("drawerCurrentStock").innerText = item.stock;
+        document.getElementById("drawerImage").src = item.image;
+
+        const drawer = document.getElementById("detailDrawer");
+        const backdrop = document.getElementById("drawerBackdrop");
+
+        backdrop.classList.remove("hidden");
+        setTimeout(() => {
+          drawer.classList.remove("translate-x-full");
+        }, 10);
+      }
+
+      function closeDrawer() {
+        const drawer = document.getElementById("detailDrawer");
+        const backdrop = document.getElementById("drawerBackdrop");
+
+        drawer.classList.add("translate-x-full");
+        setTimeout(() => {
+          backdrop.classList.add("hidden");
+        }, 300);
+      }
+
+      // Restock Proposal Modal Controls
+      function openRestockModal(sku, name, cur, par, unit) {
+        const modal = document.getElementById("restockModal");
+        const deficit = par - cur > 0 ? (par - cur).toFixed(1) : "0.0";
+
+        document.getElementById("restockItemHeader").innerHTML = `
+        <span class="font-mono font-bold text-terra-600">#${sku}</span> • ${name} • Trạm Bếp Nóng
+      `;
+        document.getElementById("modalCurrentStock").innerText =
+          `${cur} ${unit}`;
+        document.getElementById("modalParLevel").innerText = `${par} ${unit}`;
+        document.getElementById("modalDeficit").innerText =
+          `${deficit} ${unit}`;
+        document.getElementById("restockQtyInput").value =
+          deficit > 0 ? deficit : "10.0";
+
+        modal.classList.remove("hidden");
+      }
+
+      function closeRestockModal() {
+        document.getElementById("restockModal").classList.add("hidden");
+      }
+
+      function adjustRestockQty(delta) {
+        const input = document.getElementById("restockQtyInput");
+        let val = parseFloat(input.value) || 0;
+        val = Math.max(0.5, val + delta);
+        input.value = val.toFixed(1);
+      }
+
+      function submitRestock(e) {
+        e.preventDefault();
+        closeRestockModal();
+        showToast(
+          "Đã gửi phiếu đề xuất bổ sung hàng tới Bếp trưởng & Thu mua!",
+        );
+      }
+
+      // Toast Notification helper
+      function showToast(msg) {
+        const toast = document.getElementById("toastNotification");
+        const toastMsg = document.getElementById("toastMessage");
+        toastMsg.innerText = msg;
+
+        toast.classList.remove("translate-y-24", "opacity-0");
+        toast.classList.add("translate-y-0", "opacity-100");
+
+        setTimeout(() => {
+          toast.classList.add("translate-y-24", "opacity-0");
+          toast.classList.remove("translate-y-0", "opacity-100");
+        }, 3500);
+      }
+
+      // Keyboard ESC listener
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeDrawer();
+          closeRestockModal();
+          clearSearch();
+        }
+      });
+    </script>
+    <!-- END: JavaScriptInteractions -->
+  </body>
+</html>

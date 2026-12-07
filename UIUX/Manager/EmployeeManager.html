@@ -1,0 +1,1332 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="web_dashboard" name="shell-type" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @layer base {
+        html,
+        body {
+          margin: 0;
+          padding: 0;
+        }
+        body {
+          overscroll-behavior: none;
+        }
+        main > :first-child {
+          margin-top: 0 !important;
+        }
+        main > :last-child {
+          margin-bottom: 0 !important;
+        }
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error-container": "#ffdad6",
+              secondary: "#9a442d",
+              "on-secondary": "#ffffff",
+              "surface-variant": "#e0e0fc",
+              "tertiary-fixed-dim": "#fdba45",
+              "surface-bright": "#fbf8ff",
+              "primary-fixed-dim": "#ffb59c",
+              "secondary-fixed-dim": "#ffb4a1",
+              "inverse-primary": "#ffb59c",
+              "surface-container": "#edecff",
+              background: "#fbf8ff",
+              error: "#ba1a1a",
+              "on-error": "#ffffff",
+              "on-primary-container": "#fffbff",
+              "on-surface-variant": "#57423b",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2d2f44",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#fc9174",
+              surface: "#fbf8ff",
+              "on-error-container": "#93000a",
+              outline: "#8a726a",
+              "on-tertiary-fixed-variant": "#604100",
+              "on-primary-fixed": "#390c00",
+              "inverse-on-surface": "#f1efff",
+              "on-primary": "#ffffff",
+              "on-secondary-container": "#742814",
+              "surface-container-highest": "#e0e0fc",
+              "tertiary-fixed": "#ffdeae",
+              "on-surface": "#181a2e",
+              "secondary-fixed": "#ffdbd2",
+              "on-tertiary-fixed": "#281900",
+              "surface-container-high": "#e6e6ff",
+              "on-primary-fixed-variant": "#822801",
+              "primary-fixed": "#ffdbcf",
+              tertiary: "#7c5400",
+              "on-secondary-fixed": "#3c0800",
+              "on-tertiary-container": "#fffbff",
+              "outline-variant": "#dec0b7",
+              "primary-container": "#bf542c",
+              primary: "#9f3c16",
+              "surface-container-low": "#f4f2ff",
+              "surface-tint": "#a23e18",
+              "tertiary-container": "#9c6b00",
+              "surface-dim": "#d7d8f4",
+              "on-secondary-fixed-variant": "#7c2e19",
+              "on-background": "#181a2e",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "space-xs": "0.25rem",
+              "space-sm": "0.5rem",
+              gutter: "1rem",
+              "margin-edge": "2rem",
+              "gutter-compact": "0.5rem",
+              "space-xl": "1.5rem",
+              "space-lg": "1rem",
+              "space-md": "0.75rem",
+              margin: "1.5rem",
+            },
+            fontFamily: {
+              "body-md": ["Plus Jakarta Sans"],
+              "data-mono": ["Plus Jakarta Sans"],
+              "headline-xl": ["Playfair Display"],
+              "label-md": ["Plus Jakarta Sans"],
+              "title-sm": ["Plus Jakarta Sans"],
+              "headline-md": ["Plus Jakarta Sans"],
+              "label-sm": ["Plus Jakarta Sans"],
+              "display-lg": ["Playfair Display"],
+              "display-sm": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "body-sm": ["Plus Jakarta Sans"],
+            },
+            fontSize: {
+              "body-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  fontWeight: "400",
+                },
+              ],
+              "data-mono": [
+                "13px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+              "headline-xl": [
+                "26px",
+                {
+                  lineHeight: "32px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.03em",
+                  fontWeight: "600",
+                },
+              ],
+              "title-sm": [
+                "15px",
+                {
+                  lineHeight: "20px",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-md": [
+                "18px",
+                {
+                  lineHeight: "24px",
+                  letterSpacing: "-0.005em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "14px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "600",
+                },
+              ],
+              "display-lg": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "display-sm": [
+                "32px",
+                {
+                  lineHeight: "38px",
+                  letterSpacing: "-0.015em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-lg": [
+                "22px",
+                {
+                  lineHeight: "28px",
+                  fontWeight: "500",
+                },
+              ],
+              "body-lg": [
+                "16px",
+                {
+                  lineHeight: "24px",
+                  fontWeight: "400",
+                },
+              ],
+              "body-sm": [
+                "13px",
+                {
+                  lineHeight: "18px",
+                  fontWeight: "400",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background font-body-md text-body-md text-on-surface antialiased"
+  >
+    <div>
+      <main class="w-full bg-background px-space-xl">
+        <div class="flex flex-col w-full pb-margin-edge">
+          <!-- Operational Breadcrumb & Top Bar Actions -->
+          <div
+            class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-md py-space-md"
+          >
+            <div>
+              <div
+                class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider"
+              >
+                <span>Vận Hành F&amp;B</span>
+                <span class="material-symbols-outlined text-[14px]"
+                  >chevron_right</span
+                >
+                <span class="text-primary font-semibold"
+                  >Quản Trị Nhân Lực &amp; Phân Ca</span
+                >
+              </div>
+              <div
+                class="font-headline-xl text-headline-xl text-on-surface mt-space-xs tracking-tight"
+              >
+                Hệ Thống Nhân Sự &amp; Bảng Phân Ca Nhà Hàng
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-space-sm">
+              <button
+                class="flex items-center gap-space-xs px-space-md h-9 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-lg font-label-md text-label-md transition-colors shadow-sm"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >calendar_month</span
+                >
+                <span>Xếp Ca Làm Việc Tuần</span>
+              </button>
+              <button
+                class="flex items-center gap-space-xs px-space-md h-9 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-lg font-label-md text-label-md transition-colors shadow-sm"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >receipt_long</span
+                >
+                <span>Chấm Công &amp; Bảng Lương</span>
+              </button>
+              <button
+                class="flex items-center gap-space-xs px-space-md h-9 bg-primary hover:bg-primary-container text-on-primary rounded-lg font-label-md text-label-md transition-all shadow-md active:scale-95"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >person_add</span
+                >
+                <span>+ Thêm Nhân Viên Mới</span>
+              </button>
+            </div>
+          </div>
+          <!-- Staff Status Summary Cards (4 Bento KPIs) -->
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter my-space-sm"
+          >
+            <!-- Card 1 -->
+            <div
+              class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden"
+            >
+              <div
+                class="absolute -right-4 -bottom-4 w-24 h-24 rounded-full bg-primary/5 pointer-events-none"
+              ></div>
+              <div class="flex items-start justify-between">
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider"
+                    >Nhân Sự Hiện Diện</span
+                  >
+                  <div class="flex items-baseline gap-space-xs mt-space-xs">
+                    <span
+                      class="font-display-sm text-display-sm text-on-surface leading-none"
+                      >48</span
+                    >
+                    <span
+                      class="font-label-md text-label-md text-on-surface-variant"
+                      >thành viên</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >badge</span
+                  >
+                </div>
+              </div>
+              <div
+                class="mt-space-md flex items-center justify-between pt-space-xs"
+              >
+                <div
+                  class="flex items-center gap-space-xs px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold"
+                >
+                  <span
+                    class="w-2 h-2 rounded-full bg-primary animate-ping"
+                  ></span>
+                  <span>Đang trong ca: 26 người</span>
+                </div>
+                <span class="font-data-mono text-data-mono text-tertiary"
+                  >Ca Tối (Full Desk)</span
+                >
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div
+              class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden"
+            >
+              <div class="flex items-start justify-between">
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider"
+                    >Đúng Giờ Chấm Công</span
+                  >
+                  <div class="flex items-baseline gap-space-xs mt-space-xs">
+                    <span
+                      class="font-display-sm text-display-sm text-on-surface leading-none"
+                      >97.4%</span
+                    >
+                    <span
+                      class="font-label-md text-label-md text-tertiary font-semibold flex items-center"
+                    >
+                      <span class="material-symbols-outlined text-[16px]"
+                        >arrow_upward</span
+                      >
+                      +1.8%
+                    </span>
+                  </div>
+                </div>
+                <div
+                  class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-tertiary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >schedule</span
+                  >
+                </div>
+              </div>
+              <div
+                class="mt-space-md flex items-center gap-space-sm pt-space-xs"
+              >
+                <div
+                  class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden"
+                >
+                  <div
+                    class="bg-tertiary-container h-full rounded-full"
+                    style="width: 97.4%"
+                  ></div>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm text-on-surface-variant shrink-0"
+                  >1 trễ ca</span
+                >
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div
+              class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden"
+            >
+              <div class="flex items-start justify-between">
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider"
+                    >Chất Lượng CSAT / Dining</span
+                  >
+                  <div class="flex items-baseline gap-space-xs mt-space-xs">
+                    <span
+                      class="font-display-sm text-display-sm text-on-surface leading-none"
+                      >4.9</span
+                    >
+                    <span
+                      class="font-headline-md text-headline-md text-tertiary"
+                      >/5.0</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed"
+                >
+                  <span
+                    class="material-symbols-outlined text-[22px]"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >star</span
+                  >
+                </div>
+              </div>
+              <div
+                class="mt-space-md flex items-center justify-between pt-space-xs font-label-sm text-label-sm text-on-surface-variant"
+              >
+                <span>Từ 312 lượt thực khách feedback</span>
+                <span class="text-primary font-semibold">99.1% Hài lòng</span>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div
+              class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden"
+            >
+              <div class="flex items-start justify-between">
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider"
+                    >Quỹ Lương &amp; Thưởng Dự Tính</span
+                  >
+                  <div class="flex items-baseline gap-space-xs mt-space-xs">
+                    <span
+                      class="font-display-sm text-display-sm text-primary leading-none"
+                      >345Tr</span
+                    >
+                    <span
+                      class="font-data-mono text-data-mono text-on-surface-variant"
+                      >VND</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >account_balance_wallet</span
+                  >
+                </div>
+              </div>
+              <div
+                class="mt-space-md flex items-center justify-between pt-space-xs"
+              >
+                <span
+                  class="font-label-sm text-label-sm text-on-surface-variant"
+                  >Tháng hiện tại (Kỳ 1)</span
+                >
+                <span
+                  class="px-space-xs py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-medium"
+                  >Bao gồm 32Tr KPI Pool</span
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Operational Filter Strip -->
+          <div
+            class="bg-surface-container-lowest rounded-xl p-space-md my-space-sm shadow-sm flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-space-md"
+          >
+            <div class="flex flex-wrap items-center gap-space-md">
+              <!-- Search -->
+              <div class="relative w-full sm:w-64">
+                <span
+                  class="material-symbols-outlined absolute left-space-sm top-2 text-[18px] text-on-surface-variant"
+                  >search</span
+                >
+                <input
+                  class="w-full h-9 pl-9 pr-space-md rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary shadow-inner"
+                  placeholder="Tìm theo tên hoặc mã NV..."
+                  type="text"
+                />
+              </div>
+              <!-- Department Selector -->
+              <div
+                class="flex items-center gap-space-xs bg-surface-container-low p-1 rounded-lg"
+              >
+                <button
+                  class="px-space-md py-1 rounded-lg bg-surface-container-lowest text-primary shadow-sm font-label-md text-label-md font-semibold transition-all"
+                >
+                  Tất Cả (48)
+                </button>
+                <button
+                  class="px-space-md py-1 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors"
+                >
+                  Bếp &amp; Chế Biến (14)
+                </button>
+                <button
+                  class="px-space-md py-1 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors"
+                >
+                  Phục Vụ &amp; Bàn (18)
+                </button>
+                <button
+                  class="px-space-md py-1 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors"
+                >
+                  Thu Ngân POS (4)
+                </button>
+                <button
+                  class="px-space-md py-1 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors"
+                >
+                  Lễ Tân &amp; Pha Chế (8)
+                </button>
+                <button
+                  class="px-space-md py-1 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors"
+                >
+                  Tạp Vụ (4)
+                </button>
+              </div>
+            </div>
+            <!-- Shift Filter Dropdown / Pills -->
+            <div class="flex items-center gap-space-sm self-end xl:self-center">
+              <span class="font-label-sm text-label-sm text-on-surface-variant"
+                >Ca trực:</span
+              >
+              <select
+                class="h-9 px-space-md bg-surface-container-low text-on-surface rounded-lg font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm"
+              >
+                <option>Tất cả ca trực hôm nay</option>
+                <option>Ca Sáng: 06:30 - 14:30</option>
+                <option selected="">
+                  Ca Chiều / Tối: 14:00 - 22:30 (Đang trực)
+                </option>
+                <option>Ca Gãy (Split-shift): 10:30 - 21:30</option>
+              </select>
+            </div>
+          </div>
+          <!-- Dual Workspace: 68% Directory & Shift Roster / 32% Approval & Fast Operations -->
+          <div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter mt-space-sm">
+            <!-- Left Main Column (Directory Table & Shift Grid) -->
+            <div class="xl:col-span-8 flex flex-col gap-gutter">
+              <!-- Staff Data Table Card -->
+              <div
+                class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col"
+              >
+                <div
+                  class="p-space-lg flex items-center justify-between bg-surface-container-low/50"
+                >
+                  <div>
+                    <h2
+                      class="font-headline-lg text-headline-lg text-on-surface"
+                    >
+                      Danh Sách Nhân Sự &amp; Hiệu Suất
+                    </h2>
+                  </div>
+                  <div class="flex items-center gap-space-sm">
+                    <button
+                      class="p-space-xs rounded-lg hover:bg-surface-container text-on-surface-variant transition-colors"
+                      title="Xuất file báo cáo nhân sự"
+                    >
+                      <span class="material-symbols-outlined text-[20px]"
+                        >download</span
+                      >
+                    </button>
+                    <button
+                      class="p-space-xs rounded-lg hover:bg-surface-container text-on-surface-variant transition-colors"
+                      title="Làm mới bảng"
+                    >
+                      <span class="material-symbols-outlined text-[20px]"
+                        >sync</span
+                      >
+                    </button>
+                  </div>
+                </div>
+                <div class="overflow-x-auto">
+                  <table class="w-full text-left">
+                    <thead>
+                      <tr
+                        class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider h-10"
+                      >
+                        <th class="px-space-lg py-2">Nhân Viên / Mã NV</th>
+                        <th class="px-space-md py-2">Vị Trí &amp; Bộ Phận</th>
+                        <th class="px-space-md py-2">Ca Trực Hôm Nay</th>
+                        <th class="px-space-md py-2 text-right">
+                          Giờ Tích Lũy
+                        </th>
+                        <th class="px-space-md py-2 text-center">
+                          KPI / Đánh Giá
+                        </th>
+                        <th class="px-space-md py-2">Trạng Thái</th>
+                        <th class="px-space-lg py-2 text-right">Hành Động</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-transparent">
+                      <!-- Staff Row 1: Executive Chef -->
+                      <tr class="hover:bg-primary/5 transition-colors">
+                        <td class="px-space-lg py-space-md">
+                          <div class="flex items-center gap-space-md">
+                            <img
+                              class="w-10 h-10 rounded-full object-cover shadow-sm ring-2 ring-primary/20 shrink-0"
+                              data-alt="Portrait of a Vietnamese male executive chef in immaculate white chef uniform with black piping and confident posture in fine dining open kitchen ambiance with warm glowing lights."
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCixVsk8w3VvlJWBqBDZj-3nAs4vRm2jvMMVrgixgs9jNkIhIgY8HjsUGyJA32ktL0-VvGu9WUAptHHqhMJPgTs9Bwtp2XnRzF7Ecyd0PUjWtOzIxOeTMUhNogzt0duXrQddsawizOqRisX7fPvgW65h9j0gjtsr4E5uhZMqeFgY4xcGaszz9Ou_MNwIN9gHpHUj-Cd6GF49fFME9uLf8qF_iNiTpHUvTgHp2a34k4"
+                            />
+                            <div class="flex flex-col min-w-0">
+                              <span
+                                class="font-title-sm text-title-sm text-on-surface font-semibold truncate"
+                                >Lê Hoàng Minh</span
+                              >
+                              <span
+                                class="font-data-mono text-data-mono text-on-surface-variant"
+                                >NV-CHEF01</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="flex flex-col">
+                            <span
+                              class="font-title-sm text-title-sm text-primary font-medium"
+                              >Bếp Trưởng Điều Hành</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="inline-flex flex-col">
+                            <span
+                              class="font-label-md text-label-md text-on-surface font-medium"
+                              >14:00 - 22:30</span
+                            >
+                            <span
+                              class="font-label-sm text-label-sm text-secondary font-medium"
+                              >Hot Kitchen Line</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md text-right">
+                          <span
+                            class="font-data-mono text-data-mono text-on-surface font-semibold"
+                            >176.5h</span
+                          >
+                        </td>
+                        <td class="px-space-md py-space-md text-center">
+                          <div
+                            class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-bold"
+                          >
+                            <span
+                              class="material-symbols-outlined text-[14px]"
+                              style="
+                                font-variation-settings: &quot;FILL&quot; 1;
+                              "
+                              >star</span
+                            >
+                            <span>4.98</span>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <span
+                            class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold"
+                          >
+                            <span
+                              class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                            ></span>
+                            Trong ca
+                          </span>
+                        </td>
+                        <td class="px-space-lg py-space-md text-right">
+                          <div
+                            class="flex items-center justify-end gap-space-xs"
+                          >
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Thưởng nóng hiệu suất"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >workspace_premium</span
+                              >
+                            </button>
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Hồ sơ nhân viên"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >visibility</span
+                              >
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+                      <!-- Staff Row 2: Sommelier Specialist -->
+                      <tr
+                        class="hover:bg-primary/5 transition-colors bg-surface-container-low/20"
+                      >
+                        <td class="px-space-lg py-space-md">
+                          <div class="flex items-center gap-space-md">
+                            <img
+                              class="w-10 h-10 rounded-full object-cover shadow-sm shrink-0"
+                              data-alt="Portrait of an elegant female Vietnamese sommelier wearing a sharp charcoal blazer holding a wine service pin, standing in front of luxurious oak wine racks with warm amber backlighting."
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZwNalDQxXQhzki7VUgBPUkSqdAJngM_Fbv8XiZDpMNgg3sHrjnGxE25oqMctPTsUvW6kAMBMY6n600iTH4TeJ7pP42AjoI_08qpK851d577Kunhr6_Kt3iH_6kwiU5qZL4oZPgiPUsLzftLkgLnSJX0c6sGIhGuvs3EQwm8AlRAwmKeybsELr7SeM4R0o-5HinGS-p0yTvWlDe8L9gy0R4npahg_ryB5gJy9SCVE"
+                            />
+                            <div class="flex flex-col min-w-0">
+                              <span
+                                class="font-title-sm text-title-sm text-on-surface font-semibold truncate"
+                                >Trần Uyên Phương</span
+                              >
+                              <span
+                                class="font-data-mono text-data-mono text-on-surface-variant"
+                                >NV-SOMM03</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="flex flex-col">
+                            <span
+                              class="font-title-sm text-title-sm text-on-surface font-medium"
+                              >Chuyên Gia Rượu Vang</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="inline-flex flex-col">
+                            <span
+                              class="font-label-md text-label-md text-on-surface font-medium"
+                              >16:30 - 23:30</span
+                            >
+                            <span
+                              class="font-label-sm text-label-sm text-tertiary font-medium"
+                              >Khu VIP Cellar</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md text-right">
+                          <span
+                            class="font-data-mono text-data-mono text-on-surface font-semibold"
+                            >168.0h</span
+                          >
+                        </td>
+                        <td class="px-space-md py-space-md text-center">
+                          <div
+                            class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-bold"
+                          >
+                            <span
+                              class="material-symbols-outlined text-[14px]"
+                              style="
+                                font-variation-settings: &quot;FILL&quot; 1;
+                              "
+                              >star</span
+                            >
+                            <span>4.95</span>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <span
+                            class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold"
+                          >
+                            <span
+                              class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                            ></span>
+                            Trong ca
+                          </span>
+                        </td>
+                        <td class="px-space-lg py-space-md text-right">
+                          <div
+                            class="flex items-center justify-end gap-space-xs"
+                          >
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Thưởng nóng hiệu suất"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >workspace_premium</span
+                              >
+                            </button>
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Hồ sơ nhân viên"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >visibility</span
+                              >
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+                      <!-- Staff Row 3: Floor Captain / Head of Waiters -->
+                      <tr class="hover:bg-primary/5 transition-colors">
+                        <td class="px-space-lg py-space-md">
+                          <div class="flex items-center gap-space-md">
+                            <div
+                              class="w-10 h-10 rounded-full bg-primary/10 text-primary font-bold flex items-center justify-center font-headline-md text-headline-md shrink-0"
+                            >
+                              VT
+                            </div>
+                            <div class="flex flex-col min-w-0">
+                              <span
+                                class="font-title-sm text-title-sm text-on-surface font-semibold truncate"
+                                >Vũ Quốc Thịnh</span
+                              >
+                              <span
+                                class="font-data-mono text-data-mono text-on-surface-variant"
+                                >NV-FLOR08</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="flex flex-col">
+                            <span
+                              class="font-title-sm text-title-sm text-on-surface font-medium"
+                              >Trưởng Ca Phục Vụ</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="inline-flex flex-col">
+                            <span
+                              class="font-label-md text-label-md text-on-surface font-medium"
+                              >14:00 - 22:30</span
+                            >
+                            <span
+                              class="font-label-sm text-label-sm text-on-surface-variant"
+                              >Khu Vực Bàn 01 - 18</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md text-right">
+                          <span
+                            class="font-data-mono text-data-mono text-on-surface font-semibold"
+                            >182.0h</span
+                          >
+                        </td>
+                        <td class="px-space-md py-space-md text-center">
+                          <div
+                            class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-bold"
+                          >
+                            <span
+                              class="material-symbols-outlined text-[14px]"
+                              style="
+                                font-variation-settings: &quot;FILL&quot; 1;
+                              "
+                              >star</span
+                            >
+                            <span>4.88</span>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <span
+                            class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold"
+                          >
+                            <span
+                              class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                            ></span>
+                            Trong ca
+                          </span>
+                        </td>
+                        <td class="px-space-lg py-space-md text-right">
+                          <div
+                            class="flex items-center justify-end gap-space-xs"
+                          >
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Thưởng nóng hiệu suất"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >workspace_premium</span
+                              >
+                            </button>
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Hồ sơ nhân viên"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >visibility</span
+                              >
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+                      <!-- Staff Row 4: Cashier POS -->
+                      <tr
+                        class="hover:bg-primary/5 transition-colors bg-surface-container-low/20"
+                      >
+                        <td class="px-space-lg py-space-md">
+                          <div class="flex items-center gap-space-md">
+                            <img
+                              class="w-10 h-10 rounded-full object-cover shadow-sm shrink-0"
+                              data-alt="Young friendly Vietnamese female cashier professional wearing formal brown vest over cream shirt, working on POS touchscreen register in restaurant setting, warm gentle illumination."
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ2QohJvjm6_jIQaquSFotqEumaiUuq-5GdVglD9v3FIu4YUqG1ziLJpOIy4JKBGg7vbDIN8QTFex-1a9Imw1yViz-9o3jE2zcROl1B30T1ddmFWLZy_y3vu1MpgP4keCt0cB80s2r2vIrxHfetNTGNUefYOFZB4D12ep5xwakLaXt6HoSs1QnstzzXvlvk027tKwK5eVurZc8v5yTdx7OWkOkc7zaVuzuRYnEk6s"
+                            />
+                            <div class="flex flex-col min-w-0">
+                              <span
+                                class="font-title-sm text-title-sm text-on-surface font-semibold truncate"
+                                >Ngô Thúy Vy</span
+                              >
+                              <span
+                                class="font-data-mono text-data-mono text-on-surface-variant"
+                                >NV-POS02</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="flex flex-col">
+                            <span
+                              class="font-title-sm text-title-sm text-on-surface font-medium"
+                              >Nhân Viên Thu Ngân</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="inline-flex flex-col">
+                            <span
+                              class="font-label-md text-label-md text-on-surface font-medium"
+                              >06:30 - 14:30</span
+                            >
+                            <span
+                              class="font-label-sm text-label-sm text-on-surface-variant"
+                              >Ca sáng (Hoàn tất)</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md text-right">
+                          <span
+                            class="font-data-mono text-data-mono text-on-surface font-semibold"
+                            >160.0h</span
+                          >
+                        </td>
+                        <td class="px-space-md py-space-md text-center">
+                          <div
+                            class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md font-bold"
+                          >
+                            <span class="material-symbols-outlined text-[14px]"
+                              >star</span
+                            >
+                            <span>4.72</span>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <span
+                            class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"
+                          >
+                            Đã tan ca
+                          </span>
+                        </td>
+                        <td class="px-space-lg py-space-md text-right">
+                          <div
+                            class="flex items-center justify-end gap-space-xs"
+                          >
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Thưởng nóng hiệu suất"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >workspace_premium</span
+                              >
+                            </button>
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Hồ sơ nhân viên"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >visibility</span
+                              >
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+                      <!-- Staff Row 5: Sous Chef / Training Leave -->
+                      <tr class="hover:bg-primary/5 transition-colors">
+                        <td class="px-space-lg py-space-md">
+                          <div class="flex items-center gap-space-md">
+                            <div
+                              class="w-10 h-10 rounded-full bg-tertiary-container/20 text-tertiary font-bold flex items-center justify-center font-headline-md text-headline-md shrink-0"
+                            >
+                              DL
+                            </div>
+                            <div class="flex flex-col min-w-0">
+                              <span
+                                class="font-title-sm text-title-sm text-on-surface font-semibold truncate"
+                                >Đặng Quốc Lâm</span
+                              >
+                              <span
+                                class="font-data-mono text-data-mono text-on-surface-variant"
+                                >NV-CHEF04</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="flex flex-col">
+                            <span
+                              class="font-title-sm text-title-sm text-on-surface font-medium"
+                              >Bếp Phó Chuyên Món Á</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <div class="inline-flex flex-col">
+                            <span
+                              class="font-label-md text-label-md text-on-surface-variant"
+                              >Nghỉ Phép</span
+                            >
+                            <span
+                              class="font-label-sm text-label-sm text-on-surface-variant"
+                              >Đến hết 25/10</span
+                            >
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md text-right">
+                          <span
+                            class="font-data-mono text-data-mono text-on-surface font-semibold"
+                            >144.0h</span
+                          >
+                        </td>
+                        <td class="px-space-md py-space-md text-center">
+                          <div
+                            class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-bold"
+                          >
+                            <span
+                              class="material-symbols-outlined text-[14px]"
+                              style="
+                                font-variation-settings: &quot;FILL&quot; 1;
+                              "
+                              >star</span
+                            >
+                            <span>4.92</span>
+                          </div>
+                        </td>
+                        <td class="px-space-md py-space-md">
+                          <span
+                            class="inline-flex items-center px-2 py-0.5 rounded-full bg-tertiary-fixed-dim/30 text-on-tertiary-fixed-variant font-label-sm text-label-sm font-semibold"
+                          >
+                            Nghỉ phép hưởng lương
+                          </span>
+                        </td>
+                        <td class="px-space-lg py-space-md text-right">
+                          <div
+                            class="flex items-center justify-end gap-space-xs"
+                          >
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Thưởng nóng hiệu suất"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >workspace_premium</span
+                              >
+                            </button>
+                            <button
+                              class="p-space-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                              title="Hồ sơ nhân viên"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[18px]"
+                                >visibility</span
+                              >
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <!-- Table Pagination & Counter -->
+                <div
+                  class="p-space-md bg-surface-container-low/40 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm"
+                >
+                  <div class="flex items-center gap-space-xs">
+                    <button
+                      class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high transition-colors"
+                    >
+                      Trước
+                    </button>
+                    <button
+                      class="px-space-sm py-1 rounded bg-primary text-on-primary font-bold"
+                    >
+                      1
+                    </button>
+                    <button
+                      class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high transition-colors"
+                    >
+                      2
+                    </button>
+                    <button
+                      class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high transition-colors"
+                    >
+                      3
+                    </button>
+                    <button
+                      class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high transition-colors"
+                    >
+                      Sau
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- Live Shift Roster Heatmap Matrix (Visual Weekly Shift Density) -->
+            </div>
+            <!-- Right Side Column (Approval Flow, Urgent Swaps, Quick Bonus) -->
+            <div class="xl:col-span-4 flex flex-col gap-gutter">
+              <!-- Approvals Card: Leave & Shift Swaps -->
+              <div
+                class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col"
+              >
+                <div class="flex items-center justify-between pb-space-md">
+                  <div class="flex items-center gap-space-xs">
+                    <span
+                      class="material-symbols-outlined text-primary text-[20px]"
+                      >pending_actions</span
+                    >
+                    <h3
+                      class="font-headline-md text-headline-md text-on-surface"
+                    >
+                      Yêu Cầu Cần Quản Lý Duyệt
+                    </h3>
+                  </div>
+                  <span
+                    class="px-space-xs py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold"
+                    >2 Chờ</span
+                  >
+                </div>
+                <div class="flex flex-col gap-space-md">
+                  <!-- Request 1 -->
+                  <div
+                    class="p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex flex-col gap-space-xs"
+                  >
+                    <div class="flex items-center justify-between">
+                      <span
+                        class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary/10 text-primary font-semibold uppercase"
+                        >Đổi Ca Trực</span
+                      >
+                      <span
+                        class="font-label-sm text-label-sm text-on-surface-variant"
+                        >10 phút trước</span
+                      >
+                    </div>
+                    <div
+                      class="font-title-sm text-title-sm text-on-surface font-semibold mt-1"
+                    >
+                      Lâm Nguyễn (Phục vụ) ⇄ Trần Đạt (Phục vụ)
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                    >
+                      Đổi sang Ca Tối (17:00) ngày 25/10 do bận việc gia đình
+                      buổi sáng. Trần Đạt đã xác nhận đồng thuận.
+                    </p>
+                    <div
+                      class="flex items-center justify-end gap-space-xs pt-space-xs mt-space-xs"
+                    >
+                      <button
+                        class="px-space-md py-1 rounded bg-surface-container text-on-surface-variant hover:text-error hover:bg-error-container font-label-md text-label-md transition-colors"
+                      >
+                        Từ Chối
+                      </button>
+                      <button
+                        class="px-space-md py-1 rounded bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md font-semibold transition-colors shadow-sm"
+                      >
+                        Chấp Thuận Ngay
+                      </button>
+                    </div>
+                  </div>
+                  <!-- Request 2 -->
+                  <div
+                    class="p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container-high/60 transition-colors flex flex-col gap-space-xs"
+                  >
+                    <div class="flex items-center justify-between">
+                      <span
+                        class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-semibold uppercase"
+                        >Nghỉ Phép Chuyên Môn</span
+                      >
+                      <span
+                        class="font-label-sm text-label-sm text-on-surface-variant"
+                        >2 giờ trước</span
+                      >
+                    </div>
+                    <div
+                      class="font-title-sm text-title-sm text-on-surface font-semibold mt-1"
+                    >
+                      Chef Lê Hoàng Minh (Bếp Trưởng)
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                    >
+                      Đăng ký tham dự Hội Nghị Rượu Vang &amp; Ẩm Thực Pháp tại
+                      KS Sheraton (2 ngày: 28-29/10). Đã bàn giao Menu cho Bếp
+                      Phó.
+                    </p>
+                    <div
+                      class="flex items-center justify-end gap-space-xs pt-space-xs mt-space-xs"
+                    >
+                      <button
+                        class="px-space-md py-1 rounded bg-surface-container text-on-surface-variant hover:text-error hover:bg-error-container font-label-md text-label-md transition-colors"
+                      >
+                        Xem Lịch Ca
+                      </button>
+                      <button
+                        class="px-space-md py-1 rounded bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md font-semibold transition-colors shadow-sm"
+                      >
+                        Phê Duyệt
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Quick Fast-Action: Thưởng Nóng / Ghi Nhận Thành Tích -->
+              <div
+                class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col"
+              >
+                <div class="flex items-center justify-between pb-space-sm">
+                  <div class="flex items-center gap-space-xs">
+                    <span
+                      class="material-symbols-outlined text-tertiary text-[20px]"
+                      >stars</span
+                    >
+                    <h3
+                      class="font-headline-md text-headline-md text-on-surface"
+                    >
+                      Thưởng Nóng &amp; Tuyên Dương Ca
+                    </h3>
+                  </div>
+                  <span
+                    class="font-data-mono text-data-mono text-tertiary font-bold"
+                    >Quỹ: 8.5Tr</span
+                  >
+                </div>
+                <p
+                  class="font-body-sm text-body-sm text-on-surface-variant pb-space-md"
+                >
+                  Ghi nhận trực tiếp khi nhân viên nhận được lời khen nồng nhiệt
+                  từ bàn khách VIP hoặc xử lý tốt sự cố.
+                </p>
+                <form
+                  class="flex flex-col gap-space-sm"
+                  onsubmit="
+                    event.preventDefault();
+                    alert(
+                      'Đã ghi nhận khen thưởng thành công và chuyển vào bảng tính lương ca!',
+                    );
+                  "
+                >
+                  <div>
+                    <label
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block mb-1"
+                      >Chọn Nhân Sự Ca Tối</label
+                    >
+                    <select
+                      class="w-full h-9 px-space-md bg-surface-container-low text-on-surface rounded-lg font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm"
+                    >
+                      <option>
+                        Trần Uyên Phương (NV-SOMM03) - Chuyên gia vang
+                      </option>
+                      <option>Lê Hoàng Minh (NV-CHEF01) - Bếp trưởng</option>
+                      <option>
+                        Vũ Quốc Thịnh (NV-FLOR08) - Trưởng ca phục vụ
+                      </option>
+                      <option>Đoàn Anh Tuấn (NV-BAR02) - Barista trưởng</option>
+                    </select>
+                  </div>
+                  <div class="grid grid-cols-2 gap-space-sm">
+                    <div>
+                      <label
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block mb-1"
+                        >Mức Thưởng Nhanh</label
+                      >
+                      <select
+                        class="w-full h-9 px-space-md bg-surface-container-low text-on-surface rounded-lg font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm"
+                      >
+                        <option>200.000 VNĐ</option>
+                        <option selected="">500.000 VNĐ</option>
+                        <option>1.000.000 VNĐ</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label
+                        class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block mb-1"
+                        >Lý Do Đề Xuất</label
+                      >
+                      <input
+                        class="w-full h-9 px-space-md bg-surface-container-low text-on-surface rounded-lg font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm"
+                        placeholder="Khách bàn 12 khen vang..."
+                        type="text"
+                      />
+                    </div>
+                  </div>
+                  <button
+                    class="mt-space-xs w-full h-9 bg-tertiary text-on-tertiary hover:bg-tertiary-container rounded-lg font-label-md text-label-md font-semibold transition-all shadow-sm flex items-center justify-center gap-space-xs"
+                    type="submit"
+                  >
+                    <span class="material-symbols-outlined text-[18px]"
+                      >verified</span
+                    >
+                    <span>Xác Nhận Thưởng &amp; Cập Nhật Tức Thì</span>
+                  </button>
+                </form>
+              </div>
+              <!-- Quick Roster Export Info -->
+              <div
+                class="p-space-md rounded-xl bg-surface-container-low/60 flex items-center justify-between text-on-surface-variant"
+              >
+                <div class="flex items-center gap-space-sm">
+                  <span
+                    class="material-symbols-outlined text-primary text-[20px]"
+                    >event_repeat</span
+                  >
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-md text-label-md text-on-surface font-semibold"
+                      >Chốt Ca Tuần Tiếp Theo</span
+                    >
+                    <span class="font-label-sm text-label-sm"
+                      >Hạn chót: 18:00 Chủ Nhật này</span
+                    >
+                  </div>
+                </div>
+                <button
+                  class="px-space-md py-1 bg-surface-container hover:bg-surface-container-high rounded text-on-surface font-label-md text-label-md font-medium transition-colors"
+                >
+                  Soạn Thảo
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

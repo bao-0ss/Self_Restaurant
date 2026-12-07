@@ -1,0 +1,9 @@
+{
+  "name": "self-restaurant",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:frontend": "npm --prefix frontend run dev -- --host 127.0.0.1",
+    "dev:backend": "dotnet watch --project backend/backend/backend.csproj --urls http://localhost:5119"
+  }
+}

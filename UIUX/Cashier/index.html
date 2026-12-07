@@ -1,0 +1,1104 @@
+<!DOCTYPE html><html class="h-full w-full" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Sơ Đồ Bàn &amp; POS Bán Hàng - Nhà Hàng Hoàng Hôn</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container": "#edecff",
+            "error-container": "#ffdad6",
+            "primary-fixed-dim": "#ffb59c",
+            "outline-variant": "#dec0b7",
+            "primary-fixed": "#ffdbcf",
+            "surface-container-high": "#e6e6ff",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#57423b",
+            "on-tertiary-fixed-variant": "#604100",
+            "on-primary-container": "#fffbff",
+            "on-primary-fixed-variant": "#822801",
+            "on-background": "#181a2e",
+            "tertiary-fixed-dim": "#fdba45",
+            "inverse-on-surface": "#f1efff",
+            "on-secondary-fixed": "#3c0800",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary": "#ffffff",
+            "on-tertiary-fixed": "#281900",
+            "secondary-fixed-dim": "#ffb4a1",
+            "surface-container-highest": "#e0e0fc",
+            "on-tertiary": "#ffffff",
+            "background": "#fbf8ff",
+            "error": "#ba1a1a",
+            "surface": "#fbf8ff",
+            "tertiary-fixed": "#ffdeae",
+            "inverse-surface": "#2d2f44",
+            "surface-dim": "#d7d8f4",
+            "on-primary-fixed": "#390c00",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#ffb59c",
+            "on-tertiary-container": "#fffbff",
+            "on-surface": "#181a2e",
+            "tertiary-container": "#9c6b00",
+            "surface-bright": "#fbf8ff",
+            "tertiary": "#7c5400",
+            "on-secondary-container": "#742814",
+            "surface-container-low": "#f4f2ff",
+            "primary": "#9f3c16",
+            "on-secondary-fixed-variant": "#7c2e19",
+            "primary-container": "#bf542c",
+            "secondary-fixed": "#ffdbd2",
+            "secondary-container": "#fc9174",
+            "secondary": "#9a442d",
+            "surface-variant": "#e0e0fc",
+            "surface-tint": "#a23e18",
+            "outline": "#8a726a"
+          },
+          borderRadius: {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          spacing: {
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "gutter-compact": "0.5rem",
+            "space-lg": "1rem",
+            "space-sm": "0.5rem",
+            "space-xl": "1.5rem",
+            "margin-edge": "2rem",
+            "space-md": "0.75rem",
+            "margin": "1.5rem"
+          },
+          fontFamily: {
+            "headline-xl": ["Playfair Display", "serif"],
+            "headline-lg": ["Playfair Display", "serif"],
+            "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+            "display-lg": ["Playfair Display", "serif"],
+            "display-sm": ["Playfair Display", "serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "title-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "data-mono": ["Plus Jakarta Sans", "monospace"]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    @layer base {
+      html, body {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+    }
+    /* Sleek custom scrollbars */
+    .custom-scroll::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #dec0b7;
+      border-radius: 4px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: #8a726a;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased h-screen w-screen overflow-hidden flex flex-col select-none">
+<!-- TOP APP BAR: Edge-to-Edge Navigation, Floor Selector & Global POS Status -->
+<header class="h-16 px-4 bg-surface-container-lowest border-b border-outline-variant/30 flex items-center justify-between shrink-0 shadow-sm z-20">
+<!-- Left: Brand / Restaurant Badge -->
+<div class="flex items-center gap-3">
+
+
+</div>
+<!-- Center / Right: Quick Live Counts & POS Shortcut Buttons -->
+<div class="flex items-center gap-3">
+<!-- Quick Status Indicators -->
+<div class="hidden lg:flex items-center gap-2 bg-surface-container-low px-2.5 py-1 rounded-lg border border-outline-variant/30 text-xs">
+<div class="flex items-center gap-1.5 font-label-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="text-on-surface font-semibold">Đang ăn: <strong class="text-primary font-bold">10/28</strong></span>
+</div>
+<span class="text-outline-variant">|</span>
+<div class="flex items-center gap-1.5 font-label-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container"></span>
+<span class="text-on-surface font-semibold">Chờ thanh toán: <strong class="text-tertiary font-bold">4</strong></span>
+</div>
+<span class="text-outline-variant">|</span>
+<div class="flex items-center gap-1.5 font-label-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-surface-dim"></span>
+<span class="text-on-surface-variant">Bàn trống: <strong>12</strong></span>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+
+</div>
+</header>
+<!-- MAIN WORKSPACE: Full Screen Spacious Table Floor Grid -->
+<main class="flex-1 w-full overflow-hidden flex flex-row bg-background relative">
+<!-- LEFT / FULL WORKSPACE: Floor Grid & Interactive Table Matrix -->
+<section class="w-full flex-1 min-w-0 h-full flex flex-col bg-background/60">
+<!-- Sub-header Bar: Status Filter Chips & Table State Legends -->
+<div class="bg-surface-container-lowest/90 backdrop-blur-sm border-b border-outline-variant/30 shrink-0 flex flex-col shadow-xs">
+<div class="px-4 pt-2.5 pb-2 border-b border-outline-variant/20 flex items-center justify-between gap-3 flex-wrap">
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+<span class="text-[11px] font-bold text-on-surface-variant uppercase tracking-wider flex items-center gap-1 mr-1.5 shrink-0">
+<span class="material-symbols-outlined text-[15px] text-primary">layers</span> Chọn Tầng:
+      </span>
+<button class="floor-tab px-3 py-1 rounded-lg text-xs font-medium text-on-surface-variant hover:bg-surface-container transition-all shrink-0" type="button">Tất cả các tầng</button>
+<button class="floor-tab px-3 py-1 rounded-lg text-xs font-bold bg-primary text-on-primary shadow-sm flex items-center gap-1.5 shrink-0" type="button">
+<span class="material-symbols-outlined text-[14px]">apartment</span> Tầng 1 — Sảnh Hoàng Hôn <span class="text-[10px] bg-white/20 px-1.5 py-0.2 rounded font-data-mono">10 bàn</span>
+</button>
+<button class="floor-tab px-3 py-1 rounded-lg text-xs font-medium text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-1.5 shrink-0" type="button">
+        Tầng 2 — Vườn Nhiệt Đới <span class="text-[10px] bg-surface-container px-1.5 py-0.2 rounded font-data-mono text-on-surface-variant">8 bàn</span>
+</button>
+<button class="floor-tab px-3 py-1 rounded-lg text-xs font-medium text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-1.5 shrink-0" type="button">
+        Tầng 3 — VIP Hoàng Gia &amp; Phòng Riêng <span class="text-[10px] bg-surface-container px-1.5 py-0.2 rounded font-data-mono text-on-surface-variant">6 bàn</span>
+</button>
+<button class="floor-tab px-3 py-1 rounded-lg text-xs font-medium text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-1.5 shrink-0" type="button">
+        Tầng Thượng — Rooftop Sky Lounge <span class="text-[10px] bg-surface-container px-1.5 py-0.2 rounded font-data-mono text-on-surface-variant">4 bàn</span>
+</button>
+</div>
+<div class="flex items-center gap-3 text-xs font-label-sm text-on-surface-variant shrink-0 ml-auto">
+<div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span><span>Đang ăn</span></div>
+<div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-tertiary-container"></span><span>Chờ thanh toán</span></div>
+<div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-surface-variant border border-outline-variant/50"></span><span>Bàn trống</span></div>
+</div>
+</div>
+<div class="px-4 py-2 flex items-center justify-between gap-3 overflow-x-auto no-scrollbar">
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar shrink-0">
+<span class="text-[11px] font-bold text-on-surface-variant uppercase tracking-wider flex items-center gap-1 mr-1 shrink-0">
+<span class="material-symbols-outlined text-[15px] text-tertiary">pin_drop</span> Phân khu:
+      </span>
+<button class="zone-chip px-2.5 py-1 rounded-md text-xs font-semibold bg-secondary-fixed text-on-secondary-fixed shadow-xs transition-all shrink-0" type="button">Tất cả khu vực (10)</button>
+<button class="zone-chip px-2.5 py-1 rounded-md text-xs font-medium text-on-surface-variant bg-surface-container hover:bg-surface-container-high transition-all shrink-0" type="button">Khu sảnh chính (6)</button>
+<button class="zone-chip px-2.5 py-1 rounded-md text-xs font-medium text-on-surface-variant bg-surface-container hover:bg-surface-container-high transition-all shrink-0" type="button">Khu cạnh cửa sổ / View hồ (2)</button>
+<button class="zone-chip px-2.5 py-1 rounded-md text-xs font-medium text-on-surface-variant bg-surface-container hover:bg-surface-container-high transition-all shrink-0" type="button">Phòng VIP Sen (1)</button>
+<button class="zone-chip px-2.5 py-1 rounded-md text-xs font-medium text-on-surface-variant bg-surface-container hover:bg-surface-container-high transition-all shrink-0" type="button">Quầy Bar &amp; Lounge (1)</button>
+</div>
+<div class="h-4 w-px bg-outline-variant/30 shrink-0"></div>
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+<span class="text-[11px] font-bold text-on-surface-variant uppercase tracking-wider flex items-center gap-1 mr-1 shrink-0">
+<span class="material-symbols-outlined text-[14px] text-primary">tune</span> Trạng thái:
+      </span>
+<button class="filter-chip px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-xs shadow-sm font-semibold transition-all shrink-0" data-filter="all" type="button">Tất cả (28)</button>
+<button class="filter-chip px-2.5 py-0.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-sm text-xs transition-all shrink-0" data-filter="occupied" type="button">Đang phục vụ (10)</button>
+<button class="filter-chip px-2.5 py-0.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-sm text-xs transition-all shrink-0" data-filter="empty" type="button">Bàn trống (12)</button>
+<button class="filter-chip px-2.5 py-0.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-sm text-xs transition-all shrink-0" data-filter="paying" type="button">Chờ tính tiền (4)</button>
+<button class="filter-chip px-2.5 py-0.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-sm text-xs transition-all shrink-0" data-filter="reserved" type="button">Đã đặt trước (2)</button>
+</div>
+</div>
+</div>
+<!-- Table Matrix Floor Canvas (Scrollable Grid) -->
+<div class="flex-1 overflow-y-auto custom-scroll p-4 flex flex-col gap-4">
+<!-- Floor Header Label -->
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">meeting_room</span>
+<h2 class="font-headline-md text-[17px] font-bold text-on-surface">Khu vực Tầng 1 — Sảnh Hoàng Hôn</h2>
+
+</div>
+
+</div>
+<!-- 4-Column Responsive Card Grid (Spacious Fullscreen) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 pb-2" id="table-grid">
+<!-- TABLE 14 (ACTIVE - SELECTED) -->
+<div class="table-card cursor-pointer rounded-xl p-3.5 bg-surface-container-lowest flex flex-col justify-between gap-2.5 transition-all hover:scale-[1.01] hover:shadow-md relative overflow-hidden border border-outline-variant/30 shadow-sm" data-customer="Đoàn anh Quân (VIP Kim Cương)" data-discount="-121.120₫" data-guests="6 Khách" data-note="Bò Wagyu làm vừa chín tới (Medium Rare), không thêm tiêu đen, chuẩn bị bàn tiệc mừng sinh nhật, rượu vang ướp lạnh sẵn." data-order="#OD-8812" data-phone="0988.xxx.892" data-server="Tuấn Anh" data-status="occupied" data-subtotal="2.422.400₫" data-table="14" data-title="Bàn 14 - Tầng 1" data-total="2.495.072₫" data-vat="193.792₫">
+<div class="absolute top-0 right-0 w-12 h-12 bg-primary/10 rounded-bl-full pointer-events-none"></div>
+<div>
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-lg text-[22px] font-bold text-primary font-headline-xl">BÀN 14</span>
+<span class="table-selected-badge bg-primary text-on-primary text-[10px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider hidden">Đang chọn</span>
+</div>
+<p class="text-xs text-on-surface-variant font-medium mt-0.5 line-clamp-1">Khách: Đoàn anh Quân (VIP)</p>
+</div>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed text-[11px] font-bold font-data-mono">6/6 Ghế</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg flex flex-col gap-1 text-xs">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Thời gian ngồi:</span>
+<span class="font-data-mono text-on-surface font-semibold">1h 18m (từ 18:32)</span>
+</div>
+<div class="flex justify-between items-center pt-0.5 border-t border-outline-variant/20">
+<span class="text-on-surface">Tạm tính:</span>
+<span class="font-headline-md text-primary font-bold text-sm">2.418.000₫</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-1.5 pt-0.5">
+<button class="py-1 px-1.5 rounded bg-primary text-on-primary text-xs font-semibold hover:bg-primary-container transition-colors text-center shadow-sm" type="button">
+      Gọi thêm món
+    </button>
+<button class="py-1 px-1.5 rounded bg-surface-container-high hover:bg-surface-dim text-on-surface text-xs font-medium transition-colors text-center" type="button">
+      In tạm tính (F8)
+    </button>
+</div>
+</div>
+<!-- TABLE 01 (OCCUPIED) -->
+<div class="table-card cursor-pointer rounded-xl p-3.5 bg-surface-container-lowest flex flex-col justify-between gap-2.5 transition-all hover:scale-[1.01] hover:border-primary/60 hover:shadow-md relative overflow-hidden active-card border-2 border-primary shadow-md" data-customer="Khách vãng lai" data-discount="0₫" data-guests="2 Khách" data-note="Bàn ngoài hiên gió thoáng, không dùng món cay, yêu cầu nước lọc không đá." data-order="#OD-8815" data-phone="-" data-server="Hương Mai" data-status="occupied" data-subtotal="980.000₫" data-table="01" data-title="Bàn 01 - Tầng 1" data-total="1.058.400₫" data-vat="78.400₫">
+<div class="absolute top-0 right-0 w-12 h-12 bg-primary/5 rounded-bl-full pointer-events-none"></div>
+<div>
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-lg text-[22px] font-bold text-on-surface font-headline-xl">BÀN 01</span>
+<span class="w-2 h-2 rounded-full bg-primary" title="Đang ăn"></span>
+<span class="table-selected-badge bg-primary text-on-primary text-[10px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider">Đang chọn</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">Khách vãng lai</p>
+</div>
+<span class="bg-surface-container px-2 py-0.5 rounded text-on-surface text-[11px] font-medium font-data-mono">2/4 Khách</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg flex flex-col gap-1 text-xs">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Ngồi lúc:</span>
+<span class="font-data-mono text-on-surface font-semibold">42 phút trước</span>
+</div>
+<div class="flex justify-between items-center pt-0.5 border-t border-outline-variant/20">
+<span class="text-on-surface">Tạm tính:</span>
+<span class="font-title-sm text-on-surface font-bold text-sm">980.000₫</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-1.5 pt-0.5">
+<button class="py-1 px-1.5 rounded bg-surface-container hover:bg-surface-container-high text-xs font-medium text-on-surface transition-colors text-center col-span-2" type="button">
+      Xem bàn &amp; Thêm món
+    </button>
+</div>
+</div>
+<!-- TABLE 02 (WAITING BILL) -->
+<div class="table-card cursor-pointer rounded-xl p-3.5 bg-gradient-to-tr from-tertiary-fixed/30 to-surface-container-lowest border-tertiary-container/40 flex flex-col justify-between gap-2.5 transition-all hover:scale-[1.01] hover:border-tertiary hover:shadow-md border border-outline-variant/30 shadow-sm relative overflow-hidden" data-customer="Gia đình anh Hải" data-discount="0₫" data-guests="4 Khách" data-note="Tách riêng hóa đơn VAT theo yêu cầu công ty, in kèm phiếu tạm cho khách đối chiếu." data-order="#OD-8809" data-phone="0912.xxx.445" data-server="Minh Trí" data-status="paying" data-subtotal="3.564.815₫" data-table="02" data-title="Bàn 02 - Tầng 1" data-total="3.850.000₫" data-vat="285.185₫">
+<div class="absolute top-0 right-0 w-12 h-12 bg-tertiary/10 rounded-bl-full pointer-events-none"></div>
+<div>
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-lg text-[22px] font-bold text-tertiary font-headline-xl">BÀN 02</span>
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-ping"></span>
+<span class="table-selected-badge hidden bg-primary text-on-primary text-[10px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider">Đang chọn</span>
+</div>
+<p class="text-xs text-tertiary font-semibold flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[15px]">receipt_long</span> Chờ tính tiền
+        </p>
+</div>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed text-[11px] font-bold px-1.5 py-0.5 rounded font-data-mono">4/4 Khách</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg flex flex-col gap-1 text-xs">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Thời lượng:</span>
+<span class="font-data-mono text-on-surface font-semibold">2h 10m</span>
+</div>
+<div class="flex justify-between items-center pt-0.5 border-t border-outline-variant/20">
+<span class="text-on-surface">Tổng phiếu:</span>
+<span class="font-headline-md text-tertiary font-bold text-sm">3.850.000₫</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-1.5 pt-0.5">
+<button class="py-1 px-1.5 rounded bg-tertiary text-on-tertiary text-xs font-semibold hover:bg-tertiary/90 transition-colors text-center" type="button">
+      Thu tiền ngay
+    </button>
+<button class="py-1 px-1.5 rounded bg-surface-container text-xs font-medium text-on-surface hover:bg-surface-container-high transition-colors text-center" type="button">
+      Tách / Gộp
+    </button>
+</div>
+</div>
+<!-- TABLE 03 (EMPTY) -->
+<div class="table-card cursor-pointer rounded-xl p-3.5 bg-surface-container-lowest/80 border border-outline-variant/30 shadow-sm flex flex-col justify-between gap-2.5 transition-all hover:scale-[1.01] hover:border-primary/50 opacity-90 hover:opacity-100" data-customer="Bàn trống" data-discount="0₫" data-guests="0 Khách" data-note="Bàn đã được vệ sinh khử khuẩn, setup đầy đủ chén đĩa và menu sẵn sàng đón khách mới." data-order="Chưa mở" data-phone="-" data-server="Chưa xếp" data-status="empty" data-subtotal="0₫" data-table="03" data-title="Bàn 03 - Tầng 1" data-total="0₫" data-vat="0₫">
+<div>
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-lg text-[22px] font-bold text-on-surface-variant/70 font-headline-xl">BÀN 03</span>
+<span class="table-selected-badge hidden bg-primary text-on-primary text-[10px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider">Đang chọn</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">Sẵn sàng đón khách</p>
+</div>
+<span class="bg-surface-container text-on-surface-variant text-[11px] font-medium px-1.5 py-0.5 rounded font-data-mono">4 Ghế</span>
+</div>
+</div>
+<div class="h-14 flex items-center justify-center bg-surface-container-low/70 rounded-lg text-on-surface-variant text-xs">
+<span class="material-symbols-outlined text-[18px] mr-1 text-primary">check_circle</span> Bàn sạch đã dọn
+  </div>
+<button class="w-full py-1.5 rounded bg-surface-container hover:bg-primary hover:text-on-primary text-xs font-medium text-on-surface transition-all text-center" type="button">
+    + Xếp bàn (Khách vào)
+  </button>
+</div>
+<!-- TABLE VIP 01 (OCCUPIED - LARGE ORDER) -->
+<div class="table-card cursor-pointer rounded-xl p-3.5 bg-surface-container-lowest flex flex-col justify-between gap-2.5 transition-all hover:scale-[1.01] hover:border-primary hover:shadow-md border border-outline-variant/30 shadow-sm relative overflow-hidden" data-customer="Đoàn Cty Hanwha (12 người)" data-discount="0₫" data-guests="12 Khách" data-note="Chuẩn bị tráng miệng trà Sen tuyết sau món chính, phục vụ thêm rượu vang đỏ và khăn lạnh lần 2." data-order="#OD-8801" data-phone="0903.xxx.112" data-server="Ngọc Ánh" data-status="occupied" data-subtotal="17.268.518₫" data-table="VIP 01" data-title="VIP 01 (Phòng Sen) - Tầng 1" data-total="18.650.000₫" data-vat="1.381.482₫">
+<div class="absolute top-0 right-0 w-12 h-12 bg-primary/10 rounded-bl-full pointer-events-none"></div>
+<div>
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-lg text-[20px] font-bold text-primary font-headline-xl leading-tight">VIP 01 (Phòng Sen)</span>
+<span class="table-selected-badge hidden bg-primary text-on-primary text-[10px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider">Đang chọn</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5 line-clamp-1">Đoàn Cty Hanwha (12 người)</p>
+</div>
+<span class="bg-secondary-fixed text-on-secondary-fixed text-[11px] font-bold px-1.5 py-0.5 rounded font-data-mono">12/12</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg flex flex-col gap-1 text-xs">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Set thực đơn:</span>
+<span class="font-label-md font-bold text-on-surface">Thượng Đỉnh 8 Món</span>
+</div>
+<div class="flex justify-between items-center pt-0.5 border-t border-outline-variant/20">
+<span class="text-on-surface">Tạm tính:</span>
+<span class="font-headline-md text-primary font-bold text-sm">18.650.000₫</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-1.5 pt-0.5">
+<button class="py-1 px-1.5 rounded bg-surface-container hover:bg-surface-container-high text-xs font-medium text-on-surface transition-colors text-center" type="button">
+      Xem gọi món
+    </button>
+<button class="py-1 px-1.5 rounded bg-surface-container hover:bg-surface-container-high text-xs font-medium text-on-surface transition-colors text-center" type="button">
+      Gọi thêm rượu
+    </button>
+</div>
+</div>
+<!-- TABLE 04 (RESERVED) -->
+<div class="table-card cursor-pointer rounded-xl p-3.5 bg-surface-container-lowest border-tertiary-fixed/60 flex flex-col justify-between gap-2.5 transition-all hover:scale-[1.01] hover:border-tertiary hover:shadow-md border border-outline-variant/30 shadow-sm relative overflow-hidden" data-customer="Chị Hà (Đặt trước 19:30)" data-discount="0₫" data-guests="6 Khách" data-note="Đã cọc 1.000.000₫ - Yêu cầu chuẩn bị 01 ghế em bé và bàn tiệc cạnh cửa sổ nhìn ra hồ nước." data-order="Đã đặt trước" data-phone="0979.xxx.369" data-server="Chưa xếp" data-status="reserved" data-subtotal="1.000.000₫ (Đã cọc)" data-table="04" data-title="Bàn 04 - Tầng 1" data-total="1.000.000₫" data-vat="0₫">
+<div>
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-lg text-[22px] font-bold text-on-surface font-headline-xl">BÀN 04</span>
+<span class="table-selected-badge hidden bg-primary text-on-primary text-[10px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider">Đang chọn</span>
+</div>
+<p class="text-xs text-tertiary font-semibold mt-0.5">Đặt trước: 19:30 (Chị Hà)</p>
+</div>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed text-[11px] font-bold px-1.5 py-0.5 rounded font-data-mono">6 Khách</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg text-center flex flex-col justify-center h-14 text-xs">
+<span class="text-[11px] font-bold text-tertiary uppercase tracking-wider">Đã cọc: 1.000.000₫</span>
+<span class="text-[11px] text-on-surface-variant">Yêu cầu ghế em bé x 01</span>
+</div>
+<button class="w-full py-1.5 rounded bg-surface-container hover:bg-surface-container-high text-xs font-semibold text-on-surface transition-all text-center" type="button">
+    Check-in nhận khách
+  </button>
+</div>
+<!-- TABLE 05 (OCCUPIED) -->
+<div class="table-card cursor-pointer rounded-xl p-3.5 bg-surface-container-lowest border border-outline-variant/30 shadow-sm flex flex-col justify-between gap-2.5 transition-all hover:scale-[1.01] hover:border-primary/60 hover:shadow-md relative overflow-hidden" data-customer="Bàn cặp đôi &amp; gia đình nhỏ" data-discount="0₫" data-guests="4 Khách" data-note="Gọi lẩu kim chi đặc biệt cay ít, kiểm tra giục bếp món súp hải sản đã gọi hơn 20 phút." data-order="#OD-8819" data-phone="0945.xxx.711" data-server="Hải Đăng" data-status="occupied" data-subtotal="1.450.000₫" data-table="05" data-title="Bàn 05 - Tầng 1" data-total="1.566.000₫" data-vat="116.000₫">
+<div>
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-lg text-[22px] font-bold text-on-surface font-headline-xl">BÀN 05</span>
+<span class="w-2 h-2 rounded-full bg-primary" title="Đang ăn"></span>
+<span class="table-selected-badge hidden bg-primary text-on-primary text-[10px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider">Đang chọn</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">Khách gia đình</p>
+</div>
+<span class="bg-surface-container px-2 py-0.5 rounded text-on-surface text-[11px] font-medium font-data-mono">4/4 Khách</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg flex flex-col gap-1 text-xs">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Ngồi lúc:</span>
+<span class="font-data-mono text-on-surface font-semibold">25 phút trước</span>
+</div>
+<div class="flex justify-between items-center pt-0.5 border-t border-outline-variant/20">
+<span class="text-on-surface">Tạm tính:</span>
+<span class="font-title-sm text-on-surface font-bold text-sm">1.450.000₫</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-1.5 pt-0.5">
+<button class="py-1 px-1.5 rounded bg-surface-container hover:bg-surface-container-high text-xs font-medium text-on-surface transition-colors text-center col-span-2" type="button">
+      Xem bàn &amp; Thêm món
+    </button>
+</div>
+</div>
+<!-- TABLE 06 (EMPTY) -->
+<div class="table-card cursor-pointer rounded-xl p-3.5 bg-surface-container-lowest/80 border border-outline-variant/30 shadow-sm flex flex-col justify-between gap-2.5 transition-all hover:scale-[1.01] hover:border-primary/50 opacity-90 hover:opacity-100" data-customer="Bàn trống" data-discount="0₫" data-guests="0 Khách" data-note="Bàn view giếng trời cây xanh, thoáng mát, đã dọn sạch và chuẩn bị sẵn đồ dùng." data-order="Chưa mở" data-phone="-" data-server="Chưa xếp" data-status="empty" data-subtotal="0₫" data-table="06" data-title="Bàn 06 - Tầng 1" data-total="0₫" data-vat="0₫">
+<div>
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-headline-lg text-[22px] font-bold text-on-surface-variant/70 font-headline-xl">BÀN 06</span>
+<span class="table-selected-badge hidden bg-primary text-on-primary text-[10px] font-bold px-1.5 py-0.5 rounded uppercase tracking-wider">Đang chọn</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">Sẵn sàng đón khách</p>
+</div>
+<span class="bg-surface-container text-on-surface-variant text-[11px] font-medium px-1.5 py-0.5 rounded font-data-mono">6 Ghế</span>
+</div>
+</div>
+<div class="h-14 flex items-center justify-center bg-surface-container-low/70 rounded-lg text-on-surface-variant text-xs">
+<span class="material-symbols-outlined text-[18px] mr-1 text-primary">check_circle</span> Bàn sạch đã dọn
+  </div>
+<button class="w-full py-1.5 rounded bg-surface-container hover:bg-primary hover:text-on-primary text-xs font-medium text-on-surface transition-all text-center" type="button">
+    + Xếp bàn (Khách vào)
+  </button>
+</div>
+</div>
+<!-- Sticky Reminder / Shift Notice Strip at Floor Bottom -->
+<div class="mt-auto bg-surface-container-lowest border border-outline-variant/30 rounded-xl shadow-xs shrink-0 overflow-hidden flex flex-col">
+<!-- Header of Alert Strip -->
+<div class="px-3.5 py-2 bg-surface-container-low/80 border-b border-outline-variant/20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]">notifications_active</span>
+</div>
+<span class="font-headline-md text-xs font-bold text-on-surface">Thông báo &amp; Yêu cầu theo bàn</span>
+<span class="px-1.5 py-0.2 rounded-full bg-primary text-on-primary text-[10px] font-bold font-data-mono">4 việc cần xử lý</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-2.5 py-1 rounded-md bg-surface-container-lowest hover:bg-surface-container text-on-surface text-[11px] font-semibold border border-outline-variant/30 transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px] text-tertiary">done_all</span>
+<span>Đánh dấu đã xử lý tất cả</span>
+</button>
+<button class="text-[11px] font-semibold text-primary hover:underline px-1" type="button">Xem tất cả (4)</button>
+</div>
+</div>
+<!-- Horizontal Scrollable Cards List of Table Alerts -->
+<div class="p-2.5 flex items-stretch gap-2.5 overflow-x-auto no-scrollbar custom-scroll">
+<!-- Alert 1: Bàn 02 (Urgent / Billing) -->
+<div class="min-w-[270px] max-w-[300px] flex-1 bg-surface-container-low/70 hover:bg-surface-container-low rounded-lg p-2.5 border border-tertiary-container/30 flex flex-col justify-between gap-1.5 transition-all shadow-xs">
+<div class="flex items-center justify-between gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="px-1.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold font-data-mono">BÀN 02</span>
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container text-[10px] font-bold uppercase tracking-wider flex items-center gap-0.5">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-ping"></span> Gấp
+          </span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-data-mono">Vừa xong</span>
+</div>
+<p class="text-xs text-on-surface font-medium line-clamp-2 leading-tight">
+        Yêu cầu tách riêng hóa đơn VAT &amp; in phiếu tạm (Khách đang đợi tại quầy).
+      </p>
+<div class="flex items-center justify-between pt-1 border-t border-outline-variant/20 mt-0.5">
+<span class="text-[10px] text-on-surface-variant font-medium">NV: Minh Trí</span>
+<button class="px-2 py-0.5 rounded bg-tertiary text-on-tertiary text-[11px] font-bold hover:bg-tertiary/90 transition-colors flex items-center gap-0.5 shadow-xs" type="button">
+<span class="material-symbols-outlined text-[13px]">receipt_long</span> In &amp; Xử lý
+        </button>
+</div>
+</div>
+<!-- Alert 2: Bàn VIP 01 (Dining / Service) -->
+<div class="min-w-[270px] max-w-[300px] flex-1 bg-surface-container-low/70 hover:bg-surface-container-low rounded-lg p-2.5 border border-primary/20 flex flex-col justify-between gap-1.5 transition-all shadow-xs">
+<div class="flex items-center justify-between gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold font-data-mono">VIP 01 (Phòng Sen)</span>
+<span class="px-1.5 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Yêu cầu</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-data-mono">3 phút trước</span>
+</div>
+<p class="text-xs text-on-surface font-medium line-clamp-2 leading-tight">
+        Chuẩn bị tráng miệng Trà Sen Tuyết &amp; thay khăn ấm lần 2 cho đoàn khách.
+      </p>
+<div class="flex items-center justify-between pt-1 border-t border-outline-variant/20 mt-0.5">
+<span class="text-[10px] text-on-surface-variant font-medium">NV: Ngọc Ánh</span>
+<button class="px-2 py-0.5 rounded bg-primary text-on-primary text-[11px] font-bold hover:bg-primary-container transition-colors flex items-center gap-0.5 shadow-xs" type="button">
+<span class="material-symbols-outlined text-[13px]">check</span> Báo bếp
+        </button>
+</div>
+</div>
+<!-- Alert 3: Bàn 14 (Order request) -->
+<div class="min-w-[270px] max-w-[300px] flex-1 bg-surface-container-low/70 hover:bg-surface-container-low rounded-lg p-2.5 border border-outline-variant/20 flex flex-col justify-between gap-1.5 transition-all shadow-xs">
+<div class="flex items-center justify-between gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold font-data-mono">BÀN 14</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface-variant text-[10px] font-semibold uppercase tracking-wider">Ghi chú</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-data-mono">5 phút trước</span>
+</div>
+<p class="text-xs text-on-surface font-medium line-clamp-2 leading-tight">
+        Gọi thêm 1 Rượu vang đỏ Chateau Margaux &amp; chuẩn bị xô đá riêng.
+      </p>
+<div class="flex items-center justify-between pt-1 border-t border-outline-variant/20 mt-0.5">
+<span class="text-[10px] text-on-surface-variant font-medium">NV: Tuấn Anh</span>
+<button class="px-2 py-0.5 rounded bg-surface-container-lowest hover:bg-surface-container text-on-surface text-[11px] font-semibold border border-outline-variant/30 transition-colors flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-[13px]">wine_bar</span> Xem đơn
+        </button>
+</div>
+</div>
+<!-- Alert 4: Bàn 05 (Kitchen feedback) -->
+<div class="min-w-[270px] max-w-[300px] flex-1 bg-surface-container-low/70 hover:bg-surface-container-low rounded-lg p-2.5 border border-outline-variant/20 flex flex-col justify-between gap-1.5 transition-all shadow-xs">
+<div class="flex items-center justify-between gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-bold font-data-mono">BÀN 05</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary-fixed/50 text-on-secondary-fixed text-[10px] font-bold uppercase tracking-wider">Yêu cầu</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-data-mono">8 phút trước</span>
+</div>
+<p class="text-xs text-on-surface font-medium line-clamp-2 leading-tight">
+        Khách nhờ kiểm tra lại món Súp Hải Sản đã gọi hơn 20 phút chưa lên bàn.
+      </p>
+<div class="flex items-center justify-between pt-1 border-t border-outline-variant/20 mt-0.5">
+<span class="text-[10px] text-on-surface-variant font-medium">NV: Hải Đăng</span>
+<button class="px-2 py-0.5 rounded bg-surface-container-lowest hover:bg-surface-container text-on-surface text-[11px] font-semibold border border-outline-variant/30 transition-colors flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-[13px]">support_agent</span> Giục bếp
+        </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SLIDE-OVER DRAWER OVERLAY & PANEL (HIDDEN BY DEFAULT WITH TRANSLATE-X-FULL) -->
+<div class="fixed inset-0 bg-on-surface/40 backdrop-blur-xs z-40 transition-opacity duration-300 opacity-0 pointer-events-none" id="drawer-backdrop"></div>
+<aside class="fixed top-0 right-0 h-full w-[460px] max-w-[95vw] shadow-2xl z-50 transform transition-transform duration-300 ease-out bg-surface-container-lowest border-l border-outline-variant/30 flex flex-col translate-x-full" id="order-drawer">
+<!-- Drawer Top Bar & Close Button -->
+<div class="p-3.5 border-b border-outline-variant/30 bg-surface-container-lowest shrink-0">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">receipt_long</span>
+<span class="font-title-sm text-xs font-bold text-on-surface uppercase tracking-wider">Chi tiết gọi món &amp; Hóa đơn</span>
+</div>
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface hover:text-primary border border-outline-variant/30 text-xs font-semibold transition-all active:scale-95" id="close-drawer-btn" title="Đóng ngăn kéo (Phím Esc)" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+<span>Đóng (ESC)</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center font-headline-xl text-lg font-bold shadow-sm shrink-0" id="ticket-table-badge">01</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h3 class="font-title-sm font-bold text-on-surface text-sm" id="ticket-title">Đơn: Bàn 01 - Tầng 1</h3>
+<span class="text-[11px] font-data-mono bg-surface-container px-1.5 py-0.5 rounded text-on-surface-variant font-semibold" id="ticket-code">#OD-8815</span>
+</div>
+<div class="flex items-center gap-2 text-xs text-on-surface-variant mt-0.5">
+<span id="ticket-server">Phục vụ: <strong>Hương Mai</strong></span>
+<span>•</span>
+<span id="ticket-guests"><strong>2 Khách</strong></span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-colors" title="In phiếu tạm tính (F8)" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-colors" title="Tùy chọn bàn" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Customer & VIP Note Banner -->
+<div class="mt-2.5 flex flex-col gap-2 p-2.5 rounded-xl bg-secondary-fixed/30 border border-secondary-fixed text-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-[18px] text-primary">workspace_premium</span>
+<span class="font-bold text-on-secondary-fixed truncate font-title-sm text-xs" id="ticket-customer">Khách vãng lai (Cặp đôi)</span>
+</div>
+<button class="flex items-center gap-1 text-[11px] font-semibold text-primary hover:text-primary-container bg-surface-container-lowest/80 hover:bg-surface-container-lowest px-2 py-0.5 rounded-md border border-outline-variant/30 transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[13px]">edit_note</span>
+<span>Sửa ghi chú</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest/90 rounded-lg p-2 border border-outline-variant/20 flex flex-col gap-1">
+<div class="flex items-center justify-between text-[11px]">
+<div class="flex items-center gap-1 text-primary font-bold">
+<span class="material-symbols-outlined text-[14px]">sticky_note_2</span>
+<span>Ghi chú của khách:</span>
+</div>
+</div>
+<p class="text-[11px] text-on-surface font-medium leading-relaxed" id="ticket-note">Bàn ngoài hiên gió thoáng, không dùng món cay, yêu cầu nước lọc không đá.</p>
+</div>
+</div>
+</div>
+<!-- Scrollable Ticket Line Items (Populated dynamically) -->
+<div class="flex-1 overflow-y-auto custom-scroll p-3.5 flex flex-col gap-3" id="ticket-items-container">
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between text-[11px] uppercase tracking-wider font-bold py-1 px-2 bg-surface-container-low rounded text-on-surface-variant">
+              <span>Món đã gửi bếp (4 món)</span>
+              <span>Trạng thái</span>
+            </div>
+        
+            <div class="p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-colors border border-outline-variant/15 flex items-start justify-between gap-2">
+              <div class="flex flex-col">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-data-mono font-bold text-xs text-primary">2x</span>
+                  <span class="font-title-sm text-xs font-semibold text-on-surface">Súp Hải Sản Nấm Tuyết</span>
+                </div>
+                <span class="text-[11px] text-on-surface-variant ml-4">Ít tiêu cay, nước dùng nóng</span>
+              </div>
+              <div class="flex flex-col items-end shrink-0">
+                <span class="font-data-mono text-xs text-on-surface font-semibold">190.000₫</span>
+                <span class="text-[10px] font-bold flex items-center gap-0.5 mt-0.5 px-1 rounded text-primary bg-primary/10">
+                  <span class="material-symbols-outlined text-[12px]">done_all</span> Đã lên bàn
+                </span>
+              </div>
+            </div>
+          
+            <div class="p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-colors border border-outline-variant/15 flex items-start justify-between gap-2">
+              <div class="flex flex-col">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-data-mono font-bold text-xs text-primary">1x</span>
+                  <span class="font-title-sm text-xs font-semibold text-on-surface">Cá Hồi Áp Chảo Sốt Bơ Chanh</span>
+                </div>
+                <span class="text-[11px] text-on-surface-variant ml-4">Kèm khoai tây nghiền</span>
+              </div>
+              <div class="flex flex-col items-end shrink-0">
+                <span class="font-data-mono text-xs text-on-surface font-semibold">450.000₫</span>
+                <span class="text-[10px] font-bold flex items-center gap-0.5 mt-0.5 px-1 rounded text-tertiary bg-tertiary-fixed/60">
+                  <span class="material-symbols-outlined text-[12px]">skillet</span> Đang xào nấu
+                </span>
+              </div>
+            </div>
+          
+            <div class="p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-colors border border-outline-variant/15 flex items-start justify-between gap-2">
+              <div class="flex flex-col">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-data-mono font-bold text-xs text-primary">2x</span>
+                  <span class="font-title-sm text-xs font-semibold text-on-surface">Mocktail Chanh Dây Nhiệt Đới</span>
+                </div>
+                <span class="text-[11px] text-on-surface-variant ml-4">Ít đá, ít ngọt</span>
+              </div>
+              <div class="flex flex-col items-end shrink-0">
+                <span class="font-data-mono text-xs text-on-surface font-semibold">140.000₫</span>
+                <span class="text-[10px] font-bold flex items-center gap-0.5 mt-0.5 px-1 rounded text-primary bg-primary/10">
+                  <span class="material-symbols-outlined text-[12px]">done_all</span> Đã lên bàn
+                </span>
+              </div>
+            </div>
+          
+            <div class="p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-colors border border-outline-variant/15 flex items-start justify-between gap-2">
+              <div class="flex flex-col">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-data-mono font-bold text-xs text-primary">2x</span>
+                  <span class="font-title-sm text-xs font-semibold text-on-surface">Tráng Miệng Panna Cotta Việt Quất</span>
+                </div>
+                <span class="text-[11px] text-on-surface-variant ml-4">Dùng sau món chính</span>
+              </div>
+              <div class="flex flex-col items-end shrink-0">
+                <span class="font-data-mono text-xs text-on-surface font-semibold">200.000₫</span>
+                <span class="text-[10px] font-bold flex items-center gap-0.5 mt-0.5 px-1 rounded text-on-surface-variant bg-surface-container">
+                  <span class="material-symbols-outlined text-[12px]">hourglass_top</span> Chờ báo món
+                </span>
+              </div>
+            </div>
+          </div></div>
+<!-- Ticket Footer: Summary Calculations & Checkout CTAs -->
+<div class="p-3.5 border-t border-outline-variant/30 bg-surface-container-lowest shrink-0 flex flex-col gap-2.5">
+<div class="bg-surface-container p-2.5 rounded-lg flex flex-col gap-1 text-xs">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Tổng tiền món:</span>
+<span class="font-data-mono font-medium" id="ticket-subtotal">980.000₫</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Thuế VAT (8%):</span>
+<span class="font-data-mono font-medium" id="ticket-vat">78.400₫</span>
+</div>
+<div class="flex justify-between items-center text-tertiary">
+<span id="ticket-discount-label">Chiết khấu thành viên:</span>
+<span class="font-data-mono font-medium" id="ticket-discount">0₫</span>
+</div>
+<div class="flex justify-between items-center pt-1.5 mt-0.5 border-t border-outline-variant/30 text-on-surface">
+<span class="font-headline-md text-xs font-bold uppercase tracking-wide">Cần thanh toán:</span>
+<span class="font-headline-xl text-lg text-primary font-bold" id="ticket-total">1.058.400₫</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2 px-2 rounded-lg bg-surface-container-highest hover:bg-surface-dim text-on-surface text-xs font-bold flex items-center justify-center gap-1.5 transition-all active:scale-95 border border-outline-variant/30" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">send</span>
+<span>GỬI BẾP (F9)</span>
+</button>
+<button class="py-2 px-2 rounded-lg bg-primary text-on-primary hover:bg-primary-container text-xs font-bold flex items-center justify-center gap-1.5 shadow-md transition-all active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+<span>THANH TOÁN (↵)</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<!-- Interactive JavaScript logic for table clicking & dynamic selection -->
+<script>
+    // Detailed menu items dataset for realistic table views
+    const tableOrdersData = {
+      "14": {
+        badge: "14",
+        title: "Bàn 14 - Tầng 1",
+        code: "#OD-8812",
+        server: "Tuấn Anh",
+        guests: "6 Khách",
+        customer: "Đoàn anh Quân (VIP Kim Cương)",
+        note: "Bò Wagyu làm vừa chín tới (Medium Rare), không thêm tiêu đen, chuẩn bị bàn tiệc mừng sinh nhật, rượu vang ướp lạnh sẵn.",
+        subtotal: "2.422.400₫",
+        vat: "193.792₫",
+        discountLabel: "Ưu đãi VIP (Hạng Kim Cương - 5%):",
+        discount: "-121.120₫",
+        total: "2.495.072₫",
+        sentItems: [
+          { name: "Bò Wagyu A5 Vân Hoa (150g)", qty: 1, note: "Nướng tái vừa | Sốt tiêu đen", price: "972.000₫", status: "Đã lên bàn", icon: "done_all", statusClass: "text-primary bg-primary/10" },
+          { name: "Bò Wagyu F1 Thăn Ngoại Tuyển Chọn", qty: 1, note: "Thái lát nướng vỉ than hoa", price: "950.400₫", status: "Bếp đang nướng", icon: "skillet", statusClass: "text-tertiary bg-tertiary-fixed/60" },
+          { name: "Salad Rong Nho Sốt Mè Rang", qty: 2, note: "Khai vị thanh mát", price: "176.000₫", status: "Đã lên bàn", icon: "done_all", statusClass: "text-primary bg-primary/10" }
+        ],
+        newItems: [
+          { name: "Lá Sách Thiên Tầng Giòn", qty: 1, note: "Nhúng lẩu Tứ Xuyên", price: "162.000₫" },
+          { name: "Thịt Bò Bông Tuyết Thái Lát", qty: 1, note: "Ăn kèm rau nấm", price: "162.000₫" }
+        ]
+      },
+      "01": {
+        badge: "01",
+        title: "Bàn 01 - Tầng 1",
+        code: "#OD-8815",
+        server: "Hương Mai",
+        guests: "2 Khách",
+        customer: "Khách vãng lai (Cặp đôi)",
+        note: "Bàn ngoài hiên gió thoáng, không dùng món cay, yêu cầu nước lọc không đá.",
+        subtotal: "980.000₫",
+        vat: "78.400₫",
+        discountLabel: "Chiết khấu thành viên:",
+        discount: "0₫",
+        total: "1.058.400₫",
+        sentItems: [
+          { name: "Súp Hải Sản Nấm Tuyết", qty: 2, note: "Ít tiêu cay, nước dùng nóng", price: "190.000₫", status: "Đã lên bàn", icon: "done_all", statusClass: "text-primary bg-primary/10" },
+          { name: "Cá Hồi Áp Chảo Sốt Bơ Chanh", qty: 1, note: "Kèm khoai tây nghiền", price: "450.000₫", status: "Đang xào nấu", icon: "skillet", statusClass: "text-tertiary bg-tertiary-fixed/60" },
+          { name: "Mocktail Chanh Dây Nhiệt Đới", qty: 2, note: "Ít đá, ít ngọt", price: "140.000₫", status: "Đã lên bàn", icon: "done_all", statusClass: "text-primary bg-primary/10" },
+          { name: "Tráng Miệng Panna Cotta Việt Quất", qty: 2, note: "Dùng sau món chính", price: "200.000₫", status: "Chờ báo món", icon: "hourglass_top", statusClass: "text-on-surface-variant bg-surface-container" }
+        ],
+        newItems: []
+      },
+      "02": {
+        badge: "02",
+        title: "Bàn 02 - Tầng 1",
+        code: "#OD-8809",
+        server: "Minh Trí",
+        guests: "4 Khách",
+        customer: "Gia đình anh Hải (Chờ tính tiền)",
+        note: "Tách riêng hóa đơn VAT theo yêu cầu công ty, in kèm phiếu tạm cho khách đối chiếu.",
+        subtotal: "3.564.815₫",
+        vat: "285.185₫",
+        discountLabel: "Giảm giá đặc biệt:",
+        discount: "0₫",
+        total: "3.850.000₫",
+        sentItems: [
+          { name: "Cua Lột Chiên Giòn Sốt Me", qty: 2, note: "Ăn kèm bánh bao chiên", price: "720.000₫", status: "Đã hoàn thành", icon: "done_all", statusClass: "text-primary bg-primary/10" },
+          { name: "Lẩu Hải Sản Tom Yum Thái Đặc Biệt", qty: 1, note: "Nồi lớn 4 người, tôm sú mực nang", price: "1.250.000₫", status: "Đã hoàn thành", icon: "done_all", statusClass: "text-primary bg-primary/10" },
+          { name: "Sườn Bò Nướng BBQ Tảng Lớn", qty: 1, note: "Kèm salad dầu giấm", price: "1.100.000₫", status: "Đã hoàn thành", icon: "done_all", statusClass: "text-primary bg-primary/10" },
+          { name: "Nước Ép Lựu Đỏ & Táo Ép", qty: 4, note: "Nguyên chất không đường", price: "494.815₫", status: "Đã hoàn thành", icon: "done_all", statusClass: "text-primary bg-primary/10" }
+        ],
+        newItems: []
+      },
+      "03": {
+        badge: "03",
+        title: "Bàn 03 - Tầng 1",
+        code: "Chưa mở đơn",
+        server: "Chưa xếp nhân viên",
+        guests: "0 Khách (4 Ghế)",
+        customer: "Bàn Trống Sẵn Sàng",
+        note: "Bàn đã được vệ sinh khử khuẩn, setup đầy đủ chén đĩa và menu sẵn sàng đón khách mới.",
+        subtotal: "0₫",
+        vat: "0₫",
+        discountLabel: "Chiết khấu:",
+        discount: "0₫",
+        total: "0₫",
+        sentItems: [],
+        newItems: []
+      },
+      "VIP 01": {
+        badge: "V1",
+        title: "VIP 01 (Phòng Sen) - Tầng 1",
+        code: "#OD-8801",
+        server: "Ngọc Ánh",
+        guests: "12 Khách",
+        customer: "Đoàn Cty Hanwha (12 người)",
+        note: "Chuẩn bị tráng miệng trà Sen tuyết sau món chính, phục vụ thêm rượu vang đỏ và khăn lạnh lần 2.",
+        subtotal: "17.268.518₫",
+        vat: "1.381.482₫",
+        discountLabel: "Chiết khấu đoàn doanh nghiệp:",
+        discount: "0₫",
+        total: "18.650.000₫",
+        sentItems: [
+          { name: "Set Thực Đơn Thượng Đỉnh 8 Món", qty: 12, note: "Bào ngư, vi cá, bò Kobe nướng đá núi lửa", price: "14.400.000₫", status: "Đã phục vụ món 6/8", icon: "soup_kitchen", statusClass: "text-primary bg-primary/10" },
+          { name: "Rượu Vang Chateau Margaux Grand Cru", qty: 2, note: "Ướp lạnh nhiệt độ 16°C", price: "2.868.518₫", status: "Đã phục vụ", icon: "done_all", statusClass: "text-primary bg-primary/10" }
+        ],
+        newItems: [
+          { name: "Trà Sen Tuyết Cổ Thụ & Tráng Miệng", qty: 12, note: "Set tráng miệng thượng hạng", price: "0₫ (Đi kèm set)" }
+        ]
+      },
+      "04": {
+        badge: "04",
+        title: "Bàn 04 - Tầng 1",
+        code: "Đã đặt cọc (#BK-204)",
+        server: "Chờ đón tiếp",
+        guests: "6 Khách",
+        customer: "Chị Hà (Đặt trước 19:30)",
+        note: "Đã cọc 1.000.000₫ - Yêu cầu chuẩn bị 01 ghế em bé và bàn tiệc cạnh cửa sổ nhìn ra hồ nước.",
+        subtotal: "1.000.000₫",
+        vat: "0₫",
+        discountLabel: "Tiền cọc đã nhận:",
+        discount: "-1.000.000₫",
+        total: "0₫ (Chờ check-in)",
+        sentItems: [],
+        newItems: []
+      },
+      "05": {
+        badge: "05",
+        title: "Bàn 05 - Tầng 1",
+        code: "#OD-8819",
+        server: "Hải Đăng",
+        guests: "4 Khách",
+        customer: "Khách gia đình nhỏ",
+        note: "Gọi lẩu kim chi đặc biệt cay ít, kiểm tra giục bếp món súp hải sản đã gọi hơn 20 phút.",
+        subtotal: "1.450.000₫",
+        vat: "116.000₫",
+        discountLabel: "Ưu đãi thẻ hội viên:",
+        discount: "0₫",
+        total: "1.566.000₫",
+        sentItems: [
+          { name: "Lẩu Kim Chi Hải Sản Đặc Biệt (Cay ít)", qty: 1, note: "Ăn kèm mì udon và nấm tổng hợp", price: "750.000₫", status: "Đã lên bàn", icon: "done_all", statusClass: "text-primary bg-primary/10" },
+          { name: "Súp Hải Sản Rong Biển", qty: 2, note: "Khách đang giục bếp", price: "220.000₫", status: "Bếp đang ra món", icon: "hourglass_top", statusClass: "text-error bg-error-container" },
+          { name: "Gà Nướng Mật Ong Hoa Rừng", qty: 1, note: "Nửa con chặt miếng", price: "320.000₫", status: "Đã lên bàn", icon: "done_all", statusClass: "text-primary bg-primary/10" },
+          { name: "Trà Đào Cam Sả Tươi", qty: 4, note: "Ít đường", price: "160.000₫", status: "Đã lên bàn", icon: "done_all", statusClass: "text-primary bg-primary/10" }
+        ],
+        newItems: []
+      },
+      "06": {
+        badge: "06",
+        title: "Bàn 06 - Tầng 1",
+        code: "Chưa mở đơn",
+        server: "Chưa xếp nhân viên",
+        guests: "0 Khách (6 Ghế)",
+        customer: "Bàn Trống Sẵn Sàng",
+        note: "Bàn view giếng trời cây xanh, thoáng mát, đã dọn sạch và chuẩn bị sẵn đồ dùng.",
+        subtotal: "0₫",
+        vat: "0₫",
+        discountLabel: "Chiết khấu:",
+        discount: "0₫",
+        total: "0₫",
+        sentItems: [],
+        newItems: []
+      }
+    };
+
+    function renderDrawerContent(tableKey) {
+      const data = tableOrdersData[tableKey] || tableOrdersData["14"];
+      const badge = document.getElementById('ticket-table-badge');
+      const title = document.getElementById('ticket-title');
+      const code = document.getElementById('ticket-code');
+      const server = document.getElementById('ticket-server');
+      const guests = document.getElementById('ticket-guests');
+      const customer = document.getElementById('ticket-customer');
+      const note = document.getElementById('ticket-note');
+      const subtotal = document.getElementById('ticket-subtotal');
+      const vat = document.getElementById('ticket-vat');
+      const discountLabel = document.getElementById('ticket-discount-label');
+      const discount = document.getElementById('ticket-discount');
+      const total = document.getElementById('ticket-total');
+      const container = document.getElementById('ticket-items-container');
+
+      if (badge) badge.textContent = data.badge;
+      if (title) title.textContent = 'Đơn: ' + data.title;
+      if (code) code.textContent = data.code;
+      if (server) server.innerHTML = 'Phục vụ: <strong>' + data.server + '</strong>';
+      if (guests) guests.innerHTML = '<strong>' + data.guests + '</strong>';
+      if (customer) customer.textContent = data.customer;
+      if (note) note.textContent = data.note;
+      if (subtotal) subtotal.textContent = data.subtotal;
+      if (vat) vat.textContent = data.vat;
+      if (discountLabel) discountLabel.textContent = data.discountLabel;
+      if (discount) discount.textContent = data.discount;
+      if (total) total.textContent = data.total;
+
+      // Render line items
+      let html = '';
+      if (data.sentItems && data.sentItems.length > 0) {
+        html += `
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between text-[11px] uppercase tracking-wider font-bold py-1 px-2 bg-surface-container-low rounded text-on-surface-variant">
+              <span>Món đã gửi bếp (${data.sentItems.length} món)</span>
+              <span>Trạng thái</span>
+            </div>
+        `;
+        data.sentItems.forEach(item => {
+          html += `
+            <div class="p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-colors border border-outline-variant/15 flex items-start justify-between gap-2">
+              <div class="flex flex-col">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-data-mono font-bold text-xs text-primary">${item.qty}x</span>
+                  <span class="font-title-sm text-xs font-semibold text-on-surface">${item.name}</span>
+                </div>
+                <span class="text-[11px] text-on-surface-variant ml-4">${item.note}</span>
+              </div>
+              <div class="flex flex-col items-end shrink-0">
+                <span class="font-data-mono text-xs text-on-surface font-semibold">${item.price}</span>
+                <span class="text-[10px] font-bold flex items-center gap-0.5 mt-0.5 px-1 rounded ${item.statusClass}">
+                  <span class="material-symbols-outlined text-[12px]">${item.icon}</span> ${item.status}
+                </span>
+              </div>
+            </div>
+          `;
+        });
+        html += `</div>`;
+      }
+
+      if (data.newItems && data.newItems.length > 0) {
+        html += `
+          <div class="flex flex-col gap-1.5 mt-1">
+            <div class="flex items-center justify-between text-[11px] uppercase tracking-wider font-bold py-1 px-2 bg-primary-fixed/40 rounded text-primary">
+              <span class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px]">edit_note</span> Món mới chọn (Chưa gửi bếp)
+              </span>
+              <span class="text-[10px] font-data-mono font-bold">${data.newItems.length} món chờ</span>
+            </div>
+        `;
+        data.newItems.forEach(item => {
+          html += `
+            <div class="p-2 rounded-lg bg-surface-container-low/80 border border-primary/20 flex items-start justify-between gap-2">
+              <div class="flex flex-col">
+                <span class="font-title-sm text-xs font-bold text-on-surface">${item.name}</span>
+                <span class="text-[11px] text-on-surface-variant">${item.note}</span>
+                <div class="flex items-center gap-1.5 mt-1.5">
+                  <button class="w-5 h-5 rounded bg-surface-container-lowest hover:bg-surface-container border border-outline-variant/30 flex items-center justify-center font-bold text-xs" type="button">-</button>
+                  <span class="font-data-mono text-xs font-bold px-1.5">${item.qty}</span>
+                  <button class="w-5 h-5 rounded bg-surface-container-lowest hover:bg-surface-container border border-outline-variant/30 flex items-center justify-center font-bold text-xs" type="button">+</button>
+                </div>
+              </div>
+              <div class="flex flex-col items-end shrink-0 justify-between h-full">
+                <span class="font-data-mono text-xs text-primary font-bold">${item.price}</span>
+              </div>
+            </div>
+          `;
+        });
+        html += `</div>`;
+      }
+
+      if ((!data.sentItems || data.sentItems.length === 0) && (!data.newItems || data.newItems.length === 0)) {
+        html = `
+          <div class="h-64 flex flex-col items-center justify-center text-center p-6 bg-surface-container-low/40 rounded-xl border border-dashed border-outline-variant/40 text-on-surface-variant">
+            <span class="material-symbols-outlined text-4xl text-outline mb-2">table_restaurant</span>
+            <p class="font-title-sm font-semibold text-sm text-on-surface">Bàn hiện chưa có món nào</p>
+            <p class="text-xs text-on-surface-variant mt-1">Bấm nút bên dưới để bắt đầu mở bàn hoặc xếp món cho thực khách.</p>
+            <button class="mt-4 px-4 py-2 bg-primary text-on-primary rounded-lg text-xs font-bold shadow-sm hover:bg-primary-container transition-colors flex items-center gap-1.5" type="button">
+              <span class="material-symbols-outlined text-[16px]">add_circle</span> Bắt đầu gọi món
+            </button>
+          </div>
+        `;
+      }
+
+      if (container) container.innerHTML = html;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const drawer = document.getElementById('order-drawer');
+      const backdrop = document.getElementById('drawer-backdrop');
+      const closeBtn = document.getElementById('close-drawer-btn');
+      const openBtn = document.getElementById('open-drawer-btn');
+      const tableCards = document.querySelectorAll('.table-card');
+
+      function openDrawer() {
+        if (drawer) {
+          drawer.classList.remove('translate-x-full');
+        }
+        if (backdrop) {
+          backdrop.classList.remove('opacity-0', 'pointer-events-none');
+        }
+      }
+
+      function closeDrawer() {
+        if (drawer) {
+          drawer.classList.add('translate-x-full');
+        }
+        if (backdrop) {
+          backdrop.classList.add('opacity-0', 'pointer-events-none');
+        }
+      }
+
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+      if (backdrop) backdrop.addEventListener('click', closeDrawer);
+      if (openBtn) {
+        openBtn.addEventListener('click', () => {
+          // Open drawer for currently selected table
+          openDrawer();
+        });
+      }
+
+      tableCards.forEach(card => {
+        card.addEventListener('click', () => {
+          // Reset active highlight from all cards
+          tableCards.forEach(c => {
+            c.classList.remove('active-card', 'border-2', 'border-primary', 'shadow-md');
+            c.classList.add('border', 'border-outline-variant/30', 'shadow-sm');
+            const badge = c.querySelector('.table-selected-badge');
+            if (badge) badge.classList.add('hidden');
+          });
+
+          // Highlight the clicked card with warm brand orange border
+          card.classList.add('active-card', 'border-2', 'border-primary', 'shadow-md');
+          card.classList.remove('border', 'border-outline-variant/30', 'shadow-sm');
+          const badge = card.querySelector('.table-selected-badge');
+          if (badge) badge.classList.remove('hidden');
+
+          // Render corresponding data and slide drawer open
+          const tableKey = card.getAttribute('data-table');
+          renderDrawerContent(tableKey);
+          openDrawer();
+        });
+      });
+
+      // Filter chips interaction
+      const filterChips = document.querySelectorAll('.filter-chip');
+      filterChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          filterChips.forEach(c => {
+            c.classList.remove('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-sm');
+            c.classList.add('bg-surface-container', 'text-on-surface-variant');
+          });
+          chip.classList.add('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-sm');
+          chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+          const filter = chip.getAttribute('data-filter');
+          tableCards.forEach(card => {
+            if (filter === 'all' || card.getAttribute('data-status') === filter) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Floor Tab switching feedback
+      const floorTabs = document.querySelectorAll('.floor-tab');
+      floorTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          floorTabs.forEach(t => {
+            t.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm', 'font-bold');
+            t.classList.add('text-on-surface-variant');
+          });
+          tab.classList.add('bg-primary', 'text-on-primary', 'shadow-sm', 'font-bold');
+          tab.classList.remove('text-on-surface-variant');
+        });
+      });
+
+      // Keyboard Esc shortcut to close drawer
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeDrawer();
+        }
+      });
+
+      // Initialize default content for Bàn 14
+      renderDrawerContent('14');
+    });
+</script>
+
+
+</body></html>

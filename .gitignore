@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Backend secrets (copy the matching *.example.json and fill in real values)
+backend/backend/appsettings.Jwt.json
+backend/backend/appsettings.Connection.json
+
+# Claude Code (local tooling)
+.claude/
+
+# Node/SvelteKit
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+frontend/.vercel/
+
+# .NET
+**/bin/
+**/obj/
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db

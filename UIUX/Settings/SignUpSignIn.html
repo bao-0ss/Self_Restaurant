@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="vi" style="">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Đăng nhập - Self Restaurant</title>
+    <!-- Tailwind CSS v3 with Plugins -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script data-purpose="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', "sans-serif"],
+            },
+            colors: {
+              brand: {
+                navy: "#223246",
+                primary: "#ee5d28",
+                hover: "#e24e18",
+                lightNotice: "#fff7f2",
+                noticeBorder: "#ffedd5",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style data-purpose="typography-and-resets">
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+  </head>
+  <body
+    class="min-h-screen w-full bg-[#f8fafc] text-slate-800 m-0 p-0 antialiased selection:bg-orange-500 selection:text-white"
+  >
+    <!-- BEGIN: MainContainer -->
+    <main class="min-h-screen w-full grid grid-cols-1 lg:grid-cols-2">
+      <!-- BEGIN: LeftBrandShowcase -->
+      <section
+        class="hidden lg:flex flex-col justify-center items-start bg-[#223246] px-16 xl:px-24 2xl:px-32 relative select-none"
+        data-purpose="brand-showcase"
+      >
+        <div class="max-w-md w-full">
+          <!-- Brand Logo Icon -->
+          <div
+            class="w-12 h-12 bg-[#ee5d28] rounded-xl flex items-center justify-center shadow-md mb-10"
+            data-purpose="left-logo"
+          >
+            <span class="text-white text-2xl font-bold tracking-tight">S</span>
+          </div>
+          <!-- Headline -->
+          <h1
+            class="text-[44px] leading-[1.18] font-bold text-white tracking-tight mb-5"
+          >
+            Mọi thứ<br />
+            <span class="text-[#ee5d28]">trong tầm tay.</span>
+          </h1>
+          <!-- Description Subtitle -->
+          <p
+            class="text-slate-300 text-[15px] leading-relaxed mb-12 max-w-sm font-normal"
+          >
+            Quản lý bếp, đơn hàng và doanh thu của Self Restaurant trên một màn
+            hình duy nhất.
+          </p>
+          <!-- Bullet Highlights -->
+          <div
+            class="flex items-center space-x-6 text-[13px] text-slate-300 font-medium tracking-normal"
+            data-purpose="highlights"
+          >
+            <div class="flex items-center gap-2">
+              <span
+                class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300"
+              ></span>
+              <span class="">Vận hành đơn giản</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span
+                class="inline-block w-1.5 h-1.5 rounded-full bg-slate-300"
+              ></span>
+              <span class="">Dữ liệu rõ ràng</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- END: LeftBrandShowcase -->
+      <!-- BEGIN: RightLoginForm -->
+      <section
+        class="flex flex-col justify-center items-center bg-white px-6 sm:px-12 md:px-16 lg:px-16 xl:px-24 py-12 min-h-screen"
+        data-purpose="login-form-container"
+      >
+        <div class="w-full max-w-[430px] flex flex-col">
+          <!-- Header: Brand Name Badge -->
+          <div
+            class="flex items-center gap-3 mb-10"
+            data-purpose="brand-header"
+          >
+            <div
+              class="w-9 h-9 bg-[#ee5d28] rounded-lg flex items-center justify-center shrink-0"
+            >
+              <span class="text-white text-lg font-bold">S</span>
+            </div>
+            <span
+              class="font-bold text-[14px] tracking-wider text-slate-900 uppercase"
+              >Self Restaurant</span
+            >
+          </div>
+          <!-- Form Heading & Section Indicator -->
+          <div class="mb-7">
+            <h2
+              class="text-[28px] sm:text-[32px] font-bold text-slate-900 tracking-tight leading-snug mb-2"
+            >
+              Chào mừng trở lại
+            </h2>
+            <p class="text-[13px] text-slate-500 font-normal">
+              Đăng nhập để tiếp tục quản lý nhà hàng.
+            </p>
+          </div>
+          <!-- Form Elements -->
+          <form
+            class="space-y-4"
+            data-purpose="auth-form"
+            onsubmit="event.preventDefault()"
+          >
+            <!-- Username Field -->
+            <div>
+              <label
+                class="block text-[13px] font-bold text-slate-900 mb-1.5"
+                for="username"
+              >
+                Tên đăng nhập
+              </label>
+              <input
+                class="w-full px-3.5 py-2.5 bg-[#f8fafc] border border-slate-200 rounded-lg text-slate-800 text-[14px] focus:outline-none focus:bg-white focus:ring-2 focus:ring-[#ee5d28]/20 focus:border-[#ee5d28] transition-colors"
+                id="username"
+                name="username"
+                placeholder="Nhập tên đăng nhập"
+                required=""
+                type="text"
+                value="cashier"
+              />
+            </div>
+            <!-- Password Field -->
+            <div>
+              <label
+                class="block text-[13px] font-bold text-slate-900 mb-1.5"
+                for="password"
+              >
+                Mật khẩu
+              </label>
+              <input
+                class="w-full px-3.5 py-2.5 bg-[#f8fafc] border border-slate-200 rounded-lg text-slate-800 text-[14px] focus:outline-none focus:bg-white focus:ring-2 focus:ring-[#ee5d28]/20 focus:border-[#ee5d28] transition-colors tracking-widest"
+                id="password"
+                name="password"
+                placeholder="••••••••"
+                required=""
+                type="password"
+                value="Demo123!"
+              />
+            </div>
+            <!-- Submit Button -->
+            <div class="pt-2">
+              <button
+                class="w-full py-3 px-4 bg-[#ee5d28] hover:bg-[#e24e18] text-white text-[15px] font-semibold rounded-lg shadow-sm transition-all duration-150 active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#ee5d28]"
+                type="submit"
+              >
+                Đăng nhập
+              </button>
+            </div>
+            <div class="relative flex items-center justify-center my-4">
+              <div class="w-full border-t border-slate-200"></div>
+              <span
+                class="absolute bg-white px-3 text-[13px] text-slate-500 font-normal"
+                >Hoặc</span
+              >
+            </div>
+            <div class="relative w-full" id="google-dropdown-container">
+              <button
+                id="google-dropdown-btn"
+                type="button"
+                onclick="
+                  const menu = document.getElementById('google-dropdown-menu');
+                  const chevron = document.getElementById(
+                    'google-chevron-icon',
+                  );
+                  const isHidden = menu.classList.contains('hidden');
+                  if (isHidden) {
+                    menu.classList.remove('hidden');
+                    chevron.classList.add('rotate-180');
+                  } else {
+                    menu.classList.add('hidden');
+                    chevron.classList.remove('rotate-180');
+                  }
+                "
+                class="w-full py-2.5 px-4 bg-white hover:bg-slate-50 border border-slate-200 hover:border-slate-300 text-slate-700 text-[14px] font-semibold rounded-lg shadow-sm transition-all duration-150 flex items-center justify-between focus:outline-none focus:ring-2 focus:ring-slate-200"
+              >
+                <div class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24">
+                    <path
+                      fill="#4285F4"
+                      d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                    ></path>
+                    <path
+                      fill="#34A853"
+                      d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                    ></path>
+                    <path
+                      fill="#FBBC05"
+                      d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"
+                    ></path>
+                    <path
+                      fill="#EA4335"
+                      d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"
+                    ></path>
+                  </svg>
+                  <span class="font-medium">Đăng nhập bằng Google</span>
+                </div>
+                <svg
+                  id="google-chevron-icon"
+                  class="w-4 h-4 text-slate-400 transition-transform duration-200"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  ></path>
+                </svg>
+              </button>
+              <div
+                id="google-dropdown-menu"
+                class="absolute left-0 right-0 top-full mt-2 bg-white rounded-xl shadow-lg border border-slate-200 p-3 z-30 transition-all duration-200"
+              >
+                <div
+                  class="flex items-center justify-between pb-2 mb-2 border-b border-slate-100"
+                >
+                  <span class="text-[12px] font-semibold text-slate-700"
+                    >Chọn tài khoản Google</span
+                  >
+                  <span class="text-[11px] text-slate-400 font-normal"
+                    >Gần đây</span
+                  >
+                </div>
+                <div class="space-y-1.5">
+                  <button
+                    type="button"
+                    class="w-full flex items-center justify-between p-2 rounded-lg border border-slate-100 bg-slate-50 hover:bg-orange-50/50 hover:border-orange-200 text-left transition-all duration-150 group"
+                  >
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <div
+                        class="w-7 h-7 rounded-full bg-orange-100 text-[#ee5d28] font-bold text-[12px] flex items-center justify-center shrink-0 border border-orange-200"
+                      >
+                        E
+                      </div>
+                      <div class="min-w-0">
+                        <p
+                          class="text-[13px] font-medium text-slate-800 truncate group-hover:text-[#ee5d28]"
+                        >
+                          Elena Rostova
+                        </p>
+                        <p class="text-[11px] text-slate-500 truncate">
+                          elena.rostova@restaurant.com
+                        </p>
+                      </div>
+                    </div>
+                    <span
+                      class="text-[11px] font-medium text-slate-400 group-hover:text-[#ee5d28] shrink-0"
+                      >Đăng nhập →</span
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    class="w-full flex items-center justify-between p-2 rounded-lg border border-slate-100 bg-slate-50 hover:bg-orange-50/50 hover:border-orange-200 text-left transition-all duration-150 group"
+                  >
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <div
+                        class="w-7 h-7 rounded-full bg-blue-100 text-blue-600 font-bold text-[12px] flex items-center justify-center shrink-0 border border-blue-200"
+                      >
+                        M
+                      </div>
+                      <div class="min-w-0">
+                        <p
+                          class="text-[13px] font-medium text-slate-800 truncate group-hover:text-[#ee5d28]"
+                        >
+                          Minh Nguyen
+                        </p>
+                        <p class="text-[11px] text-slate-500 truncate">
+                          minh.nguyen@gmail.com
+                        </p>
+                      </div>
+                    </div>
+                    <span
+                      class="text-[11px] font-medium text-slate-400 group-hover:text-[#ee5d28] shrink-0"
+                      >Đăng nhập →</span
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    class="w-full flex items-center gap-2 p-2 rounded-lg border border-dashed border-slate-200 hover:border-slate-300 hover:bg-slate-50 text-slate-600 hover:text-slate-800 text-[12px] font-medium transition-all duration-150 justify-center mt-1"
+                  >
+                    <svg
+                      class="w-3.5 h-3.5 text-slate-400"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 4v16m8-8H4"
+                      ></path>
+                    </svg>
+                    <span class="">Sử dụng tài khoản khác</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </form>
+          <!-- Demo Accounts Notification Box -->
+          <!-- Back Link Navigation -->
+          <nav class="mt-8 text-center" data-purpose="secondary-nav">
+            <a
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium bg-slate-100 hover:bg-orange-50 text-slate-700 hover:text-orange-600 border border-slate-200 hover:border-orange-200 transition-all duration-300 shadow-sm hover:shadow group"
+              href="#"
+              ><svg
+                class="w-4 h-4 transition-transform duration-300 group-hover:-translate-x-1"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 19l-7-7m0 0l7-7m-7 7h18"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                ></path></svg
+              ><span class="">Về trang chủ</span></a
+            >
+          </nav>
+        </div>
+      </section>
+      <!-- END: RightLoginForm -->
+    </main>
+    <!-- END: MainContainer -->
+  </body>
+</html>

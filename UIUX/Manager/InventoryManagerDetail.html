@@ -1,0 +1,2433 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="web_blank" name="shell-type" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @layer base {
+        html,
+        body {
+          margin: 0;
+          padding: 0;
+        }
+        body {
+          overscroll-behavior: none;
+        }
+        main > :first-child {
+          margin-top: 0 !important;
+        }
+        main > :last-child {
+          margin-bottom: 0 !important;
+        }
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#bf542c",
+              "surface-dim": "#d7d8f4",
+              "secondary-fixed-dim": "#ffb4a1",
+              "on-tertiary": "#ffffff",
+              surface: "#fbf8ff",
+              "on-tertiary-fixed-variant": "#604100",
+              "surface-variant": "#e0e0fc",
+              "surface-container-highest": "#e0e0fc",
+              primary: "#9f3c16",
+              "error-container": "#ffdad6",
+              "surface-container": "#edecff",
+              "primary-fixed-dim": "#ffb59c",
+              "inverse-primary": "#ffb59c",
+              "on-secondary-fixed-variant": "#7c2e19",
+              "tertiary-fixed-dim": "#fdba45",
+              "on-secondary-container": "#742814",
+              "inverse-surface": "#2d2f44",
+              "on-tertiary-fixed": "#281900",
+              outline: "#8a726a",
+              secondary: "#9a442d",
+              "tertiary-container": "#9c6b00",
+              "secondary-fixed": "#ffdbd2",
+              "tertiary-fixed": "#ffdeae",
+              "inverse-on-surface": "#f1efff",
+              "surface-tint": "#a23e18",
+              "on-tertiary-container": "#fffbff",
+              "surface-container-low": "#f4f2ff",
+              "on-primary-container": "#fffbff",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed-variant": "#822801",
+              "primary-fixed": "#ffdbcf",
+              tertiary: "#7c5400",
+              "on-secondary-fixed": "#3c0800",
+              "surface-bright": "#fbf8ff",
+              "on-background": "#181a2e",
+              "on-primary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-error": "#ffffff",
+              "on-surface-variant": "#57423b",
+              "surface-container-high": "#e6e6ff",
+              "on-primary-fixed": "#390c00",
+              "on-surface": "#181a2e",
+              background: "#fbf8ff",
+              "outline-variant": "#dec0b7",
+              error: "#ba1a1a",
+              "on-secondary": "#ffffff",
+              "secondary-container": "#fc9174",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "space-sm": "0.5rem",
+              "margin-edge": "2rem",
+              gutter: "1rem",
+              "gutter-compact": "0.5rem",
+              "space-xs": "0.25rem",
+              "space-md": "0.75rem",
+              "space-lg": "1rem",
+              margin: "1.5rem",
+              "space-xl": "1.5rem",
+            },
+            fontFamily: {
+              "data-mono": ["Plus Jakarta Sans"],
+              "headline-lg": ["Playfair Display"],
+              "display-lg": ["Playfair Display"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "headline-md": ["Plus Jakarta Sans"],
+              "body-sm": ["Plus Jakarta Sans"],
+              "display-sm": ["Playfair Display"],
+              "headline-xl": ["Playfair Display"],
+              "label-md": ["Plus Jakarta Sans"],
+              "label-sm": ["Plus Jakarta Sans"],
+              "body-md": ["Plus Jakarta Sans"],
+              "title-sm": ["Plus Jakarta Sans"],
+            },
+            fontSize: {
+              "data-mono": [
+                "13px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+              "headline-lg": [
+                "22px",
+                { lineHeight: "28px", fontWeight: "500" },
+              ],
+              "display-lg": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": [
+                "18px",
+                {
+                  lineHeight: "24px",
+                  letterSpacing: "-0.005em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-sm": ["13px", { lineHeight: "18px", fontWeight: "400" }],
+              "display-sm": [
+                "32px",
+                {
+                  lineHeight: "38px",
+                  letterSpacing: "-0.015em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-xl": [
+                "26px",
+                {
+                  lineHeight: "32px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.03em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "14px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+              "title-sm": ["15px", { lineHeight: "20px", fontWeight: "600" }],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-surface font-body-md text-on-surface antialiased">
+    <header
+      class="fixed top-0 w-full h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50"
+    ></header>
+    <main class="w-full pt-16 bg-surface">
+      <div class="flex flex-col w-full">
+        <!-- Sub-Header Bar (Desktop Receiving Operations Control) -->
+        <div class="w-full bg-surface-container-lowest shadow-sm">
+          <div
+            class="max-w-[1520px] mx-auto px-margin py-space-md flex flex-wrap items-center justify-between gap-space-md"
+          >
+            <div class="flex items-center gap-space-lg">
+              <a
+                class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors"
+                href="#"
+              >
+                <span class="material-symbols-outlined text-[18px]">west</span>
+                <span
+                  class="font-label-md text-label-md uppercase tracking-wider"
+                  >Quay lại</span
+                >
+              </a>
+              <div class="h-4 w-px bg-outline-variant/50"></div>
+            </div>
+            <div class="flex items-center gap-space-sm">
+              <button
+                class="flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-all"
+                type="button"
+              >
+                <span class="material-symbols-outlined text-[18px]">print</span>
+                <span class="font-label-md text-label-md"
+                  >In Toàn Bộ Phiếu Nhập</span
+                >
+              </button>
+              <button
+                class="flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-primary text-on-primary hover:bg-primary-container shadow-sm transition-all"
+                type="button"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >ios_share</span
+                >
+                <span
+                  class="font-label-md text-label-md uppercase tracking-wider"
+                  >Xuất Báo Cáo Nhập Kho (PDF/Excel)</span
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="max-w-[1520px] mx-auto w-full px-margin py-space-xl flex flex-col gap-space-xl"
+        >
+          <!-- BLOCK 1: Hero / Top Overview Module -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+            <!-- Left Card: Main Receiving Summary -->
+            <div
+              class="lg:col-span-7 bg-surface-container-lowest rounded-xl shadow-sm p-space-xl flex flex-col justify-between relative overflow-hidden"
+            >
+              <div
+                class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-primary/5 blur-2xl pointer-events-none"
+              ></div>
+              <div class="flex flex-col gap-space-md relative z-10">
+                <div class="flex items-start justify-between gap-space-md">
+                  <div class="flex items-center gap-space-md">
+                    <div
+                      class="w-14 h-14 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shadow-inner"
+                    >
+                      <span class="material-symbols-outlined text-[32px]"
+                        >inventory_2</span
+                      >
+                    </div>
+                    <div class="flex flex-col">
+                      <span
+                        class="font-label-sm text-label-sm uppercase tracking-wider text-secondary"
+                        >Trung Tâm Quản Lý BOH</span
+                      >
+                      <h1
+                        class="font-headline-xl text-headline-xl text-on-surface"
+                      >
+                        Hồ Sơ Tiếp Nhận &amp; Lịch Sử Nhập Kho BOH
+                      </h1>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="grid grid-cols-1 md:grid-cols-2 gap-space-md mt-space-sm bg-surface-container-low p-space-md rounded-xl"
+                >
+                  <div class="flex flex-col gap-0.5">
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider"
+                      >Thủ kho phụ trách</span
+                    >
+                    <span
+                      class="font-title-sm text-title-sm text-on-surface flex items-center gap-1.5"
+                    >
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >person_check</span
+                      >
+                      Vũ Mạnh Dũng&nbsp;</span
+                    >
+                  </div>
+                  <div class="flex flex-col gap-0.5">
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider"
+                      >Giám sát kiểm định</span
+                    >
+                    <span
+                      class="font-title-sm text-title-sm text-on-surface flex items-center gap-1.5"
+                    >
+                      <span
+                        class="material-symbols-outlined text-[16px] text-secondary"
+                        >restaurant</span
+                      >
+                      Bếp Trưởng Lê Hoàng Minh
+                    </span>
+                  </div>
+                  <div class="flex flex-col gap-0.5">
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider"
+                      >Khoảng thời gian đối soát</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-on-surface font-medium flex items-center gap-1.5"
+                    >
+                      <span
+                        class="material-symbols-outlined text-[16px] text-tertiary"
+                        >calendar_today</span
+                      >
+                      01/10/2024 — 31/10/2024
+                    </span>
+                  </div>
+                  <div class="flex flex-col gap-0.5">
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider"
+                      >Vị trí trạm dỡ hàng</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-on-surface font-medium flex items-center gap-1.5"
+                    >
+                      <span
+                        class="material-symbols-outlined text-[16px] text-outline"
+                        >warehouse</span
+                      >
+                      Cửa Tiếp Nhận BOH — Tầng Hầm B1
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex items-center justify-between gap-space-md pt-space-lg mt-space-md relative z-10"
+              >
+                <div class="flex items-center gap-space-sm">
+                  <button
+                    class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md uppercase tracking-wider transition-colors flex items-center gap-1"
+                    type="button"
+                  >
+                    <span class="material-symbols-outlined text-[16px]"
+                      >finance_chip</span
+                    >
+                    Xuất Báo Cáo Kế Toán
+                  </button>
+                  <button
+                    class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md uppercase tracking-wider transition-colors flex items-center gap-1"
+                    type="button"
+                  >
+                    <span class="material-symbols-outlined text-[16px]"
+                      >schedule</span
+                    >
+                    Lịch Tiếp Nhận Ca Tới
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Right Card: Operational Inbound Metrics -->
+            <div
+              class="lg:col-span-5 bg-surface-container-lowest rounded-xl shadow-sm p-space-xl flex flex-col justify-between"
+            >
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-space-xs">
+                  <span
+                    class="material-symbols-outlined text-[20px] text-primary"
+                    >monitoring</span
+                  >
+                  <span
+                    class="font-headline-md text-headline-md text-on-surface"
+                    >Chỉ Số Tiếp Nhận BOH</span
+                  >
+                </div>
+                <span
+                  class="px-space-sm py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase"
+                  >Tháng 10/2024</span
+                >
+              </div>
+              <!-- Ring metrics side by side -->
+              <div class="grid grid-cols-2 gap-space-md my-space-md">
+                <!-- Ring 1 -->
+                <div
+                  class="flex items-center gap-space-md p-space-sm rounded-lg bg-surface-container-low"
+                >
+                  <div
+                    class="relative w-16 h-16 flex-shrink-0 flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-16 h-16 transform -rotate-90"
+                      viewBox="0 0 48 48"
+                    >
+                      <circle
+                        class="text-surface-container"
+                        cx="24"
+                        cy="24"
+                        fill="transparent"
+                        r="20"
+                        stroke="currentColor"
+                        stroke-width="4"
+                      ></circle>
+                      <circle
+                        class="text-primary"
+                        cx="24"
+                        cy="24"
+                        fill="transparent"
+                        r="20"
+                        stroke="currentColor"
+                        stroke-dasharray="125.6"
+                        stroke-dashoffset="0.75"
+                        stroke-linecap="round"
+                        stroke-width="4"
+                      ></circle>
+                    </svg>
+                    <span
+                      class="absolute font-data-mono text-data-mono font-bold text-on-surface"
+                      >99.4%</span
+                    >
+                  </div>
+                  <div class="flex flex-col min-w-0">
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold truncate"
+                      >Đạt Chuẩn QC</span
+                    >
+                    <span
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                      >0 lô hàng trả về</span
+                    >
+                  </div>
+                </div>
+                <!-- Ring 2 -->
+                <div
+                  class="flex items-center gap-space-md p-space-sm rounded-lg bg-surface-container-low"
+                >
+                  <div
+                    class="relative w-16 h-16 flex-shrink-0 flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-16 h-16 transform -rotate-90"
+                      viewBox="0 0 48 48"
+                    >
+                      <circle
+                        class="text-surface-container"
+                        cx="24"
+                        cy="24"
+                        fill="transparent"
+                        r="20"
+                        stroke="currentColor"
+                        stroke-width="4"
+                      ></circle>
+                      <circle
+                        class="text-secondary"
+                        cx="24"
+                        cy="24"
+                        fill="transparent"
+                        r="20"
+                        stroke="currentColor"
+                        stroke-dasharray="125.6"
+                        stroke-dashoffset="2.2"
+                        stroke-linecap="round"
+                        stroke-width="4"
+                      ></circle>
+                    </svg>
+                    <span
+                      class="absolute font-data-mono text-data-mono font-bold text-on-surface"
+                      >98.2%</span
+                    >
+                  </div>
+                  <div class="flex flex-col min-w-0">
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-semibold truncate"
+                      >Đúng Khung Giờ</span
+                    >
+                    <span
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                      >24/25 chuyến chuẩn</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- Progress Bars -->
+              <div class="flex flex-col gap-space-sm pt-space-xs">
+                <div>
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-body-sm text-body-sm text-on-surface"
+                      >Giá trị nhập lũy kế:
+                      <strong class="font-data-mono text-primary"
+                        >286.500.000 đ</strong
+                      ></span
+                    >
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant font-data-mono"
+                      >92% Hạn mức</span
+                    >
+                  </div>
+                  <div
+                    class="w-full h-2 rounded-full bg-surface-container overflow-hidden"
+                  >
+                    <div
+                      class="h-full bg-primary rounded-full"
+                      style="width: 92%"
+                    ></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-body-sm text-body-sm text-on-surface"
+                      >Chuỗi lạnh Cold Chain (-18°C ~ 2°C)</span
+                    >
+                    <span
+                      class="font-label-sm text-label-sm text-secondary font-semibold uppercase"
+                      >100% Đạt Chuẩn</span
+                    >
+                  </div>
+                  <div
+                    class="w-full h-2 rounded-full bg-surface-container overflow-hidden"
+                  >
+                    <div
+                      class="h-full bg-secondary rounded-full"
+                      style="width: 100%"
+                    ></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-body-sm text-body-sm text-on-surface"
+                      >Hao hụt sơ chế kiểm định ban đầu:
+                      <strong class="font-data-mono">0.8%</strong></span
+                    >
+                    <span
+                      class="font-label-sm text-label-sm text-tertiary font-semibold uppercase"
+                      >Tối ưu &lt; 1.5%</span
+                    >
+                  </div>
+                  <div
+                    class="w-full h-2 rounded-full bg-surface-container overflow-hidden"
+                  >
+                    <div
+                      class="h-full bg-tertiary rounded-full"
+                      style="width: 53%"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- BLOCK 2: Lịch Trình Tiếp Nhận Tuần (7-Day Horizontal Schedule Slider) -->
+          <div
+            class="bg-surface-container-lowest rounded-xl shadow-sm p-space-xl flex flex-col gap-space-lg"
+          >
+            <div
+              class="flex flex-wrap items-center justify-between gap-space-md"
+            >
+              <div class="flex items-center gap-space-md">
+                <div
+                  class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >calendar_view_week</span
+                  >
+                </div>
+                <div>
+                  <div>
+                    <h2
+                      class="font-headline-lg text-headline-lg text-on-surface"
+                    >
+                      Lịch Nhập Hàng Trong Ngày
+                    </h2>
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center gap-space-sm">
+                <button
+                  class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface transition-colors"
+                  title="Tuần trước"
+                  type="button"
+                >
+                  <span class="material-symbols-outlined text-[18px]"
+                    >chevron_left</span
+                  >
+                </button>
+                <button
+                  class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface transition-colors"
+                  title="Tuần sau"
+                  type="button"
+                >
+                  <span class="material-symbols-outlined text-[18px]"
+                    >chevron_right</span
+                  >
+                </button>
+                <button
+                  class="px-space-md py-space-xs rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md"
+                  type="button"
+                >
+                  <span class="flex items-center gap-1.5"
+                    ><span class="material-symbols-outlined text-[16px]"
+                      >event_available</span
+                    >Lịch Theo Tuần</span
+                  >
+                </button>
+              </div>
+            </div>
+            <!-- 7 Day Cards Grid -->
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7 gap-space-md"
+            >
+              <!-- Thứ Hai -->
+              <div
+                class="rounded-xl p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-lowest shadow-sm hover:shadow-md transition-all"
+              >
+                <div class="flex items-center justify-between pb-space-xs">
+                  <div>
+                    <span
+                      class="font-title-sm text-title-sm text-on-surface block"
+                      >Thứ Hai</span
+                    >
+                    <span
+                      class="font-data-mono text-data-mono text-on-surface-variant"
+                      >28/10</span
+                    >
+                  </div>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm uppercase font-semibold"
+                    >Đã Nhận</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1 py-1">
+                  <span
+                    class="font-label-sm text-label-sm text-primary font-bold flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[13px]"
+                      >alarm</span
+                    >
+                    08:30 - 10:00
+                  </span>
+                  <span
+                    class="font-body-sm text-body-sm font-semibold text-on-surface"
+                    >Tokyo Fresh Imports</span
+                  >
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant truncate"
+                    >Bò Wagyu A5 25kg</span
+                  >
+                </div>
+              </div>
+              <!-- Thứ Ba (Active / Today) -->
+              <div
+                class="rounded-xl p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-lowest shadow-md relative overflow-hidden"
+              >
+                <div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
+                <div class="flex items-center justify-between pb-space-xs">
+                  <div>
+                    <span
+                      class="font-title-sm text-title-sm text-primary font-bold block"
+                      >Thứ Ba (Hôm nay)</span
+                    >
+                    <span class="font-data-mono text-data-mono text-on-surface"
+                      >29/10</span
+                    >
+                  </div>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase font-bold animate-pulse"
+                    >Đang Tiếp Nhận</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1 py-1">
+                  <span
+                    class="font-label-sm text-label-sm text-primary font-bold flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[13px]"
+                      >local_shipping</span
+                    >
+                    14:00 - 15:30
+                  </span>
+                  <span
+                    class="font-body-sm text-body-sm font-semibold text-on-surface"
+                    >Hải Sản Vân Đồn Fresh</span
+                  >
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant truncate"
+                    >Cá hồi Na Uy 45kg</span
+                  >
+                </div>
+              </div>
+              <!-- Thứ Tư -->
+              <div
+                class="rounded-xl p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-lowest shadow-sm hover:shadow-md transition-all"
+              >
+                <div class="flex items-center justify-between pb-space-xs">
+                  <div>
+                    <span
+                      class="font-title-sm text-title-sm text-on-surface block"
+                      >Thứ Tư</span
+                    >
+                    <span
+                      class="font-data-mono text-data-mono text-on-surface-variant"
+                      >30/10</span
+                    >
+                  </div>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase"
+                    >Dự Kiến</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1 py-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant font-medium flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[13px]"
+                      >schedule</span
+                    >
+                    09:00 - 10:30
+                  </span>
+                  <span
+                    class="font-body-sm text-body-sm font-semibold text-on-surface"
+                    >Gourmet French Direct</span
+                  >
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant truncate"
+                    >Nấm Truffle &amp; Bơ Échiré</span
+                  >
+                </div>
+              </div>
+              <!-- Thứ Năm -->
+              <div
+                class="rounded-xl p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-lowest shadow-sm hover:shadow-md transition-all"
+              >
+                <div class="flex items-center justify-between pb-space-xs">
+                  <div>
+                    <span
+                      class="font-title-sm text-title-sm text-on-surface block"
+                      >Thứ Năm</span
+                    >
+                    <span
+                      class="font-data-mono text-data-mono text-on-surface-variant"
+                      >31/10</span
+                    >
+                  </div>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase"
+                    >Dự Kiến</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1 py-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant font-medium flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[13px]"
+                      >schedule</span
+                    >
+                    10:00 - 11:30
+                  </span>
+                  <span
+                    class="font-body-sm text-body-sm font-semibold text-on-surface"
+                    >Đà Lạt Organic Green</span
+                  >
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant truncate"
+                    >Rau củ Baby &amp; Hoa ăn được</span
+                  >
+                </div>
+              </div>
+              <!-- Thứ Sáu -->
+              <div
+                class="rounded-xl p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-lowest shadow-sm hover:shadow-md transition-all"
+              >
+                <div class="flex items-center justify-between pb-space-xs">
+                  <div>
+                    <span
+                      class="font-title-sm text-title-sm text-on-surface block"
+                      >Thứ Sáu</span
+                    >
+                    <span
+                      class="font-data-mono text-data-mono text-on-surface-variant"
+                      >01/11</span
+                    >
+                  </div>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase"
+                    >Dự Kiến</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1 py-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant font-medium flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[13px]"
+                      >schedule</span
+                    >
+                    08:30 - 10:00
+                  </span>
+                  <span
+                    class="font-body-sm text-body-sm font-semibold text-on-surface"
+                    >Bordeaux Fine Cellars</span
+                  >
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant truncate"
+                    >Rượu vang Grand Cru 24 chai</span
+                  >
+                </div>
+              </div>
+              <!-- Thứ Bảy -->
+              <div
+                class="rounded-xl p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-lowest shadow-sm hover:shadow-md transition-all"
+              >
+                <div class="flex items-center justify-between pb-space-xs">
+                  <div>
+                    <span
+                      class="font-title-sm text-title-sm text-on-surface block"
+                      >Thứ Bảy</span
+                    >
+                    <span
+                      class="font-data-mono text-data-mono text-on-surface-variant"
+                      >02/11</span
+                    >
+                  </div>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase"
+                    >Dự Kiến</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1 py-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant font-medium flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[13px]"
+                      >schedule</span
+                    >
+                    07:30 - 09:00
+                  </span>
+                  <span
+                    class="font-body-sm text-body-sm font-semibold text-on-surface"
+                    >Nha Trang Seafood Express</span
+                  >
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant truncate"
+                    >Tôm hùm bông &amp; Bào ngư</span
+                  >
+                </div>
+                <div
+                  class="pt-space-xs flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm"
+                ></div>
+              </div>
+              <!-- Chủ Nhật -->
+              <div
+                class="rounded-xl p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-low shadow-sm"
+              >
+                <div class="flex items-center justify-between pb-space-xs">
+                  <div>
+                    <span
+                      class="font-title-sm text-title-sm text-on-surface block"
+                      >Chủ Nhật</span
+                    >
+                    <span
+                      class="font-data-mono text-data-mono text-on-surface-variant"
+                      >03/11</span
+                    >
+                  </div>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase"
+                    >Nghỉ Nhập Lớn</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1 py-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant font-medium flex items-center gap-1"
+                  >
+                    <span class="material-symbols-outlined text-[13px]"
+                      >inventory</span
+                    >
+                    Bảo dưỡng kho
+                  </span>
+                  <span
+                    class="font-body-sm text-body-sm font-semibold text-on-surface"
+                    >Khử khuẩn lạnh sâu</span
+                  >
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant truncate"
+                    >Kiểm kê FIFO tuần</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- BLOCK 3: Danh Sách Phiếu Nhập Kho & Hóa Đơn Chi Tiết -->
+          <div
+            class="bg-surface-container-lowest rounded-xl shadow-sm p-space-xl flex flex-col gap-space-lg"
+            id="block-receiving-views"
+          >
+            <!-- Header Section with Title, Segmented Tabs & Create Button -->
+            <div
+              class="flex flex-wrap items-center justify-between gap-space-md pb-space-xs border-b border-surface-container"
+            >
+              <div class="flex flex-col gap-1">
+                <div>
+                  <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                    Lịch Nhập Hàng
+                  </h2>
+                </div>
+              </div>
+              <div class="flex items-center gap-space-md flex-wrap">
+                <!-- Segmented Control View Mode Tabs -->
+                <div
+                  class="inline-flex items-center bg-surface-container-low p-1.5 rounded-xl border border-surface-container shadow-inner"
+                  role="tablist"
+                >
+                  <button
+                    aria-selected="false"
+                    class="flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container/60 font-medium border border-transparent"
+                    id="tab-btn-items"
+                    onclick="switchViewMode('items')"
+                    role="tab"
+                    type="button"
+                  >
+                    <span class="material-symbols-outlined text-[18px]"
+                      >lunch_dining</span
+                    >
+                    <span>Xem theo từng nguyên liệu</span>
+                  </button>
+                  <button
+                    aria-selected="true"
+                    class="flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-surface-container-lowest text-primary font-bold shadow-sm border border-outline-variant/30"
+                    id="tab-btn-orders"
+                    onclick="switchViewMode('orders')"
+                    role="tab"
+                    type="button"
+                  >
+                    <span class="material-symbols-outlined text-[18px]"
+                      >inventory</span
+                    >
+                    <span>Xem theo đơn nhập kho</span>
+                  </button>
+                </div>
+                <button
+                  class="px-space-lg py-space-sm rounded-lg bg-primary text-on-primary hover:bg-primary-container shadow-sm font-label-md text-label-md uppercase tracking-wider flex items-center gap-space-xs transition-all"
+                  type="button"
+                >
+                  <span class="material-symbols-outlined text-[18px]"
+                    >add_circle</span
+                  >
+                  Tạo Phiếu Mới
+                </button>
+              </div>
+            </div>
+            <!-- Search & Filter Controls -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-12 gap-space-md bg-surface-container-low p-space-md rounded-xl items-center"
+            >
+              <div class="md:col-span-4 relative">
+                <span
+                  class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-outline"
+                  >search</span
+                >
+                <input
+                  class="w-full h-9 pl-9 pr-3 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/20"
+                  id="receivingSearchInput"
+                  placeholder="Tìm theo Mã phiếu, SKU, Nhà cung cấp, Tên món..."
+                  type="text"
+                />
+              </div>
+              <div class="md:col-span-3">
+                <select
+                  class="w-full h-9 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none"
+                >
+                  <option>Tất cả nhà cung ứng (14 đối tác)</option>
+                  <option>Tokyo Fresh Imports Co., Ltd</option>
+                  <option>Hải Sản Vân Đồn Fresh</option>
+                  <option>Gourmet French Direct</option>
+                  <option>Bordeaux Fine Cellars</option>
+                </select>
+              </div>
+              <div class="md:col-span-3">
+                <select
+                  class="w-full h-9 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none"
+                >
+                  <option>
+                    Tất cả nhóm nguyên liệu (Thịt, Hải sản, Rượu...)
+                  </option>
+                  <option>Thịt bò Wagyu &amp; Heo Iberico</option>
+                  <option>Hải sản tươi sống cao cấp</option>
+                  <option>Gia vị, Nấm Truffle &amp; Bơ ngoại</option>
+                  <option>Rượu vang &amp; Đồ uống</option>
+                </select>
+              </div>
+              <div class="md:col-span-2">
+                <select
+                  class="w-full h-9 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none"
+                >
+                  <option>Trạng thái QC: Tất cả</option>
+                  <option>Đạt chuẩn 100%</option>
+                  <option>Đang chờ kiểm nghiệm</option>
+                </select>
+              </div>
+            </div>
+            <!-- CONTAINER 1: items-view-table (Bảng chi tiết từng nguyên liệu) -->
+            <div
+              class="w-full flex flex-col gap-space-md hidden"
+              id="items-view-table"
+              style="display: none"
+            >
+              <div
+                class="w-full overflow-x-auto rounded-lg border border-surface-container-low"
+              >
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr
+                      class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider h-10"
+                    >
+                      <th class="px-space-md py-space-xs font-semibold">
+                        Mã Phiếu &amp; Thời Gian
+                      </th>
+                      <th class="px-space-md py-space-xs font-semibold">
+                        Nhà Cung Cấp &amp; Bảo Quản
+                      </th>
+                      <th class="px-space-md py-space-xs font-semibold">
+                        Nguyên Liệu Chính &amp; SKU
+                      </th>
+                      <th
+                        class="px-space-md py-space-xs font-semibold text-right"
+                      >
+                        Khối Lượng / SL
+                      </th>
+                      <th
+                        class="px-space-md py-space-xs font-semibold text-right"
+                      >
+                        Đơn Giá &amp; Thành Tiền
+                      </th>
+
+                      <th
+                        class="px-space-md py-space-xs font-semibold text-center"
+                      >
+                        Hành Động
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody
+                    class="divide-y-0 text-on-surface font-body-md text-body-md"
+                  >
+                    <!-- Item Row 1 -->
+                    <tr class="hover:bg-primary/5 transition-colors group">
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-data-mono text-data-mono font-bold text-primary block"
+                          >#PN-20241028-01</span
+                        >
+                        <span
+                          class="font-data-mono text-label-sm text-on-surface-variant"
+                          >28/10/2024 • 09:15</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-title-sm text-title-sm font-medium text-on-surface block"
+                          >Tokyo Fresh Imports Co.</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <div class="flex items-center gap-space-md">
+                          <div
+                            class="w-12 h-12 rounded-lg bg-surface-container flex-shrink-0 overflow-hidden shadow-sm"
+                          >
+                            <img
+                              alt="Wagyu A5 Ribeye"
+                              class="w-full h-full object-cover"
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpYRBcusHlABpIbCLjD7P94a6NDGXZsCfuh5twLeHq4o8ULWQg_vFYHpVlE_WLUi79IKey-lxkDVIfW-lGVx3MNbr_VXGpQgH7QTmGnzYrStP4qt1cGovWdhY88DWMxPD9d3zFRztLiim82RF4pe8_JitRqTuyeRpF5OPHYapAq1Tm7jG2kGarYOanqkslBKgY9T7j4EHq1c9IklVW_JGbFuhdplFduMivCkgDq8Y"
+                            />
+                          </div>
+                          <div>
+                            <span
+                              class="font-title-sm text-title-sm text-on-surface block font-semibold"
+                              >Bò Wagyu A5 Ribeye Thăn Lưng</span
+                            >
+                            <span
+                              class="font-data-mono text-label-sm text-on-surface-variant"
+                              >SKU: BOH-MEAT-WG-A5</span
+                            >
+                          </div>
+                        </div>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="inline-block px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-data-mono text-data-mono font-bold"
+                        >
+                          +25.0 kg
+                        </span>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="font-data-mono text-title-sm font-bold text-on-surface block"
+                          >112.500.000 đ</span
+                        >
+                      </td>
+
+                      <td class="px-space-md py-space-md text-center">
+                        <button
+                          class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md transition-all shadow-sm"
+                          onclick="
+                            openReceiptModal(
+                              'PN-20241028-01',
+                              'Tokyo Fresh Imports Co., Ltd',
+                              '112.500.000 đ',
+                              'Bò Wagyu A5 Ribeye Thăn Lưng (25.0 kg)',
+                              '28/10/2024 • 09:15',
+                              'Bếp Trưởng Long',
+                              '0314892019',
+                            )
+                          "
+                          type="button"
+                        >
+                          Xem Bill
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Item Row 2 -->
+                    <tr
+                      class="hover:bg-primary/5 transition-colors group bg-surface-container-low/40"
+                    >
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-data-mono text-data-mono font-bold text-primary block"
+                          >#PN-20241026-03</span
+                        >
+                        <span
+                          class="font-data-mono text-label-sm text-on-surface-variant"
+                          >26/10/2024 • 08:20</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-title-sm text-title-sm font-medium text-on-surface block"
+                          >Hải Sản Vân Đồn Fresh</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <div class="flex items-center gap-space-md">
+                          <div
+                            class="w-12 h-12 rounded-lg bg-surface-container flex-shrink-0 overflow-hidden shadow-sm"
+                          >
+                            <img
+                              alt="Salmon fresh"
+                              class="w-full h-full object-cover"
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLzy8zU0MaCX9Hzrh9Ha8Nihn21uJaIifaA3lK2gu-KKUK_B8v2HTW7fU1pGdmdOvNHJmhmPHf8mzvuBontHE39jK02XIjqk7RtXvpCUDt4qZfk1Q2QfburTZlaq-DpVwYxDVs0RDal77NT7OWST9xkg04cbR1_DfHZ7poogstn_hlEIR52Pjn4K0EyjjOJtwTuPpCFOcBtyxO_jG3FJ1I3TQL_gO1xhZcMGmUsm8"
+                            />
+                          </div>
+                          <div>
+                            <span
+                              class="font-title-sm text-title-sm text-on-surface block font-semibold"
+                              >Cá Hồi Tươi Na Uy Nguyên Con</span
+                            >
+                            <span
+                              class="font-data-mono text-label-sm text-on-surface-variant"
+                              >SKU: BOH-SEA-SLM-NW</span
+                            >
+                          </div>
+                        </div>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="inline-block px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-data-mono text-data-mono font-bold"
+                        >
+                          +45.0 kg
+                        </span>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="font-data-mono text-title-sm font-bold text-on-surface block"
+                          >27.000.000 đ</span
+                        >
+                      </td>
+
+                      <td class="px-space-md py-space-md text-center">
+                        <button
+                          class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md transition-all shadow-sm"
+                          onclick="
+                            openReceiptModal(
+                              'PN-20241026-03',
+                              'Hải Sản Vân Đồn Fresh',
+                              '27.000.000 đ',
+                              'Cá Hồi Tươi Na Uy Nguyên Con (45.0 kg)',
+                              '26/10/2024 • 08:20',
+                              'Thủ kho Dũng',
+                              '0108392110',
+                            )
+                          "
+                          type="button"
+                        >
+                          Xem Bill
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Item Row 3 -->
+                    <tr class="hover:bg-primary/5 transition-colors group">
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-data-mono text-data-mono font-bold text-primary block"
+                          >#PN-20241024-02</span
+                        >
+                        <span
+                          class="font-data-mono text-label-sm text-on-surface-variant"
+                          >24/10/2024 • 11:40</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-title-sm text-title-sm font-medium text-on-surface block"
+                          >Gourmet French Direct Ltd</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <div class="flex items-center gap-space-md">
+                          <div
+                            class="w-12 h-12 rounded-lg bg-surface-container flex-shrink-0 overflow-hidden shadow-sm"
+                          >
+                            <img
+                              alt="Truffle and Butter"
+                              class="w-full h-full object-cover"
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtrwEeJl5JofNaW0K2BJQxFObch58M4wyRgYMPI2m-V2dOvXGFG1oAN0l9V-aZOWB5fdHuhUOYXsw_-wqiHycckpK-IN-1LAxXxeLfEq91wXH_tq3C24l8YKEFvYoqefrxX5mPL28bT429K2vNWo-Ag_OSraXXJ2FcXBO9b9-78_7XJDqMMw1OZxe_1kTRW9e9X0wg9KpHInnVlKsq_vze1nDYQWQRwqJJJ6pSqyU"
+                            />
+                          </div>
+                          <div>
+                            <span
+                              class="font-title-sm text-title-sm text-on-surface block font-semibold"
+                              >Nấm Truffle Đen &amp; Bơ Échiré AOP</span
+                            >
+                            <span
+                              class="font-data-mono text-label-sm text-on-surface-variant"
+                              >SKU: BOH-GRM-TRF-02</span
+                            >
+                          </div>
+                        </div>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="inline-block px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-data-mono text-data-mono font-bold"
+                        >
+                          +2.5kg / 30 khối
+                        </span>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="font-data-mono text-title-sm font-bold text-on-surface block"
+                          >103.750.000 đ</span
+                        >
+                      </td>
+
+                      <td class="px-space-md py-space-md text-center">
+                        <button
+                          class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md transition-all shadow-sm"
+                          onclick="
+                            openReceiptModal(
+                              'PN-20241024-02',
+                              'Gourmet French Direct Ltd',
+                              '103.750.000 đ',
+                              'Nấm Truffle Đen Périgord &amp; Bơ Échiré AOP',
+                              '24/10/2024 • 11:40',
+                              'Bếp Trưởng Long',
+                              '0309941824',
+                            )
+                          "
+                          type="button"
+                        >
+                          Xem Bill
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Item Row 4 -->
+                    <tr
+                      class="hover:bg-primary/5 transition-colors group bg-surface-container-low/40"
+                    >
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-data-mono text-data-mono font-bold text-primary block"
+                          >#PN-20241020-01</span
+                        >
+                        <span
+                          class="font-data-mono text-label-sm text-on-surface-variant"
+                          >20/10/2024 • 15:10</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-title-sm text-title-sm font-medium text-on-surface block"
+                          >Bordeaux Fine Cellars VN</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <div class="flex items-center gap-space-md">
+                          <div
+                            class="w-12 h-12 rounded-lg bg-surface-container flex-shrink-0 overflow-hidden shadow-sm"
+                          >
+                            <img
+                              alt="Margaux Grand Cru"
+                              class="w-full h-full object-cover"
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuABwbiQUC3K9DMuswovQsocs9Tttb58p6QfzBJLdcBAS4gQJC0gIEvHbwpm8audzpb2deCG0Kzw57y164kIaTeXc3x7ukmVWmGDPvVhEzCgBPAA3U_vzxn7cj-9wUyJNzfSrZrQjWY0LdUAK1YNOswp0VWtYkCzXR9CnTUU9MtTg36hOsqLIMdQLdLonn1UmkJVk7oIKBN6tXcMQVSwzj43y-D6OqOshyHAURiZc8Y"
+                            />
+                          </div>
+                          <div>
+                            <span
+                              class="font-title-sm text-title-sm text-on-surface block font-semibold"
+                              >Château Margaux Grand Cru 2015</span
+                            >
+                            <span
+                              class="font-data-mono text-label-sm text-on-surface-variant"
+                              >SKU: BOH-CELLAR-MG-15</span
+                            >
+                          </div>
+                        </div>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="inline-block px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-data-mono text-data-mono font-bold"
+                        >
+                          +12 chai
+                        </span>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="font-data-mono text-title-sm font-bold text-on-surface block"
+                          >43.250.000 đ</span
+                        >
+                      </td>
+
+                      <td class="px-space-md py-space-md text-center">
+                        <button
+                          class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md transition-all shadow-sm"
+                          onclick="
+                            openReceiptModal(
+                              'PN-20241020-01',
+                              'Bordeaux Fine Cellars VN',
+                              '43.250.000 đ',
+                              'Château Margaux Grand Cru 2015 (12 chai)',
+                              '20/10/2024 • 15:10',
+                              'Sommelier Tuấn',
+                              '0107294829',
+                            )
+                          "
+                          type="button"
+                        >
+                          Xem Bill
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <!-- CONTAINER 2: orders-view-table (Bảng danh sách đơn nhập kho) -->
+            <div
+              class="w-full flex-col gap-space-md"
+              id="orders-view-table"
+              style="display: flex"
+            >
+              <div
+                class="w-full overflow-x-auto rounded-lg border border-surface-container-low"
+              >
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr
+                      class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider h-10"
+                    >
+                      <th class="px-space-md py-space-xs font-semibold">
+                        Mã Đơn / Phiếu
+                      </th>
+                      <th class="px-space-md py-space-xs font-semibold">
+                        Nhà Cung Cấp &amp; Lưu Trữ
+                      </th>
+                      <th class="px-space-md py-space-xs font-semibold">
+                        Thời Gian Giao Nhận
+                      </th>
+                      <th
+                        class="px-space-md py-space-xs font-semibold text-center"
+                      >
+                        Số Loại Mặt Hàng
+                      </th>
+                      <th
+                        class="px-space-md py-space-xs font-semibold text-right"
+                      >
+                        Tổng Giá Trị (VAT)
+                      </th>
+
+                      <th
+                        class="px-space-md py-space-xs font-semibold text-center"
+                      >
+                        Hành Động
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody
+                    class="divide-y-0 text-on-surface font-body-md text-body-md"
+                  >
+                    <!-- Order Row 1 -->
+                    <tr class="hover:bg-primary/5 transition-colors group">
+                      <td class="px-space-md py-space-md">
+                        <div class="flex items-center gap-2">
+                          <span
+                            class="material-symbols-outlined text-[18px] text-primary"
+                            >description</span
+                          >
+                          <span
+                            class="font-data-mono text-data-mono font-bold text-primary"
+                            >#PN-20241028-01</span
+                          >
+                        </div>
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-title-sm text-title-sm font-semibold text-on-surface block"
+                          >Tokyo Fresh Imports Co., Ltd</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-data-mono text-body-sm font-medium text-on-surface block"
+                          >28/10/2024</span
+                        >
+                        <span
+                          class="font-data-mono text-label-sm text-on-surface-variant"
+                          >09:15 AM&nbsp;</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md text-center">
+                        <span
+                          class="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-surface-container font-data-mono text-label-md font-bold text-on-surface"
+                        >
+                          3 mặt hàng
+                        </span>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="font-data-mono text-title-sm font-bold text-primary block"
+                          >112.500.000 đ</span
+                        >
+                      </td>
+
+                      <td class="px-space-md py-space-md text-center">
+                        <button
+                          class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider transition-all shadow-sm flex items-center gap-1 mx-auto"
+                          onclick="openOrderDetailModal('PN-20241028-01')"
+                          type="button"
+                        >
+                          <span class="material-symbols-outlined text-[16px]"
+                            >visibility</span
+                          >
+                          Xem Chi Tiết Đơn
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Order Row 2 -->
+                    <tr
+                      class="hover:bg-primary/5 transition-colors group bg-surface-container-low/40"
+                    >
+                      <td class="px-space-md py-space-md">
+                        <div class="flex items-center gap-2">
+                          <span
+                            class="material-symbols-outlined text-[18px] text-primary"
+                            >description</span
+                          >
+                          <span
+                            class="font-data-mono text-data-mono font-bold text-primary"
+                            >#PN-20241026-03</span
+                          >
+                        </div>
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-title-sm text-title-sm font-semibold text-on-surface block"
+                          >Hải Sản Vân Đồn Fresh</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-data-mono text-body-sm font-medium text-on-surface block"
+                          >26/10/2024</span
+                        >
+                        <span
+                          class="font-data-mono text-label-sm text-on-surface-variant"
+                          >08:20 AM</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md text-center">
+                        <span
+                          class="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-surface-container font-data-mono text-label-md font-bold text-on-surface"
+                        >
+                          2 mặt hàng
+                        </span>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="font-data-mono text-title-sm font-bold text-primary block"
+                          >27.000.000 đ</span
+                        >
+                      </td>
+
+                      <td class="px-space-md py-space-md text-center">
+                        <button
+                          class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider transition-all shadow-sm flex items-center gap-1 mx-auto"
+                          onclick="openOrderDetailModal('PN-20241026-03')"
+                          type="button"
+                        >
+                          <span class="material-symbols-outlined text-[16px]"
+                            >visibility</span
+                          >
+                          Xem Chi Tiết Đơn
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Order Row 3 -->
+                    <tr class="hover:bg-primary/5 transition-colors group">
+                      <td class="px-space-md py-space-md">
+                        <div class="flex items-center gap-2">
+                          <span
+                            class="material-symbols-outlined text-[18px] text-primary"
+                            >description</span
+                          >
+                          <span
+                            class="font-data-mono text-data-mono font-bold text-primary"
+                            >#PN-20241024-02</span
+                          >
+                        </div>
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-title-sm text-title-sm font-semibold text-on-surface block"
+                          >Gourmet French Direct Ltd</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-data-mono text-body-sm font-medium text-on-surface block"
+                          >24/10/2024</span
+                        >
+                        <span
+                          class="font-data-mono text-label-sm text-on-surface-variant"
+                          >11:40 AM&nbsp;</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md text-center">
+                        <span
+                          class="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-surface-container font-data-mono text-label-md font-bold text-on-surface"
+                        >
+                          4 mặt hàng
+                        </span>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="font-data-mono text-title-sm font-bold text-primary block"
+                          >103.750.000 đ</span
+                        >
+                      </td>
+
+                      <td class="px-space-md py-space-md text-center">
+                        <button
+                          class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider transition-all shadow-sm flex items-center gap-1 mx-auto"
+                          onclick="openOrderDetailModal('PN-20241024-02')"
+                          type="button"
+                        >
+                          <span class="material-symbols-outlined text-[16px]"
+                            >visibility</span
+                          >
+                          Xem Chi Tiết Đơn
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Order Row 4 -->
+                    <tr
+                      class="hover:bg-primary/5 transition-colors group bg-surface-container-low/40"
+                    >
+                      <td class="px-space-md py-space-md">
+                        <div class="flex items-center gap-2">
+                          <span
+                            class="material-symbols-outlined text-[18px] text-primary"
+                            >description</span
+                          >
+                          <span
+                            class="font-data-mono text-data-mono font-bold text-primary"
+                            >#PN-20241020-01</span
+                          >
+                        </div>
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-title-sm text-title-sm font-semibold text-on-surface block"
+                          >Bordeaux Fine Cellars VN</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md">
+                        <span
+                          class="font-data-mono text-body-sm font-medium text-on-surface block"
+                          >20/10/2024</span
+                        >
+                        <span
+                          class="font-data-mono text-label-sm text-on-surface-variant"
+                          >15:10 PM</span
+                        >
+                      </td>
+                      <td class="px-space-md py-space-md text-center">
+                        <span
+                          class="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-surface-container font-data-mono text-label-md font-bold text-on-surface"
+                        >
+                          2 mặt hàng
+                        </span>
+                      </td>
+                      <td class="px-space-md py-space-md text-right">
+                        <span
+                          class="font-data-mono text-title-sm font-bold text-primary block"
+                          >43.250.000 đ</span
+                        >
+                      </td>
+
+                      <td class="px-space-md py-space-md text-center">
+                        <button
+                          class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider transition-all shadow-sm flex items-center gap-1 mx-auto"
+                          onclick="openOrderDetailModal('PN-20241020-01')"
+                          type="button"
+                        >
+                          <span class="material-symbols-outlined text-[16px]"
+                            >visibility</span
+                          >
+                          Xem Chi Tiết Đơn
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <!-- Pagination & Stats Bar -->
+            <div
+              class="flex items-center justify-between pt-space-xs text-on-surface-variant font-body-sm text-body-sm"
+            >
+              <div class="flex items-center gap-1">
+                <button
+                  class="w-8 h-8 rounded bg-surface-container-high text-on-surface flex items-center justify-center font-bold"
+                  type="button"
+                >
+                  1
+                </button>
+                <button
+                  class="w-8 h-8 rounded hover:bg-surface-container text-on-surface-variant flex items-center justify-center"
+                  type="button"
+                >
+                  2
+                </button>
+                <button
+                  class="w-8 h-8 rounded hover:bg-surface-container text-on-surface-variant flex items-center justify-center"
+                  type="button"
+                >
+                  3
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- BLOCK 4: Tiêu Chuẩn Kiểm Định Chuỗi Lạnh & Quy Chuẩn HACCP -->
+          <!-- BLOCK 5: Lịch Sử Đối Soát Công Nợ & Thanh Toán Nhà Cung Ứng -->
+        </div>
+        <!-- POPUP MODAL: Interactive Full Inbound Order Detail (Chế độ xem theo đơn) -->
+        <div
+          class="fixed inset-0 z-50 flex items-center justify-center p-space-md bg-inverse-surface/40 backdrop-blur-sm transition-opacity duration-200 hidden"
+          id="order-detail-modal"
+        >
+          <div
+            class="w-full max-w-4xl bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden flex flex-col transform transition-all max-h-[90vh]"
+          >
+            <!-- Modal Header -->
+            <div
+              class="px-space-xl py-space-lg bg-surface-container-low flex items-center justify-between border-b border-surface-container"
+            >
+              <div class="flex items-center gap-space-sm">
+                <div
+                  class="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-inner"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >local_shipping</span
+                  >
+                </div>
+                <div class="flex flex-col">
+                  <div class="flex items-center gap-2">
+                    <h3
+                      class="font-headline-md text-headline-md text-on-surface"
+                    >
+                      Hồ Sơ Toàn Diện Đơn Nhập Kho BOH
+                    </h3>
+                    <span
+                      class="font-data-mono text-data-mono text-primary font-bold px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed"
+                      id="od-orderCode"
+                      >#PN-20241020-01</span
+                    >
+                  </div>
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant"
+                    id="od-supplierSummary"
+                    >Bordeaux Fine Cellars VN — 20/10/2024 • 15:10 PM</span
+                  >
+                </div>
+              </div>
+              <button
+                class="w-8 h-8 rounded-full hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant transition-colors"
+                onclick="closeOrderDetailModal()"
+                title="Đóng modal"
+                type="button"
+              >
+                <span class="material-symbols-outlined text-[20px]">close</span>
+              </button>
+            </div>
+            <!-- Modal Scrollable Content -->
+            <div
+              class="p-space-xl flex flex-col gap-space-lg overflow-y-auto max-h-[75vh]"
+            >
+              <!-- Order Meta Cards Grid -->
+              <div
+                class="grid grid-cols-1 md:grid-cols-4 gap-space-md bg-surface-container-low p-space-md rounded-xl"
+              >
+                <div class="flex flex-col gap-0.5">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant"
+                    >Nhà Cung Ứng</span
+                  >
+                  <strong
+                    class="font-title-sm text-title-sm text-on-surface truncate"
+                    id="od-supplierName"
+                    >Bordeaux Fine Cellars VN</strong
+                  >
+                  <span
+                    class="font-data-mono text-label-sm text-outline"
+                    id="od-taxCode"
+                    >MST: 0107294829</span
+                  >
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant"
+                    >Thời Gian &amp; Cửa Tiếp Nhận</span
+                  >
+                  <span
+                    class="font-data-mono text-body-sm font-semibold text-on-surface"
+                    id="od-timestamp"
+                    >20/10/2024 • 15:10 PM</span
+                  >
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant"
+                    >Thủ Kho / QC Kiểm Duyệt</span
+                  >
+                  <span
+                    class="font-title-sm text-title-sm text-on-surface"
+                    id="od-inspector"
+                    >Sommelier Tuấn</span
+                  >
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant"
+                    >Tổng Thanh Toán Đơn</span
+                  >
+                  <span
+                    class="font-data-mono text-headline-md font-bold text-primary"
+                    id="od-totalAmount"
+                    >43.250.000 đ</span
+                  >
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant"
+                    >Bao gồm 8% Thuế VAT</span
+                  >
+                </div>
+              </div>
+              <!-- Items Table in Order Detail -->
+              <div class="flex flex-col gap-space-sm">
+                <div class="flex items-center justify-between">
+                  <h4
+                    class="font-headline-md text-[18px] text-on-surface font-semibold flex items-center gap-2"
+                  >
+                    <span
+                      class="material-symbols-outlined text-primary text-[20px]"
+                      >view_list</span
+                    >
+                    Danh Sách Món / Nguyên Liệu Nhập Trong Đơn Này
+                  </h4>
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container font-data-mono text-label-sm text-on-surface-variant"
+                    id="od-itemCountBadge"
+                    >1 Mặt Hàng</span
+                  >
+                </div>
+                <div
+                  class="border border-surface-container rounded-xl overflow-hidden"
+                >
+                  <table
+                    class="w-full text-left font-body-sm text-body-sm border-collapse"
+                  >
+                    <thead
+                      class="bg-surface-container font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant"
+                    >
+                      <tr>
+                        <th class="px-4 py-2.5">Nguyên Liệu &amp; Hình Ảnh</th>
+                        <th class="px-4 py-2.5">Mã Lô &amp; HSD</th>
+                        <th class="px-4 py-2.5 text-right">SL / Cân Nặng</th>
+                        <th class="px-4 py-2.5 text-right">Đơn Giá</th>
+                        <th class="px-4 py-2.5 text-right">Thành Tiền</th>
+                        <th class="px-4 py-2.5 text-center">Bảo Quản BOH</th>
+                      </tr>
+                    </thead>
+                    <tbody
+                      class="divide-y divide-surface-container"
+                      id="od-itemsListBody"
+                    >
+                      <tr class="hover:bg-primary/5 transition-colors">
+                        <td class="px-4 py-3">
+                          <div class="flex items-center gap-3">
+                            <img
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuABwbiQUC3K9DMuswovQsocs9Tttb58p6QfzBJLdcBAS4gQJC0gIEvHbwpm8audzpb2deCG0Kzw57y164kIaTeXc3x7ukmVWmGDPvVhEzCgBPAA3U_vzxn7cj-9wUyJNzfSrZrQjWY0LdUAK1YNOswp0VWtYkCzXR9CnTUU9MtTg36hOsqLIMdQLdLonn1UmkJVk7oIKBN6tXcMQVSwzj43y-D6OqOshyHAURiZc8Y"
+                              class="w-10 h-10 rounded-lg object-cover flex-shrink-0 shadow-sm"
+                              alt="Château Margaux Grand Cru Classé 2015"
+                            />
+                            <div>
+                              <span
+                                class="font-title-sm text-on-surface block font-semibold"
+                                >Château Margaux Grand Cru Classé 2015</span
+                              ><span
+                                class="font-data-mono text-label-sm text-outline"
+                                >BOH-CELLAR-MG-15</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                        <td
+                          class="px-4 py-3 font-data-mono text-on-surface-variant text-label-md"
+                        >
+                          BATCH-BD20-01 (Vang cao cấp)
+                        </td>
+                        <td
+                          class="px-4 py-3 text-right font-data-mono font-bold text-on-surface"
+                        >
+                          12 chai
+                        </td>
+                        <td
+                          class="px-4 py-3 text-right font-data-mono text-on-surface-variant"
+                        >
+                          3.604.166 đ
+                        </td>
+                        <td
+                          class="px-4 py-3 text-right font-data-mono font-bold text-primary"
+                        >
+                          43.250.000 đ
+                        </td>
+                        <td class="px-4 py-3 text-center">
+                          <span
+                            class="inline-block px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-secondary"
+                            >Hầm Vang Đỏ 14°C</span
+                          >
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <!-- Delivery & Cold Chain Audit Note -->
+              <div
+                class="p-space-md rounded-xl bg-surface-container-high/40 flex flex-wrap items-center justify-between gap-space-md"
+              >
+                <div class="flex items-center gap-space-sm">
+                  <span
+                    class="material-symbols-outlined text-[24px] text-secondary"
+                    >thermostat</span
+                  >
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-sm text-label-sm uppercase font-bold text-on-surface"
+                      >Nhiệt độ thùng hàng bàn giao: -19.4°C</span
+                    >
+                    <span
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                      >Chuỗi cung ứng lạnh xuyên suốt, kiểm tra bọc chân không
+                      đạt chuẩn 100%</span
+                    >
+                  </div>
+                </div>
+                <div class="flex items-center gap-space-sm">
+                  <button
+                    class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all flex items-center gap-1"
+                    onclick="window.print()"
+                    type="button"
+                  >
+                    <span class="material-symbols-outlined text-[16px]"
+                      >print</span
+                    >
+                    In Phiếu Đơn
+                  </button>
+                  <button
+                    class="px-space-lg py-space-xs rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider transition-all"
+                    onclick="closeOrderDetailModal()"
+                    type="button"
+                  >
+                    Đóng
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <script>
+          // Data Store for Detailed Inbound Orders
+          var orderDatabase = {
+            "PN-20241028-01": {
+              code: "PN-20241028-01",
+              supplier: "Tokyo Fresh Imports Co., Ltd",
+              taxCode: "0314892019",
+              timestamp: "28/10/2024 • 09:15 AM",
+              inspector: "Bếp Trưởng Long",
+              total: "112.500.000 đ",
+              items: [
+                {
+                  name: "Bò Wagyu A5 Ribeye Thăn Lưng (Kagoshima)",
+                  sku: "BOH-MEAT-WG-A5",
+                  batch: "BATCH-TK28-01 (HSD: 15/03/2025)",
+                  qty: "20.00 kg",
+                  unitPrice: "4.500.000 đ",
+                  subtotal: "90.000.000 đ",
+                  storage: "Kho Lạnh Đông -18°C",
+                  img: "https://lh3.googleusercontent.com/aida-public/AB6AXuCpYRBcusHlABpIbCLjD7P94a6NDGXZsCfuh5twLeHq4o8ULWQg_vFYHpVlE_WLUi79IKey-lxkDVIfW-lGVx3MNbr_VXGpQgH7QTmGnzYrStP4qt1cGovWdhY88DWMxPD9d3zFRztLiim82RF4pe8_JitRqTuyeRpF5OPHYapAq1Tm7jG2kGarYOanqkslBKgY9T7j4EHq1c9IklVW_JGbFuhdplFduMivCkgDq8Y",
+                },
+                {
+                  name: "Bò Wagyu A5 Tenderloin Thăn Nội",
+                  sku: "BOH-MEAT-WG-TD",
+                  batch: "BATCH-TK28-02 (HSD: 15/03/2025)",
+                  qty: "5.00 kg",
+                  unitPrice: "4.500.000 đ",
+                  subtotal: "22.500.000 đ",
+                  storage: "Kho Lạnh Đông -18°C",
+                  img: "https://lh3.googleusercontent.com/aida-public/AB6AXuCpYRBcusHlABpIbCLjD7P94a6NDGXZsCfuh5twLeHq4o8ULWQg_vFYHpVlE_WLUi79IKey-lxkDVIfW-lGVx3MNbr_VXGpQgH7QTmGnzYrStP4qt1cGovWdhY88DWMxPD9d3zFRztLiim82RF4pe8_JitRqTuyeRpF5OPHYapAq1Tm7jG2kGarYOanqkslBKgY9T7j4EHq1c9IklVW_JGbFuhdplFduMivCkgDq8Y",
+                },
+              ],
+            },
+            "PN-20241026-03": {
+              code: "PN-20241026-03",
+              supplier: "Hải Sản Vân Đồn Fresh",
+              taxCode: "0108392110",
+              timestamp: "26/10/2024 • 08:20 AM",
+              inspector: "Thủ kho Dũng",
+              total: "27.000.000 đ",
+              items: [
+                {
+                  name: "Cá Hồi Tươi Na Uy Nguyên Con",
+                  sku: "BOH-SEA-SLM-NW",
+                  batch: "BATCH-VD26-A (HSD: 02/11/2024)",
+                  qty: "45.00 kg",
+                  unitPrice: "600.000 đ",
+                  subtotal: "27.000.000 đ",
+                  storage: "Thùng Đá Mát 0°C",
+                  img: "https://lh3.googleusercontent.com/aida-public/AB6AXuDLzy8zU0MaCX9Hzrh9Ha8Nihn21uJaIifaA3lK2gu-KKUK_B8v2HTW7fU1pGdmdOvNHJmhmPHf8mzvuBontHE39jK02XIjqk7RtXvpCUDt4qZfk1Q2QfburTZlaq-DpVwYxDVs0RDal77NT7OWST9xkg04cbR1_DfHZ7poogstn_hlEIR52Pjn4K0EyjjOJtwTuPpCFOcBtyxO_jG3FJ1I3TQL_gO1xhZcMGmUsm8",
+                },
+              ],
+            },
+            "PN-20241024-02": {
+              code: "PN-20241024-02",
+              supplier: "Gourmet French Direct Ltd",
+              taxCode: "0309941824",
+              timestamp: "24/10/2024 • 11:40 AM",
+              inspector: "Bếp Trưởng Long",
+              total: "103.750.000 đ",
+              items: [
+                {
+                  name: "Nấm Truffle Đen Périgord Tươi Loại 1",
+                  sku: "BOH-GRM-TRF-01",
+                  batch: "BATCH-GF24-TR (HSD: 08/11/2024)",
+                  qty: "2.50 kg",
+                  unitPrice: "35.500.000 đ",
+                  subtotal: "88.750.000 đ",
+                  storage: "Hộc Khử Ẩm 2°C",
+                  img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBtrwEeJl5JofNaW0K2BJQxFObch58M4wyRgYMPI2m-V2dOvXGFG1oAN0l9V-aZOWB5fdHuhUOYXsw_-wqiHycckpK-IN-1LAxXxeLfEq91wXH_tq3C24l8YKEFvYoqefrxX5mPL28bT429K2vNWo-Ag_OSraXXJ2FcXBO9b9-78_7XJDqMMw1OZxe_1kTRW9e9X0wg9KpHInnVlKsq_vze1nDYQWQRwqJJJ6pSqyU",
+                },
+                {
+                  name: "Bơ Pháp Échiré AOP Demi-Sel 250g",
+                  sku: "BOH-GRM-ECH-02",
+                  batch: "BATCH-GF24-BT (HSD: 30/12/2024)",
+                  qty: "30 khối",
+                  unitPrice: "500.000 đ",
+                  subtotal: "15.000.000 đ",
+                  storage: "Kho Mát Bánh 4°C",
+                  img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBtrwEeJl5JofNaW0K2BJQxFObch58M4wyRgYMPI2m-V2dOvXGFG1oAN0l9V-aZOWB5fdHuhUOYXsw_-wqiHycckpK-IN-1LAxXxeLfEq91wXH_tq3C24l8YKEFvYoqefrxX5mPL28bT429K2vNWo-Ag_OSraXXJ2FcXBO9b9-78_7XJDqMMw1OZxe_1kTRW9e9X0wg9KpHInnVlKsq_vze1nDYQWQRwqJJJ6pSqyU",
+                },
+              ],
+            },
+            "PN-20241020-01": {
+              code: "PN-20241020-01",
+              supplier: "Bordeaux Fine Cellars VN",
+              taxCode: "0107294829",
+              timestamp: "20/10/2024 • 15:10 PM",
+              inspector: "Sommelier Tuấn",
+              total: "43.250.000 đ",
+              items: [
+                {
+                  name: "Château Margaux Grand Cru Classé 2015",
+                  sku: "BOH-CELLAR-MG-15",
+                  batch: "BATCH-BD20-01 (Vang cao cấp)",
+                  qty: "12 chai",
+                  unitPrice: "3.604.166 đ",
+                  subtotal: "43.250.000 đ",
+                  storage: "Hầm Vang Đỏ 14°C",
+                  img: "https://lh3.googleusercontent.com/aida-public/AB6AXuABwbiQUC3K9DMuswovQsocs9Tttb58p6QfzBJLdcBAS4gQJC0gIEvHbwpm8audzpb2deCG0Kzw57y164kIaTeXc3x7ukmVWmGDPvVhEzCgBPAA3U_vzxn7cj-9wUyJNzfSrZrQjWY0LdUAK1YNOswp0VWtYkCzXR9CnTUU9MtTg36hOsqLIMdQLdLonn1UmkJVk7oIKBN6tXcMQVSwzj43y-D6OqOshyHAURiZc8Y",
+                },
+              ],
+            },
+          };
+
+          // Switch View Mode function
+          window.switchViewMode = function (mode) {
+            var itemsView = document.getElementById("items-view-table");
+            var ordersView = document.getElementById("orders-view-table");
+            var btnItems = document.getElementById("tab-btn-items");
+            var btnOrders = document.getElementById("tab-btn-orders");
+            var summary = document.getElementById("view-results-summary");
+
+            if (mode === "items") {
+              if (itemsView) {
+                itemsView.classList.remove("hidden");
+                itemsView.style.display = "flex";
+              }
+              if (ordersView) {
+                ordersView.classList.add("hidden");
+                ordersView.style.display = "none";
+              }
+
+              // Active styling on items tab
+              if (btnItems) {
+                btnItems.className =
+                  "flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-surface-container-lowest text-primary font-bold shadow-sm border border-outline-variant/30";
+                btnItems.setAttribute("aria-selected", "true");
+              }
+              if (btnOrders) {
+                btnOrders.className =
+                  "flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container/60 font-medium border border-transparent";
+                btnOrders.setAttribute("aria-selected", "false");
+              }
+              if (summary)
+                summary.innerText =
+                  "Hiển thị 4 nguyên liệu trong tổng số 28 mục ghi nhận tháng 10/2024";
+            } else {
+              if (itemsView) {
+                itemsView.classList.add("hidden");
+                itemsView.style.display = "none";
+              }
+              if (ordersView) {
+                ordersView.classList.remove("hidden");
+                ordersView.style.display = "flex";
+              }
+
+              // Active styling on orders tab
+              if (btnOrders) {
+                btnOrders.className =
+                  "flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all bg-surface-container-lowest text-primary font-bold shadow-sm border border-outline-variant/30";
+                btnOrders.setAttribute("aria-selected", "true");
+              }
+              if (btnItems) {
+                btnItems.className =
+                  "flex items-center gap-2 px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container/60 font-medium border border-transparent";
+                btnItems.setAttribute("aria-selected", "false");
+              }
+              if (summary)
+                summary.innerText =
+                  "Hiển thị 4 đơn nhập kho trong tổng số 16 chuyến giao tháng 10/2024";
+            }
+          };
+
+          // Open Inbound Order Detail Modal
+          window.openOrderDetailModal = function (orderId) {
+            var data = orderDatabase[orderId];
+            if (!data) return;
+
+            var elCode = document.getElementById("od-orderCode");
+            var elSuppSum = document.getElementById("od-supplierSummary");
+            var elSuppName = document.getElementById("od-supplierName");
+            var elTax = document.getElementById("od-taxCode");
+            var elTime = document.getElementById("od-timestamp");
+            var elInsp = document.getElementById("od-inspector");
+            var elTotal = document.getElementById("od-totalAmount");
+            var elBadge = document.getElementById("od-itemCountBadge");
+
+            if (elCode) elCode.innerText = "#" + data.code;
+            if (elSuppSum)
+              elSuppSum.innerText = data.supplier + " — " + data.timestamp;
+            if (elSuppName) elSuppName.innerText = data.supplier;
+            if (elTax) elTax.innerText = "MST: " + data.taxCode;
+            if (elTime) elTime.innerText = data.timestamp;
+            if (elInsp) elInsp.innerText = data.inspector;
+            if (elTotal) elTotal.innerText = data.total;
+            if (elBadge) elBadge.innerText = data.items.length + " Mặt Hàng";
+
+            var tbody = document.getElementById("od-itemsListBody");
+            if (tbody) {
+              tbody.innerHTML = "";
+              data.items.forEach(function (item) {
+                var tr = document.createElement("tr");
+                tr.className = "hover:bg-primary/5 transition-colors";
+                tr.innerHTML =
+                  '<td class="px-4 py-3"><div class="flex items-center gap-3"><img src="' +
+                  item.img +
+                  '" class="w-10 h-10 rounded-lg object-cover flex-shrink-0 shadow-sm" alt="' +
+                  item.name +
+                  '"><div><span class="font-title-sm text-on-surface block font-semibold">' +
+                  item.name +
+                  '</span><span class="font-data-mono text-label-sm text-outline">' +
+                  item.sku +
+                  "</span></div></div></td>" +
+                  '<td class="px-4 py-3 font-data-mono text-on-surface-variant text-label-md">' +
+                  item.batch +
+                  "</td>" +
+                  '<td class="px-4 py-3 text-right font-data-mono font-bold text-on-surface">' +
+                  item.qty +
+                  "</td>" +
+                  '<td class="px-4 py-3 text-right font-data-mono text-on-surface-variant">' +
+                  item.unitPrice +
+                  "</td>" +
+                  '<td class="px-4 py-3 text-right font-data-mono font-bold text-primary">' +
+                  item.subtotal +
+                  "</td>" +
+                  '<td class="px-4 py-3 text-center"><span class="inline-block px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-secondary">' +
+                  item.storage +
+                  "</span></td>";
+                tbody.appendChild(tr);
+              });
+            }
+
+            var modal = document.getElementById("order-detail-modal");
+            if (modal) {
+              modal.classList.remove("hidden");
+            }
+          };
+
+          window.closeOrderDetailModal = function () {
+            var modal = document.getElementById("order-detail-modal");
+            if (modal) {
+              modal.classList.add("hidden");
+            }
+          };
+
+          // Setup click backdrop and Escape key listener
+          document.addEventListener("DOMContentLoaded", function () {
+            var odModal = document.getElementById("order-detail-modal");
+            if (odModal) {
+              odModal.addEventListener("click", function (e) {
+                if (e.target === this) {
+                  closeOrderDetailModal();
+                }
+              });
+            }
+
+            var rcModal = document.getElementById("receiptModal");
+            if (rcModal) {
+              rcModal.addEventListener("click", function (e) {
+                if (e.target === this) {
+                  closeReceiptModal();
+                }
+              });
+            }
+
+            document.addEventListener("keydown", function (e) {
+              if (e.key === "Escape") {
+                closeOrderDetailModal();
+                closeReceiptModal();
+              }
+            });
+          });
+        </script>
+        <div
+          class="fixed inset-0 z-50 flex items-center justify-center p-space-md bg-inverse-surface/40 backdrop-blur-sm transition-opacity duration-200 hidden"
+          id="receiptModal"
+        >
+          <div
+            class="w-full max-w-2xl bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden flex flex-col transform transition-all"
+          >
+            <!-- Modal Header -->
+            <div
+              class="px-space-xl py-space-lg bg-surface-container-low flex items-center justify-between"
+            >
+              <div class="flex items-center gap-space-sm">
+                <div
+                  class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-[18px]"
+                    >receipt_long</span
+                  >
+                </div>
+                <div>
+                  <h3 class="font-headline-md text-headline-md text-on-surface">
+                    Chứng Từ Nhập Kho &amp; Hóa Đơn Tài Chính Đỏ
+                  </h3>
+                  <span
+                    class="font-data-mono text-data-mono text-primary font-bold"
+                    id="modalCode"
+                    >#PN-20241028-01</span
+                  >
+                </div>
+              </div>
+              <button
+                class="w-8 h-8 rounded-full hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant transition-colors"
+                onclick="closeReceiptModal()"
+                title="Đóng modal"
+                type="button"
+              >
+                <span class="material-symbols-outlined text-[20px]">close</span>
+              </button>
+            </div>
+            <!-- Modal Body (Official Receipt Content) -->
+            <div
+              class="p-space-xl flex flex-col gap-space-md max-h-[75vh] overflow-y-auto"
+            >
+              <div class="flex justify-between items-start pb-space-md">
+                <div>
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block"
+                    >Đơn Vị Nhận Hàng</span
+                  >
+                  <h4
+                    class="font-title-sm text-title-sm text-on-surface font-bold"
+                  >
+                    NHÀ HÀNG FINE DINING LA CÉLESTE
+                  </h4>
+
+                  <p
+                    class="font-data-mono text-data-mono text-on-surface-variant"
+                  >
+                    MST: 0102948190-001
+                  </p>
+                </div>
+                <div class="text-right">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block"
+                    >Thời Gian Tiếp Nhận</span
+                  >
+                  <span
+                    class="font-data-mono text-data-mono text-on-surface font-semibold block"
+                    id="modalTimestamp"
+                    >28/10/2024 • 09:15</span
+                  >
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-1"
+              >
+                <div class="flex justify-between">
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant"
+                    >Nhà Cung Cấp Hàng Hóa:</span
+                  >
+                  <strong
+                    class="font-body-sm text-body-sm text-on-surface"
+                    id="modalSupplier"
+                    >Tokyo Fresh Imports Co., Ltd</strong
+                  >
+                </div>
+                <div class="flex justify-between">
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant"
+                    >Mã Số Thuế NCC:</span
+                  >
+                  <span
+                    class="font-data-mono text-data-mono text-on-surface"
+                    id="modalTaxCode"
+                    >0314892019</span
+                  >
+                </div>
+                <div class="flex justify-between">
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant"
+                    >Chuyên Viên Kiểm Định QC BOH:</span
+                  >
+                  <strong
+                    class="font-body-sm text-body-sm text-on-surface"
+                    id="modalInspector"
+                    >Bếp Trưởng Long</strong
+                  >
+                </div>
+                <div class="flex justify-between">
+                  <span
+                    class="font-body-sm text-body-sm text-on-surface-variant"
+                    >Nhiệt Độ Đo Lúc Hạ Hàng:</span
+                  >
+                  <span
+                    class="font-data-mono text-data-mono text-secondary font-bold"
+                    >-19.6°C (Chuẩn yêu cầu ≤ -18°C)</span
+                  >
+                </div>
+              </div>
+              <!-- Line item details table in modal -->
+              <div>
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-2 block font-semibold"
+                  >Chi Tiết Mặt Hàng Thực Nhận</span
+                >
+                <div
+                  class="bg-surface-container-low/50 rounded-lg overflow-hidden"
+                >
+                  <table class="w-full text-left font-body-sm text-body-sm">
+                    <thead
+                      class="bg-surface-container font-label-sm text-label-sm uppercase text-on-surface-variant"
+                    >
+                      <tr>
+                        <th class="px-3 py-2">Mặt Hàng &amp; Quy Cách</th>
+                        <th class="px-3 py-2 text-right">Khối Lượng Cân</th>
+                        <th class="px-3 py-2 text-right">Đơn Giá</th>
+                        <th class="px-3 py-2 text-right">Thành Tiền</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y-0">
+                      <tr>
+                        <td class="px-3 py-3 font-medium" id="modalItemName">
+                          Bò Wagyu A5 Ribeye Thăn Lưng (25.0 kg)
+                        </td>
+                        <td class="px-3 py-3 text-right font-data-mono">
+                          25.00 kg
+                        </td>
+                        <td class="px-3 py-3 text-right font-data-mono">
+                          4.166.666 đ
+                        </td>
+                        <td
+                          class="px-3 py-3 text-right font-data-mono font-bold"
+                          id="modalAmount"
+                        >
+                          112.500.000 đ
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div
+                class="flex justify-between items-center pt-space-xs font-body-sm text-body-sm"
+              >
+                <span class="text-on-surface-variant"
+                  >Thuế Giá Trị Gia Tăng (VAT 8%):</span
+                >
+                <span class="font-data-mono font-medium text-on-surface"
+                  >Đã bao gồm trong tổng giá trị</span
+                >
+              </div>
+              <div
+                class="bg-surface-container-high/40 p-space-md rounded-xl flex items-center justify-between"
+              >
+                <div class="flex items-center gap-space-sm text-secondary">
+                  <span class="material-symbols-outlined text-[24px]"
+                    >verified</span
+                  >
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-sm text-label-sm uppercase font-bold"
+                      >Chứng Thực BOH Đạt Chuẩn</span
+                    >
+                    <span
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                      >Không rách màng bọc, mã vạch truy xuất xuất xứ khớp
+                      100%</span
+                    >
+                  </div>
+                </div>
+                <div class="text-right">
+                  <span
+                    class="font-label-sm text-label-sm uppercase text-on-surface-variant block"
+                    >Chữ ký điện tử BOH</span
+                  >
+                  <span
+                    class="font-headline-md text-headline-md italic text-primary"
+                    >L. H. Minh</span
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Modal Footer -->
+            <div
+              class="px-space-xl py-space-md bg-surface-container-low flex items-center justify-end gap-space-sm"
+            >
+              <button
+                class="px-space-lg py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all"
+                onclick="closeReceiptModal()"
+                type="button"
+              >
+                Đóng
+              </button>
+              <button
+                class="px-space-lg py-space-sm rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md uppercase tracking-wider flex items-center gap-1 shadow-sm transition-all"
+                onclick="window.print()"
+                type="button"
+              >
+                <span class="material-symbols-outlined text-[16px]">print</span>
+                In Phiếu &amp; Hóa Đơn
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script>
+        function openReceiptModal(
+          code,
+          supplier,
+          amount,
+          itemName,
+          timestamp,
+          inspector,
+          taxCode,
+        ) {
+          document.getElementById("modalCode").innerText = "#" + code;
+          document.getElementById("modalSupplier").innerText = supplier;
+          document.getElementById("modalAmount").innerText = amount;
+          document.getElementById("modalItemName").innerText = itemName;
+          document.getElementById("modalTimestamp").innerText = timestamp;
+          document.getElementById("modalInspector").innerText = inspector;
+          document.getElementById("modalTaxCode").innerText = taxCode;
+
+          var modal = document.getElementById("receiptModal");
+          modal.classList.remove("hidden");
+        }
+
+        function closeReceiptModal() {
+          var modal = document.getElementById("receiptModal");
+          modal.classList.add("hidden");
+        }
+      </script>
+    </main>
+  </body>
+</html>

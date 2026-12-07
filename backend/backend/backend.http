@@ -1,0 +1,7 @@
+@backend_HostAddress = http://localhost:5119
+
+# CHƯA SỬ DỤNG: Endpoint mẫu WeatherForecast đã được comment trong backend.
+# GET {{backend_HostAddress}}/weatherforecast/
+# Accept: application/json
+
+###

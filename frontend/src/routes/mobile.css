@@ -1,0 +1,300 @@
+/*
+ * Cấu hình giao diện cho điện thoại (màn hình < 768px, dưới breakpoint md của Bootstrap).
+ *
+ * Các component dùng CSS scoped của Svelte (ví dụ `.app-main.svelte-abc123`), nên mọi selector
+ * ở đây bắt đầu bằng `body` + class gốc của trang để đủ độ ưu tiên ghi đè. Khi đè utility của
+ * Bootstrap (p-*, m-*, justify-content-*) thì bắt buộc dùng !important vì Bootstrap cũng dùng.
+ */
+
+:root {
+  --mobile-gutter: 1rem;
+  --mobile-header-height: 4rem;
+  --mobile-nav-height: 4.25rem;
+  --mobile-touch-target: 2.75rem;
+  --mobile-safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (max-width: 767.98px) {
+  /* ---------- Chung ---------- */
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  /* iOS tự phóng to khi focus vào ô nhập có cỡ chữ nhỏ hơn 16px. */
+  body .form-control,
+  body .form-select {
+    font-size: 1rem;
+  }
+
+  body .btn {
+    min-height: var(--mobile-touch-target);
+  }
+
+  body .btn.btn-sm {
+    min-height: 2.5rem;
+  }
+
+  body .btn.btn-link {
+    min-height: 0;
+  }
+
+  /* Lề ngang thống nhất cho mọi container, để thanh cuộn ngang bên dưới tràn đúng sát mép. */
+  body .landing-page .landing-container,
+  body .kiosk-shell .kiosk-main {
+    padding-right: var(--mobile-gutter) !important;
+    padding-left: var(--mobile-gutter) !important;
+  }
+
+  /* Thanh danh mục / bộ lọc cuộn ngang: ẩn thanh cuộn, tràn sát mép màn hình. */
+  body .landing-page .category-strip,
+  body .app-shell .kitchen-filters {
+    margin-right: calc(var(--mobile-gutter) * -1);
+    margin-left: calc(var(--mobile-gutter) * -1);
+    padding-right: var(--mobile-gutter);
+    padding-left: var(--mobile-gutter);
+    scroll-padding-inline: var(--mobile-gutter);
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+
+  body .landing-page .category-strip::-webkit-scrollbar,
+  body .app-shell .kitchen-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  body .landing-page .category-strip > *,
+  body .app-shell .kitchen-filters > * {
+    scroll-snap-align: start;
+  }
+
+  body .app-shell .kitchen-filters {
+    width: calc(100% + var(--mobile-gutter) * 2);
+    max-width: none;
+  }
+
+  /* ---------- Thẻ món (MenuCard) ---------- */
+
+  body .menu-card .menu-visual {
+    height: 8.5rem;
+  }
+
+  body .menu-card .menu-visual[data-compact='true'] {
+    height: 6rem;
+  }
+
+  body .menu-card .menu-emoji {
+    font-size: 3rem;
+  }
+
+  body .menu-card .menu-add-button {
+    width: var(--mobile-touch-target);
+    height: var(--mobile-touch-target);
+  }
+
+  /* ---------- Thẻ thống kê (StatCard) ---------- */
+
+  body .stat-card {
+    padding: 1rem;
+  }
+
+  body .stat-card .stat-value {
+    margin-top: 0.75rem;
+    font-size: 1.25rem;
+  }
+
+  /* ---------- Khung nhân viên (AppShell) ---------- */
+
+  body .app-shell .app-header {
+    min-height: var(--mobile-header-height);
+    padding: 0 var(--mobile-gutter);
+  }
+
+  body .app-shell .header-title {
+    font-size: 1.0625rem;
+  }
+
+  body .app-shell .profile-avatar {
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 0.875rem;
+  }
+
+  body .app-shell .app-main {
+    padding: 1.25rem var(--mobile-gutter);
+    padding-bottom: calc(var(--mobile-nav-height) + 1.5rem + var(--mobile-safe-bottom));
+  }
+
+  body .app-shell .mobile-nav {
+    padding-bottom: calc(0.5rem + var(--mobile-safe-bottom));
+    box-shadow: 0 -0.25rem 1rem rgba(15, 23, 42, 0.06);
+  }
+
+  body .app-shell .mobile-nav-link {
+    flex: 1 1 0;
+    min-height: 3rem;
+    justify-content: center;
+  }
+
+  body .app-shell .mobile-nav-link.active {
+    background: #fff5ef;
+  }
+
+  /* ---------- Trang báo cáo ---------- */
+
+  body .app-shell .report-date {
+    width: 100%;
+  }
+
+  body .app-shell .report-date-input {
+    flex: 1 1 auto;
+  }
+
+  body .app-shell .revenue-chart {
+    height: 11rem;
+  }
+
+  /* ---------- Thu ngân / thanh toán ---------- */
+
+  body .app-shell .cashier-summary-column,
+  body .app-shell .payment-column {
+    width: 100%;
+  }
+
+  body .app-shell .success-card {
+    padding: 2rem 1.25rem !important;
+  }
+
+  /* ---------- Trang chủ ---------- */
+
+  body .landing-page .hero-section {
+    gap: 1.5rem;
+    padding-top: 1rem;
+    padding-bottom: 3rem;
+  }
+
+  body .landing-page .hero-title {
+    font-size: clamp(2.5rem, 12vw, 3.25rem);
+  }
+
+  body .landing-page .hero-description {
+    margin-top: 1rem;
+  }
+
+  body .landing-page .hero-copy .btn {
+    flex: 1 1 auto;
+  }
+
+  body .landing-page .hero-visual {
+    min-height: 17rem;
+  }
+
+  body .landing-page .hero-emoji {
+    font-size: 7.5rem;
+  }
+
+  body .landing-page .favorite-card {
+    margin: 1rem !important;
+  }
+
+  body .landing-page .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  body .landing-page .menu-grid .card-body {
+    padding: 0.75rem;
+  }
+
+  body .landing-page .story-copy {
+    margin-top: 1.25rem;
+  }
+
+  /* ---------- Đăng nhập ---------- */
+
+  body .login-page .login-intro {
+    margin-top: 2rem !important;
+  }
+
+  /* ---------- Khung kiosk ---------- */
+
+  body .kiosk-shell .kiosk-main {
+    padding-bottom: calc(var(--mobile-nav-height) + 1.5rem + var(--mobile-safe-bottom));
+  }
+
+  body .kiosk-shell .kiosk-nav__link {
+    flex: 1 1 0;
+    min-height: 3rem;
+    justify-content: center;
+  }
+
+  body .kiosk-shell .kiosk-welcome {
+    padding: 1.5rem 1.25rem !important;
+  }
+
+  /* ---------- Giỏ hàng kiosk ---------- */
+
+  body .kiosk-shell .cart-item__icon {
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.5rem !important;
+  }
+
+  body .kiosk-shell .cart-item__quantity-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+/* Điện thoại nhỏ (iPhone SE, Galaxy A cũ). */
+@media (max-width: 374.98px) {
+  :root {
+    --mobile-gutter: 0.75rem;
+  }
+
+  body .kiosk-shell .kiosk-header a .text-subtle,
+  body .landing-page header a .text-subtle {
+    display: none;
+  }
+
+  body .kiosk-shell .kiosk-nav__inner {
+    justify-content: flex-start !important;
+  }
+
+  body .landing-page .menu-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body .kiosk-shell .cart-item__quantity-btn {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+
+/* Điện thoại xoay ngang: thu gọn header và thanh điều hướng để còn chỗ cho nội dung. */
+@media (max-width: 991.98px) and (max-height: 500px) and (orientation: landscape) {
+  body .app-shell .app-header {
+    min-height: 3.25rem;
+  }
+
+  body .app-shell .mobile-nav-link,
+  body .kiosk-shell .kiosk-nav__link {
+    min-height: 2.5rem;
+    flex-direction: row !important;
+    gap: 0.375rem !important;
+  }
+}
+
+/* Màn hình cảm ứng: bỏ hiệu ứng hover vì trạng thái hover bị "dính" sau khi chạm. */
+@media (hover: none) {
+  body .card.menu-card:hover {
+    border-color: var(--border);
+    box-shadow: none;
+    transform: none;
+  }
+}

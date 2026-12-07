@@ -1,0 +1,194 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Self_Restaurant — Footer Only</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #fbf8ff;
+      color: #1a1c1e;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+    .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+</head>
+<body class="bg-[#fbf8ff] flex flex-col justify-end min-h-screen antialiased selection:bg-[#c85a32]/20 selection:text-[#c85a32]">
+
+  <!-- Khu vực trống hiển thị canvas/workspace sạch sẽ -->
+  
+
+  <!-- CHÂN TRANG ĐỘC LẬP (FOOTER ONLY COMPONENT) -->
+  <footer class="w-full bg-[#1e231c] text-[#dcded8] border-t border-[#2e352b] relative overflow-hidden">
+    <!-- Họa tiết hoa văn chìm tinh tế phong cách Sen Tây Hồ / Fine Dining -->
+    <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-[#c85a32]/5 blur-3xl pointer-events-none"></div>
+    <div class="absolute left-1/4 -bottom-32 w-80 h-80 rounded-full bg-[#2a3825]/20 blur-2xl pointer-events-none"></div>
+
+    <!-- Khung chính Footer -->
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 pt-14 pb-10 relative z-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 pb-12 border-b border-stone-800/80">
+        
+        <!-- Cột 1: Logo thương hiệu, slogan & mạng xã hội -->
+        <div class="lg:col-span-2 space-y-5 pr-0 lg:pr-6">
+          <div class="flex items-center space-x-3.5">
+            <!-- Icon biểu tượng hoa sen & ngọn lửa nghệ thuật -->
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#c85a32] to-[#9e411f] flex items-center justify-center text-white shadow-lg shadow-[#c85a32]/25">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C11.5 4 10 7 7 8.5C10 10 11.5 13 12 15C12.5 13 14 10 17 8.5C14 7 12.5 4 12 2Z" opacity="0.9"></path>
+                <path d="M12 15C9.5 16.5 6 17 3 16C5 18.5 8 20 12 20C16 20 19 18.5 21 16C18 17 14.5 16.5 12 15Z"></path>
+                <circle cx="12" cy="11" r="1.5" fill="#fef08a"></circle>
+              </svg>
+            </div>
+            <div>
+              <span class="text-xl font-bold tracking-tight text-white block font-serif">Self_Restaurant</span>
+              <span class="text-[10px] tracking-widest uppercase text-[#d4957c] font-semibold">Michelin Experience • Tây Hồ</span>
+            </div>
+          </div>
+
+          <p class="text-xs text-stone-400 leading-relaxed font-light max-w-sm">
+            Hành trình thăng hoa giác quan giao hòa giữa tinh hoa thảo mộc bản địa Việt Nam và kỹ nghệ ẩm thực đương đại chuẩn mực quốc tế bên bờ bán đảo Hồ Tây.
+          </p>
+
+          <!-- Huy hiệu vinh danh -->
+          <div class="flex items-center space-x-3 pt-1">
+            <div class="flex items-center space-x-1.5 px-2.5 py-1 rounded bg-[#272e24] border border-[#3b4737] text-[11px] text-[#f2be80]">
+              <span class="">★</span>
+              <span class="font-medium">Michelin Guide Hanoi</span>
+            </div>
+            <div class="px-2.5 py-1 rounded bg-[#272e24] border border-[#3b4737] text-[11px] text-stone-300">
+              Wine Spectator 2024
+            </div>
+          </div>
+
+          <!-- Mạng xã hội & Kênh liên kết -->
+          <div class="flex items-center space-x-3 pt-2">
+            <a href="#" class="w-8 h-8 rounded-lg bg-[#272f24] hover:bg-[#c85a32] text-stone-300 hover:text-white flex items-center justify-center transition-all duration-200">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path></svg>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-lg bg-[#272f24] hover:bg-[#c85a32] text-stone-300 hover:text-white flex items-center justify-center transition-all duration-200">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-lg bg-[#272f24] hover:bg-[#c85a32] text-stone-300 hover:text-white flex items-center justify-center transition-all duration-200">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.48 6.27 6.27 0 0 0 1.95-4.52V9.07a8.28 8.28 0 0 0 4.82 1.55v-3.5a4.83 4.83 0 0 1-1-.43z"></path></svg>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-lg bg-[#272f24] hover:bg-[#c85a32] text-stone-300 hover:text-white flex items-center justify-center transition-all duration-200" title="Tripadvisor">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 2.2.7 4.2 2 5.8L3 21l3.5-.9C8.1 21.2 10 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm-4 13c-1.7 0-3-1.3-3-3s1.3-3 3-3 3 1.3 3 3-1.3 3-3 3zm8 0c-1.7 0-3-1.3-3-3s1.3-3 3-3 3 1.3 3 3-1.3 3-3 3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cột 2: Chuyển hướng & Trải nghiệm -->
+        <div class="space-y-3.5">
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-200 font-serif">Chuyển hướng</h4>
+          <ul class="space-y-2 text-xs text-stone-400">
+            <li class=""><a href="#" class="hover:text-[#e48358] transition-colors">Về chúng tôi (About Us)</a></li>
+            <li class=""><a href="#" class="hover:text-[#e48358] transition-colors">Thực đơn &amp; Hương liệu</a></li>
+            <li class=""><a href="#" class="hover:text-[#e48358] transition-colors">Đặt bàn &amp; Lịch hẹn</a></li>
+            <li class=""><a href="#" class="hover:text-[#e48358] transition-colors">Sơ đồ chỗ ngồi &amp; Tầng lầu</a></li>
+            <li class=""><a href="#" class="hover:text-[#e48358] transition-colors">Yến tiệc &amp; Phòng VIP riêng</a></li>
+            <li class=""><a href="#" class="hover:text-[#e48358] transition-colors">Bộ sưu tập hầm rượu vang</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 3: Giờ đón tiếp thực khách (Opening Hours) -->
+        <div class="space-y-3.5">
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-200 font-serif">Giờ tiếp khách</h4>
+          <div class="space-y-3 text-xs text-stone-400">
+            <div>
+              <p class="text-stone-300 font-medium">Bữa trưa (Lunch):</p>
+              <p class="text-stone-400 font-light">Thứ 3 — Chủ Nhật</p>
+              <p class="text-[#e48358] font-mono text-[11px]">11:30 — 14:00</p>
+            </div>
+            <div>
+              <p class="text-stone-300 font-medium">Bữa tối (Dinner):</p>
+              <p class="text-stone-400 font-light">Thứ 3 — Chủ Nhật</p>
+              <p class="text-[#e48358] font-mono text-[11px]">18:00 — 22:30</p>
+            </div>
+            <p class="text-[11px] text-stone-400 italic">Đóng cửa định kỳ vào Thứ Hai hàng tuần để chuẩn bị hương liệu thảo mộc.</p>
+          </div>
+        </div>
+
+        <!-- Cột 4: Thông tin liên hệ & Đón tiếp -->
+        <div class="space-y-3.5">
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-200 font-serif">Liên hệ &amp; Hỗ trợ</h4>
+          <div class="space-y-2.5 text-xs text-stone-400">
+            <div>
+              <p class="text-stone-400 text-[11px]">Tổng đài đặt bàn (Hotline):</p>
+              <a href="tel:19006607" class="text-stone-200 hover:text-[#e48358] font-mono font-medium text-sm transition-colors">
+                1900 6607 / (+84) 24 3828 8899
+              </a>
+            </div>
+            <div>
+              <p class="text-stone-400 text-[11px]">Thư điện tử (Email):</p>
+              <a href="mailto:concierge@selfrestaurant.vn" class="text-stone-300 hover:text-[#e48358] transition-colors">
+                concierge@selfrestaurant.vn
+              </a>
+            </div>
+            <div>
+              <p class="text-stone-400 text-[11px]">Địa chỉ đón tiếp:</p>
+              <p class="text-stone-300 leading-snug">
+                Số 28 Quảng Khánh, Bán đảo Quảng An, Q. Tây Hồ, Hà Nội
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Dòng đáy Footer: Bản quyền, Điều khoản & Chính sách -->
+      <div class="pt-6 flex flex-col md:flex-row items-center justify-between text-[11px] text-stone-400 gap-3">
+        <p class="">
+          Copyright © 2024 <span class="text-stone-400">Self_Restaurant Co., Ltd.</span> Giữ toàn quyền sở hữu.
+        </p>
+        <div class="flex items-center space-x-6">
+          <a href="#" class="hover:text-stone-300 transition-colors">Điều khoản dịch vụ</a>
+          <span class="text-stone-700">•</span>
+          <a href="#" class="hover:text-stone-300 transition-colors">Chính sách bảo mật</a>
+          <span class="text-stone-700">•</span>
+          <a href="#" class="hover:text-stone-300 transition-colors">Quy chuẩn trang phục (Smart Casual)</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Action Buttons Góc Phải Chân Trang (Giống ảnh mẫu & phong cách ẩm thực cao cấp) -->
+    <div class="fixed bottom-6 right-6 z-50 flex items-center space-x-3">
+      <!-- Nút Đặt bàn nhanh -->
+      <a href="#" class="px-4 py-2.5 rounded-full bg-white text-[#1e231c] text-xs font-semibold shadow-2xl hover:bg-[#fbf8ff] hover:shadow-orange-950/20 transition-all duration-200 border border-stone-200 flex items-center space-x-1.5 uppercase tracking-wide">
+        <svg class="w-3.5 h-3.5 text-[#c85a32]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+        </svg>
+        <span class="">ĐẶT BÀN</span>
+      </a>
+
+      <!-- Nút Trò chuyện / Hotline tư vấn trực tuyến -->
+      <button type="button" class="w-11 h-11 rounded-full bg-gradient-to-br from-[#dc2626] to-[#b91c1c] text-white shadow-xl hover:scale-105 active:scale-95 transition-all duration-200 flex items-center justify-center relative group" title="Hỗ trợ &amp; Tư vấn trực tuyến">
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+          <path d="M12 3c-5.5 0-10 3.6-10 8 0 2.2 1.1 4.2 3 5.6l-1 3.4 3.6-1.2c1.3.6 2.8.9 4.4.9 5.5 0 10-3.6 10-8s-4.5-8-10-8zm-2 9c-.6 0-1-.4-1-1s.4-1 1-1 1 .4 1 1-.4 1-1 1zm4 0c-.6 0-1-.4-1-1s.4-1 1-1 1 .4 1 1-.4 1-1 1z"></path>
+        </svg>
+        <span class="absolute -top-1 -right-1 w-3 h-3 bg-emerald-500 rounded-full border-2 border-[#1e231c]"></span>
+      </button>
+
+      <!-- Nút 3 chấm tiện ích -->
+      <button type="button" class="w-9 h-9 rounded-full bg-[#272e24] text-stone-300 hover:text-white border border-[#3c4737] shadow-lg flex items-center justify-center hover:bg-[#343e30] transition-colors" title="Thêm tùy chọn">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+          <circle cx="5" cy="12" r="2"></circle>
+          <circle cx="12" cy="12" r="2"></circle>
+          <circle cx="19" cy="12" r="2"></circle>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+
+
+
+
+</body></html>
