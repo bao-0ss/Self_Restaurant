@@ -1,7 +1,7 @@
 import { spawn } from 'node:child_process';
 import { createConnection } from 'node:net';
 import { request } from 'node:http';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
@@ -79,6 +79,19 @@ function waitForHealth(timeoutMs = 120000) {
 async function main() {
   if (!existsSync(backendProject)) throw new Error('Project files are missing.');
 
+  // Đọc .env ở gốc dự án (nếu có) để lấy mật khẩu, không hard-code trong mã nguồn.
+  const envPath = resolve(root, '.env');
+  if (existsSync(envPath)) {
+    for (const line of readFileSync(envPath, 'utf8').split(/\r?\n/)) {
+      const match = line.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)\s*$/);
+      if (match && process.env[match[1]] === undefined) process.env[match[1]] = match[2].replace(/^['"]|['"]$/g, '');
+    }
+  }
+  const saPassword = process.env.MSSQL_SA_PASSWORD;
+  const jwtKey = process.env.JWT_KEY;
+  if (!saPassword) throw new Error('MSSQL_SA_PASSWORD is not set. Copy .env.example to .env and set MSSQL_SA_PASSWORD and JWT_KEY.');
+  if (!jwtKey) throw new Error('JWT_KEY is not set. Copy .env.example to .env and set MSSQL_SA_PASSWORD and JWT_KEY.');
+
   console.log('[dev] Docker is not used for demo mode.');
   console.log('[dev] Checking SQL Server at localhost:1433...');
   await waitForTcp('127.0.0.1', 1433).catch(() => {
@@ -92,8 +105,8 @@ async function main() {
     env: {
       ASPNETCORE_ENVIRONMENT: 'Development',
       ASPNETCORE_URLS: apiUrl,
-      ConnectionStrings__DefaultConnection: 'Server=localhost,1433;Database=SelfRestaurant;User Id=sa;Password=ChangeMe_StrongPassword123!;TrustServerCertificate=True;MultipleActiveResultSets=True;',
-      Jwt__Key: 'replace-with-a-long-development-only-secret-key-please-change-it'
+      ConnectionStrings__DefaultConnection: `Server=localhost,1433;Database=SelfRestaurant;User Id=sa;Password=${saPassword};TrustServerCertificate=True;MultipleActiveResultSets=True;`,
+      Jwt__Key: jwtKey
     }
   });
 

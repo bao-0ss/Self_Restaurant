@@ -6,7 +6,7 @@ services:
     environment:
       ACCEPT_EULA: "Y"
       MSSQL_PID: Developer
-      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:-ChangeMe_StrongPassword123!}
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Thiếu MSSQL_SA_PASSWORD. Tạo file .env từ .env.example (xem README).}
     ports:
       - "127.0.0.1:1433:1433"
     volumes:

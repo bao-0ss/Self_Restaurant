@@ -26,6 +26,15 @@ Chỉ cần cài [Docker Desktop](https://www.docker.com/products/docker-desktop
 
 Lần chạy đầu sẽ tải image và build, mất khoảng 5–10 phút.
 
+Mật khẩu SQL Server và khóa JWT được đọc từ file `.env` ở gốc dự án, không nằm trong mã nguồn:
+
+- Trên Windows, `start.bat` tự tạo `.env` với mật khẩu ngẫu nhiên nếu chưa có.
+- Chạy tay: tạo `.env` từ `.env.example` rồi đặt `MSSQL_SA_PASSWORD` và `JWT_KEY`. Nếu thiếu, Docker sẽ dừng và báo rõ biến còn thiếu.
+
+```powershell
+copy .env.example .env
+```
+
 | Việc cần làm | Lệnh |
 |---|---|
 | Dừng (giữ dữ liệu) | `docker compose down` |
@@ -57,7 +66,7 @@ Lần chạy đầu sẽ tải image và build, mất khoảng 5–10 phút.
 - Frontend đặt `PUBLIC_API_BASE_URL=http://localhost:5119` (chỉ origin, không thêm `/api`).
 - SQL Server dùng `localhost,1433`.
 - Backend đọc duy nhất key `ConnectionStrings:DefaultConnection`.
-- File `backend/backend/appsettings.Connection.json` chứa cấu hình connection local mẫu.
+- `backend/backend/appsettings.Connection.example.json` và `appsettings.Jwt.example.json` là file mẫu. Chép thành `appsettings.Connection.json` và `appsettings.Jwt.json` (bỏ `.example`) rồi điền giá trị thật; hai file thật này không được commit.
 - Có thể override bằng biến môi trường `ConnectionStrings__DefaultConnection` hoặc User Secrets.
 - JWT metadata nằm trong `backend/backend/appsettings.Jwt.json`; secret phải cung cấp bằng `Jwt__Key` qua User Secrets/environment.
 
@@ -72,7 +81,13 @@ npm install
 npm run dev
 ```
 
-`npm run dev` dành cho demo trên laptop và **không chạy Docker**. Script sẽ:
+`npm run dev` dành cho demo trên laptop và **không chạy Docker**. Script đọc mật khẩu từ file `.env` ở gốc dự án (tạo từ `.env.example`), nên cần làm trước:
+
+```powershell
+copy .env.example .env
+```
+
+Rồi sửa `MSSQL_SA_PASSWORD` cho khớp mật khẩu tài khoản `sa` của SQL Server local, và `JWT_KEY` thành một chuỗi dài ngẫu nhiên. Sau đó script sẽ:
 
 1. Kiểm tra SQL Server local tại `localhost:1433`.
 2. Chạy backend bằng `dotnet watch` tại `http://localhost:5119`.
@@ -128,7 +143,8 @@ Nếu không muốn dùng script orchestration:
 ```powershell
 $env:ASPNETCORE_ENVIRONMENT="Development"
 $env:ASPNETCORE_URLS="http://localhost:5119"
-$env:ConnectionStrings__DefaultConnection="Server=localhost,1433;Database=SelfRestaurant;User Id=sa;Password=ChangeMe_StrongPassword123!;TrustServerCertificate=True;MultipleActiveResultSets=True;"
+$env:ConnectionStrings__DefaultConnection="Server=localhost,1433;Database=SelfRestaurant;User Id=sa;Password=<mat-khau-sa-cua-ban>;TrustServerCertificate=True;MultipleActiveResultSets=True;"
+$env:Jwt__Key="<chuoi-bi-mat-JWT-dai-ngau-nhien>"
 
 dotnet run --project backend/backend/backend.csproj --no-launch-profile --urls http://localhost:5119
 npm.cmd --prefix frontend run dev -- --host 127.0.0.1
